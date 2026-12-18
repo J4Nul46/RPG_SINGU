@@ -48,8 +48,8 @@ authBox.onsubmit=async ev=>{
 }
 createBox.onsubmit=async ev=>{
  ev.preventDefault()
- const stats=Object.fromEntries([...$('#stats input')].map(n=>[n.name,+n.value]))
- try{await api('create',{stats,nick:createBox.elements.nick.value,look:createBox.elements.look.selectedIndex});start()}catch(e){notify(e.message)}
+ const stats=Object.fromEntries([...document.querySelector('#stats').querySelectorAll('input')].map(n=>[n.name,+n.value]))
+ try{await api('create',{stats,nick:createBox.elements.nick.value,look:createBox.elements.look.selectedIndex});await start()}catch(e){notify(e.message)}
 }
 async function start(){
  let me
