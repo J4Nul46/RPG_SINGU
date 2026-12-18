@@ -1,0 +1,31 @@
+{
+  "name": "singularity-frontier",
+  "private": true,
+  "scripts": {
+    "build": "node online.cjs",
+    "dev": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler d1 migrations apply DB --remote && wrangler deploy",
+    "check": "npm run build && npm run types && wrangler deploy --dry-run",
+    "init:local": "wrangler d1 migrations apply DB --local",
+    "types": "tsc --allowJs --checkJs --noEmit --target es2022 --module esnext --moduleResolution bundler --resolveJsonModule --types @cloudflare/workers-types --skipLibCheck --strict false worker.js assets.d.ts && tsc --allowJs --checkJs --noEmit --target es2022 --strict false --skipLibCheck public/assets/game.js public/assets/admin.js"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261217.1",
+    "typescript": "7.1.2",
+    "wrangler": "4.176.0",
+    "ws": "8.23.3"
+  },
+  "cloudflare": {
+    "bindings": {
+      "PEPPER": {
+        "description": "비밀번호 관리자에서 생성한 32자 이상 무작위 문자열. 따로 보관하고 업데이트 시 유지하세요."
+      },
+      "ADMIN_PASSWORD": {
+        "description": "최초 관리자 비밀번호 12~128자. PEPPER와 다른 값을 입력하세요."
+      },
+      "DB": {
+        "description": "게임 계정 및 월드 저장용 D1 데이터베이스"
+      }
+    }
+  }
+}

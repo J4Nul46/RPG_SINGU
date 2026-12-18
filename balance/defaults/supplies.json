@@ -1,0 +1,22 @@
+{
+  "battery": {
+    "name": "배터리 셀",
+    "recipe": [
+      [
+        2,
+        1
+      ]
+    ],
+    "restore": "charge"
+  },
+  "parts": {
+    "name": "수리 부품",
+    "recipe": [
+      [
+        0,
+        1
+      ]
+    ],
+    "restore": "life"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "districts": [
+    "입구 광층",
+    "서부 단층",
+    "심부 광층"
+  ],
+  "range": 67,
+  "baseMs": 1650,
+  "purityMin": 70,
+  "purityMax": 100,
+  "bonusAt": 92,
+  "normalYield": 1,
+  "bonusYield": 2,
+  "wear": 1
+}

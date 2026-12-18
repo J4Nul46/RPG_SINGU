@@ -1,0 +1,11 @@
+{
+  "flightSec": 4.2,
+  "skipAfter": 1,
+  "reach": 101,
+  "gateReach": 98,
+  "lockerX": -245,
+  "lockerY": -56,
+  "fuel": null,
+  "fuelPerTrip": null,
+  "payloadLimit": null
+}

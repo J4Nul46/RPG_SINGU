@@ -1,0 +1,48 @@
+{
+  "speed": 112,
+  "maxSlope": 1.32,
+  "stack": 99,
+  "slots": 36,
+  "initialTool": 0,
+  "statMin": 1,
+  "statMax": 8,
+  "statBase": 1,
+  "stats": [
+    {
+      "code": "TEC",
+      "initial": 5,
+      "efficiency": null
+    },
+    {
+      "code": "LAB",
+      "initial": 5,
+      "efficiency": null
+    },
+    {
+      "code": "CAL",
+      "initial": 5,
+      "efficiency": null
+    },
+    {
+      "code": "OPS",
+      "initial": 5,
+      "efficiency": null
+    },
+    {
+      "code": "EXP",
+      "initial": 5,
+      "efficiency": null
+    },
+    {
+      "code": "NEG",
+      "initial": 5,
+      "efficiency": null
+    },
+    {
+      "code": "SUR",
+      "initial": 5,
+      "efficiency": null
+    }
+  ],
+  "growth": []
+}
