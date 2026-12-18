@@ -16,8 +16,14 @@ export async function password(p,s,e){
  const pepper=await crypto.subtle.importKey('raw',enc.encode(e.PEPPER),{name:'HMAC',hash:'SHA-256'},false,['sign'])
  const material=await crypto.subtle.sign('HMAC',pepper,enc.encode(p))
  const key=await crypto.subtle.importKey('raw',material,'PBKDF2',false,['deriveBits'])
- const bits=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',iterations:600000,salt:enc.encode(s+':0')},key,256)
- return s+'.'+await hash(new Uint8Array(bits).join(','))
+ // Workers caps each PBKDF2 call at 100,000 iterations. Six independently
+ // salted blocks retain the intended aggregate work without exceeding it.
+ const blocks=[]
+ for(let i=0;i<(s.startsWith('w2_')?6:1);i++){
+  const bits=await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',iterations:s.startsWith('w2_')?100000:600000,salt:enc.encode(s+':'+i)},key,256)
+  blocks.push(new Uint8Array(bits).join(','))
+ }
+ return s+'.'+await hash(blocks.join('|'))
 }
 export async function limit(e,key,max,ms){
  const now=Date.now()
@@ -56,7 +62,7 @@ export async function auth(r,e,op,b){
   if(p!==b.confirm)deny('비밀번호 확인이 일치하지 않습니다')
   const email=String(b.email||'').trim()
   if(email&&(email.length>254||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)))deny('선택 이메일 형식을 확인하세요')
-  const result=await sql(e,'INSERT OR IGNORE INTO users(id,login,email,pw,token,until) SELECT ?,?,?,?,?,? FROM controls WHERE id=1 AND registration=1',random(),login,email||null,await password(p,random(),e),digest,until).run()
+  const result=await sql(e,'INSERT OR IGNORE INTO users(id,login,email,pw,token,until) SELECT ?,?,?,?,?,? FROM controls WHERE id=1 AND registration=1',random(),login,email||null,await password(p,'w2_'+random(),e),digest,until).run()
   if(!result.meta.changes)deny('이미 사용 중인 아이디이거나 신규 가입이 중지되었습니다')
  }else{
   let u=await sql(e,'SELECT * FROM users WHERE login=? COLLATE NOCASE',login).first()
@@ -68,7 +74,7 @@ export async function auth(r,e,op,b){
    let mismatch=0
    for(let i=0;i<64;i++)mismatch|=expected.charCodeAt(i)^actual.charCodeAt(i)
    if(mismatch)deny('아이디 또는 비밀번호를 확인하세요')
-   const pw=await password(p,random(),e)
+   const pw=await password(p,'w2_'+random(),e)
    await sql(e,"INSERT OR IGNORE INTO users(id,login,pw,role) SELECT ?,?,?,'root' WHERE NOT EXISTS(SELECT 1 FROM users WHERE role='root')",random(),login,pw).run()
    u=await sql(e,'SELECT * FROM users WHERE login=? COLLATE NOCASE',login).first()
   }
