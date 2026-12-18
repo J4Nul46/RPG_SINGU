@@ -4,7 +4,7 @@
   "scripts": {
     "build": "node online.cjs",
     "dev": "npm run build && wrangler dev",
-    "deploy": "npm run build && wrangler d1 migrations apply DB --remote && wrangler deploy",
+    "deploy": "npm run build && wrangler deploy",
     "check": "npm run build && npm run types && wrangler deploy --dry-run",
     "init:local": "wrangler d1 migrations apply DB --local",
     "types": "tsc --allowJs --checkJs --noEmit --target es2022 --module esnext --moduleResolution bundler --resolveJsonModule --types @cloudflare/workers-types --skipLibCheck --strict false worker.js assets.d.ts && tsc --allowJs --checkJs --noEmit --target es2022 --strict false --skipLibCheck public/assets/game.js public/assets/admin.js"

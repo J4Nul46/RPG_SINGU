@@ -5,6 +5,27 @@ import {exchange} from './market.mjs'
 import {balance} from './server/settings.mjs'
 import {manage,configure,receive} from './server/control.mjs'
 import panel from './client/admin.html'
+import initialSQL from './migrations/0001.sql'
+import accountsSQL from './migrations/0002.sql'
+
+// Direct Wrangler deploys skip npm's deploy script. Initialize on the first API request.
+let ready=false
+async function ensureDatabase(db){
+ if(ready)return
+ const exists=async()=>!!await db.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='controls'").first()
+ if(!await exists()){
+  const previous=await db.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='users'").first()
+  const statements=[db.prepare("CREATE TABLE IF NOT EXISTS d1_migrations (id INTEGER PRIMARY KEY AUTOINCREMENT, name TEXT UNIQUE, applied_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP NOT NULL)")]
+  for(const [name,source] of [['0001.sql',previous?'':initialSQL],['0002.sql',accountsSQL]]){
+   for(const line of source.split(';').map(s=>s.trim()).filter(Boolean))statements.push(db.prepare(line))
+   statements.push(db.prepare('INSERT OR IGNORE INTO d1_migrations(name) VALUES(?)').bind(name))
+  }
+  try{await db.batch(statements)}catch(err){
+   if(!await exists()){console.error('D1 initialization failed',err.message);deny('D1 초기화 실패 · 서버 로그 확인')}
+  }
+ }
+ ready=true
+}
 const message=e=>e.cause==='safe'?e.message:'서버 처리 실패'
 const audit=(e,id,op,info)=>sql(e,'INSERT INTO audit VALUES(?,?,?,?)',Date.now(),id,op,JSON.stringify(info))
 export default {
@@ -18,6 +39,7 @@ export default {
    if(path==='/ws'){
     if(r.headers.get('Upgrade')!=='websocket')deny()
    }else if(path!='/admin'&&(r.method!=='POST'||!r.headers.get('Content-Type')?.startsWith('application/json')||Number(r.headers.get('Content-Length')||Infinity)>65536))deny()
+   await ensureDatabase(e.DB)
    const op=path.slice(5)
    if(['register','login','logout'].includes(op)){
     await limit(e,'ip'+r.headers.get('CF-Connecting-IP'),36,60000)
