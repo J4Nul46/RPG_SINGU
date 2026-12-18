@@ -65,7 +65,7 @@ export default {
    const headers=new Headers(r.headers)
    headers.set('actor',encodeURIComponent(JSON.stringify(user)))
    return await e.WORLD.get(e.WORLD.idFromName('frontier-1')).fetch(new Request(r,{headers}))
-  }catch(err){return json({error:message(err)})}
+  }catch(err){if(err.cause!=='safe')console.error('Request failed',new URL(r.url).pathname,err.message);return json({error:message(err)})}
  }
 }
 const room=a=>['base','cabin'].includes(a.zone)?a.zone+a.owner:a.zone
