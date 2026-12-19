@@ -1371,9 +1371,12 @@ function fixtures(id){
 
 let estate
 const maps=new Map()
+let baseStamp=''
 export function terrain(a){
  zone=a.zone;estate=a.estate
- if(zone==='base'||!maps.has(zone)){
+ const stamp=a.owner+':'+estate.revision+':'+estate.groundVersion
+ if(zone==='base'&&stamp!==baseStamp||!maps.has(zone)){
+  if(zone==='base')baseStamp=stamp
   props=fixtures(zone);maps.set(zone,props)
   if(zone==='field')indexRocks()
  }else props=maps.get(zone)

@@ -102,6 +102,7 @@ function battle(a,state,q,now){
 }
 export function play(a,q,state,now){
  const op=q.op==='relocate'?'move':q.op,h=a.life,t=terrain(a)
+ if(op==='skip'){if(a.ship.arrive>now&&a.ship.trips>b.ship.skipAfter)a.ship.arrive=now;return}
  if(a.ship.arrive>now)deny('항행 중')
  if(!a.hp){
   if(now<a.revive)deny('구조 대기 중')
@@ -112,7 +113,8 @@ export function play(a,q,state,now){
   if(!gate)deny('출입구로 접근하세요')
   const dest=a.zone==='cabin'?a.ship.dock:gate[0]
   if(dest==='cabin'&&a.zone!==a.ship.dock)deny('선박이 다른 지역에 있습니다')
-  const [x,y]=t.settlements[dest].at
+  const back=t.settlements[dest].exits.find(([to])=>to===a.zone)||(dest==='cabin'?t.settlements.cabin.exits[0]:null)
+  const [x,y]=back?[back[1],back[2]+75]:t.settlements[dest].at
   Object.assign(a,{zone:dest,x,y,region:null,job:null});delete a.estate.dig;record(h,'visit'+dest)
  }else if(op==='fly'&&a.zone==='cabin'&&Math.hypot(a.x,a.y+114)<b.ship.reach){
   a.ship.dock=a.ship.dock==='plaza'?'base':'plaza';a.ship.trips++;a.ship.arrive=now+b.ship.flightSec*1000

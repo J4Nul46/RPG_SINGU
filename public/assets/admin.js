@@ -2,7 +2,7 @@
 const $=s=>document.querySelector(s),box=$('article'),out=$('output')
 let busy=false,config,bal,query='',cursor='',page='회원',chosen,offset=0
 const codes={cr:'게임머니',xp:'경험치',level:'레벨',stats:'능력치 수정',reset:'능력치 초기화',recover:'광장 복귀·체력 회복',move:'위치 이동',item:'아이템',tool:'채굴 장비',weapon:'무기·방어구',plan:'설계도',kick:'강제 종료',ban:'정지',unban:'정지 해제',mute:'채팅 금지',unmute:'채팅 허용',gift:'전체 보상',config:'운영 설정',save:'밸런스 적용',backup:'저장 데이터 백업',inspect:'상세 조회',adjust:'캐릭터 변경',market:'거래',receive:'보상 수령',reject:'이상 요청'}
-const stats={TEC:'기술',LAB:'노동',CAL:'계산',OPS:'운용',EXP:'탐험',NEG:'협상',SUR:'생존'}
+const stats={TEC:'기술',LAB:'노동',CAL:'연산',OPS:'조작',EXP:'탐험',NEG:'협상',SUR:'생존'}
 function el(tag,text='',parent=box){const n=document.createElement(tag);n.textContent=text;parent.append(n);return n}
 function btn(s,f,p=box){const n=el('button',s,p);n.onclick=async()=>{try{await f()}catch(e){out.textContent=e.message}};return n}
 function input(s,value,p=box){

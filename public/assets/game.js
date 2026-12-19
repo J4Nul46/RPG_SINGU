@@ -1,5 +1,5 @@
 (()=>{
-const balance={"frontier":{"npcs":[{"id":0,"name":"한서린","role":"신호 분석관","zone":"plaza","x":0,"y":46,"line":"밤마다 수신기가 내일 날짜를 찍어요. 시계를 세 번이나 바꿨는데도.","color":"#bc9168","pace":1,"roam":5,"service":"talk"},{"id":1,"name":"노아 린","role":"채굴 장비점","zone":"plaza","x":-178,"y":-34,"line":"손목부터 지켜. 곡괭이는 고쳐도 손목은 오래 걸려.","color":"#81aaa4","pace":1.25,"roam":9,"service":"talk"},{"id":2,"name":"이라 벡","role":"무기점","zone":"plaza","x":186,"y":-34,"line":"먼저 소리를 들어. 협곡에서는 반사음이 한 발 더 쏜다.","color":"#a498b9","pace":1.5,"roam":13,"service":"talk"},{"id":3,"name":"타오","role":"방어구점","zone":"plaza","x":-434,"y":151,"line":"이 판재의 흠집은 내가 냈지. 진공에서 깨질 놈은 미리 걸러야 해.","color":"#989e80","pace":1.75,"roam":17,"service":"talk"},{"id":4,"name":"민재","role":"산업 설비점","zone":"plaza","x":280,"y":193,"line":"회로에 내 이름 대신 딸의 별자리를 새겼어.","color":"#c28174","pace":2,"roam":5,"service":"talk"},{"id":5,"name":"엘리 코","role":"건설 자재점","zone":"plaza","x":-89,"y":196,"line":"기초는 수평으로. 오래 살 집이라면 창은 동쪽으로.","color":"#bc9168","pace":2.25,"roam":9,"service":"talk"},{"id":6,"name":"다니엘","role":"광물 거래소","zone":"plaza","x":180,"y":202,"line":"헤일로가 요 며칠 규석만 싹 쓸어 가더군.","color":"#81aaa4","pace":2.5,"roam":13,"service":"market"},{"id":7,"name":"오윤","role":"우주선 정비소","zone":"port","x":-212,"y":-43,"line":"선체가 열을 먹으면 팽창해. 그런데 이 균열은 차가워질 때 자랐어.","color":"#a498b9","pace":1,"roam":17,"service":"talk"},{"id":8,"name":"로지","role":"개척 은행","zone":"plaza","x":-303,"y":-132,"line":"잔고는 숨겨도 송금 시각은 못 숨겨요. 이상한 장부를 하나 봤죠.","color":"#989e80","pace":1.25,"roam":5,"service":"bank"},{"id":9,"name":"픽스","role":"궤도 오락실","zone":"plaza","x":309,"y":-121,"line":"회전등을 따라가. 중앙에 올 때 한 번만 눌러!","color":"#c28174","pace":1.5,"roam":9,"service":"game"},{"id":10,"name":"세라","role":"개척 조합장","zone":"base","x":-188,"y":70,"line":"이 땅의 첫 계약서에는 대기가 없다는 말만 열두 번 나와. 지하 얘기는 없었지.","color":"#bc9168","pace":1.75,"roam":13,"service":"research"},{"id":11,"name":"LY-9","role":"항법 인격","zone":"cabin","x":99,"y":-48,"line":"항해 기록에서 삭제된 11초를 복원 중입니다.","color":"#81aaa4","pace":2,"roam":17,"service":"talk"},{"id":12,"name":"리오","role":"공생 연구원","zone":"field","x":-153,"y":155,"line":"생물들이 안테나 쪽으로 귀를 접어. 우리에게 안 들리는 저주파일까?","color":"#a498b9","pace":2.25,"roam":5,"service":"talk"},{"id":13,"name":"맥","role":"발파 반장","zone":"mine","x":110,"y":29,"line":"발파를 멈췄는데도 암벽이 같은 박자로 응답해.","color":"#989e80","pace":2.5,"roam":9,"service":"talk"},{"id":14,"name":"주이","role":"지층 감정사","zone":"mine-2","x":110,"y":29,"line":"충돌층 아래쪽에 정밀 가공 흔적이라니. 연대가 맞지 않아.","color":"#c28174","pace":1,"roam":13,"service":"talk"},{"id":15,"name":"알마","role":"구조대장","zone":"mine-3","x":110,"y":29,"line":"사고 전 마지막 교신은 비명이 아니었어. 숫자를 읽고 있었지.","color":"#bc9168","pace":1.25,"roam":17,"service":"talk"},{"id":16,"name":"눈","role":"저온 기술자","zone":"mine-4","x":110,"y":29,"line":"서리가 낀 부분만 글자가 남아. 얼음이 주파수를 골라내는 것 같아.","color":"#81aaa4","pace":1.5,"roam":5,"service":"talk"},{"id":17,"name":"차오","role":"기업 감사관","zone":"mine-5","x":110,"y":29,"line":"검은 장부? 그보다 검은 건 구조선을 돌려보낸 서명이야.","color":"#a498b9","pace":1.75,"roam":9,"service":"talk"},{"id":18,"name":"아라","role":"심부 관측자","zone":"mine-6","x":110,"y":29,"line":"이 벽은 함선의 진동에만 반응해. 이쪽을 보고 있어.","color":"#989e80","pace":2,"roam":13,"service":"talk"},{"id":19,"name":"에단","role":"헤일로 교섭관","zone":"port","x":186,"y":183,"line":"헤일로의 경쟁사 오르트가 신호를 먼저 샀어요. 구조대가 아니라 채굴권을 보냈죠.","color":"#c28174","pace":2.25,"roam":17,"service":"talk"}],"quests":[{"id":0,"npc":0,"type":"메인","title":"01 / 잃어버린 박자","line":"수신기의 시각과 선내 시계가 어긋나요. LY-9의 항해 기록을 읽어 줘요.","goals":"talk11:1","pre":"","ending":"누락된 11초마다 제1갱도 차단기가 떨어졌어요. 맥을 찾아가요.","branch":0,"secret":"","xp":40,"cr":60,"ore":1,"tool":-1,"plan":"","choices":"","after":""},{"id":1,"npc":13,"type":"메인","title":"01 / 돌이 대답할 때","line":"송신기를 껐는데도 벽이 울린다. 광석을 떼어 내고 주이에게 단면을 보여 줘.","goals":"mine:2 talk14:1","pre":"0","ending":"반사면이 층마다 정확히 반 파장 차이야. 누군가 돌로 안테나를 만들었어.","branch":0,"secret":"","xp":43,"cr":64,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":2,"npc":10,"type":"메인","title":"01 / 행성의 귀","line":"개척지에 연구소를 세워. 광맥 밖 흙에서도 신호가 잡히는지 보자.","goals":"lab:1 dig:1","pre":"1","ending":"충돌구보다 오래된 규소 격자야. 소멸한 문명이 행성을 통째로 수신기로 썼다면?","branch":0,"secret":"","xp":46,"cr":68,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":3,"npc":0,"type":"메인","title":"02 / 원본의 주인","line":"헤일로가 원본을 요구했어요. 은행 기록과 기업의 말을 모두 들어 봐요.","goals":"talk8:1 talk19:1","pre":"2","ending":"서명했어요. 이제 우리 기록에도 당신의 선택이 남아요.","branch":0,"secret":"","xp":49,"cr":72,"ore":-1,"tool":-1,"plan":"","choices":"조합에 공개한다|기업 금고에 봉인한다","after":"조합의 수신기 수백 대가 같은 좌표를 가리켜요.|금고는 닫혔는데, 신호가 밖에서 들려요."},{"id":4,"npc":10,"type":"메인","title":"02 / 열린 주파수","line":"조합원들이 각자 수신기를 켰어. 붉은 협곡에서 반송파를 찾아 줘.","goals":"region1:1 research:1","pre":"3","ending":"한 곳에서 온 신호가 아니야. 우리가 밟는 지각 전체가 송신기야.","branch":1,"secret":"","xp":52,"cr":76,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":5,"npc":19,"type":"메인","title":"02 / 비공개 항로","line":"원본은 봉인했다. 제3갱도 구조대장의 진술과 선내 기록을 대조해.","goals":"talk15:1 talk11:1","pre":"3","ending":"우리가 지운 건 좌표였어. 첫 구조선이 아직 거기서 귀환 신호를 보내고 있거든.","branch":2,"secret":"","xp":55,"cr":80,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":6,"npc":11,"type":"메인","title":"02 / 먼저 도착한 메아리","line":"원본과 재생 신호의 도플러 편이를 비교하려면 우주항에 들렀다 돌아와야 합니다.","goals":"visitport:1 talk7:1","pre":"4|5","ending":"미래 시각은 예언이 아닙니다. 우리 항법기의 다음 송신 예약표입니다. 누가 암호를 알았을까요?","branch":0,"secret":"","xp":58,"cr":84,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":7,"npc":1,"type":"튜토리얼","title":"첫 교대","line":"첫 광물을 캐고 돌아와. 공구 관리법도 알려 주지.","goals":"mine:1","pre":"","ending":"잘했어. T에서 도구를 고쳐. 이 강화 곡괭이는 네 거야.","branch":0,"secret":"","xp":61,"cr":88,"ore":-1,"tool":1,"plan":"","choices":"","after":""},{"id":8,"npc":12,"type":"서브","title":"비늘 아래","line":"이곳 생물을 관찰하고 위협적인 개체를 제압해 표본을 확보해.","goals":"observe:1 kill:1","pre":"","ending":"감각모가 광물과 같은 주기로 떨려.","branch":0,"secret":"","xp":64,"cr":92,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":9,"npc":4,"type":"서브","title":"햇빛을 담는 상자","line":"태양광 발전기와 배터리를 직접 설치해 줘.","goals":"solar:1 cell:1","pre":"","ending":"밤을 견딜 첫 전력망이야.","branch":0,"secret":"","xp":67,"cr":96,"ore":-1,"tool":-1,"plan":"축전 모듈","choices":"","after":""},{"id":10,"npc":5,"type":"연계","title":"무인 교대","line":"광맥에 채굴기를 세우고 벨트로 첫 화물을 보내 줘.","goals":"rig:1 ship:1","pre":"9","ending":"이제 사람이 없어도 광석이 움직이는군.","branch":0,"secret":"","xp":70,"cr":100,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":11,"npc":6,"type":"서브","title":"순도 보증","line":"직접 만든 철괴 두 개를 보급함에 넣고 여기로 돌아와.","goals":"forge:1 deliver102:2","pre":"","ending":"기포 하나 없군. 이 로트는 조합이 살게.","branch":0,"secret":"","xp":73,"cr":104,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":12,"npc":7,"type":"반복","title":"귀환선 보수","line":"보급함에 구리광석 두 개를 맡겨 줘. 출항 전 방열판이 필요해.","goals":"deliver1:2","pre":"","ending":"다음 정비 때도 부탁해.","branch":0,"secret":"","xp":76,"cr":108,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":13,"npc":18,"type":"히든","title":"수면 아래의 별","line":"심연 분화구에서 벽의 무늬와 같은 구조를 찾아 줘.","goals":"region5:1 research:1","pre":"","ending":"좌표가 하나 더 있어. 지도의 바깥쪽에.","branch":0,"secret":"visitmine-6","xp":79,"cr":112,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":14,"npc":8,"type":"서브","title":"신탁의 조건","line":"은행에 예치하고 거래소에 광물을 팔아 첫 독립 장부를 만들어 봐요.","goals":"deposit:1 sell:1","pre":"","ending":"그 누구의 서명도 필요 없는 당신의 장부예요.","branch":0,"secret":"","xp":82,"cr":116,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":15,"npc":16,"type":"히든","title":"영하의 편지","line":"극저온 지대의 얼음 결정에 남아 있는 잔향을 기록해 줘.","goals":"region4:1","pre":"","ending":"짧은 두 번, 긴 한 번. 구조대의 옛 호출 부호야.","branch":0,"secret":"visitmine-4","xp":85,"cr":120,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":16,"npc":3,"type":"서브","title":"먼지 막이","line":"바람막이 벽과 출입문을 설치해 줘.","goals":"wall:1 door:1","pre":"","ending":"이제 기압 차를 시험할 수 있겠어.","branch":0,"secret":"","xp":88,"cr":124,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":17,"npc":2,"type":"서브","title":"협곡 순찰","line":"협곡에 도달하고 야생 개체 두 마리를 처치해 줘.","goals":"region1:1 kill:2","pre":"","ending":"다음 보급대는 안심하고 보내도 되겠군.","branch":0,"secret":"","xp":91,"cr":128,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":18,"npc":7,"type":"메인","title":"03 / 잔광 항법","line":"선체를 긁어낸 자리에 헤일로 화물선의 식별판이 겹쳐 있었어요. 세라와 LY-9에게 각각 대조를 맡겨 줘요.","goals":"talk10:1 talk11:1","pre":"6","ending":"번호는 같지만 두 번의 도착 사이에 이 항성은 공전 궤도를 세 바퀴 돌았어요.","branch":0,"secret":"","xp":63,"cr":90,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":19,"npc":10,"type":"메인","title":"03 / 유리 속의 시계","line":"결정 황무지에서 받은 방사선과 지하 암석의 결함을 비교하자. 갇힌 전하가 누적된 시간을 읽을 수 있어.","goals":"region3:1 dig:1 research:1","pre":"18","ending":"최초 피폭은 개척선 도착 이전이야. 신호는 우리 항로의 복사본을 이미 가지고 있었어.","branch":0,"secret":"","xp":75,"cr":112,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":20,"npc":19,"type":"메인","title":"03 / 유령 회사","line":"헤일로가 판 건 땅이 아닙니다. 송신 예약권이죠. 은행과 6갱도의 수신 기록을 대조해 봐요.","goals":"talk8:1 talk18:1","pre":"19","ending":"첫 예약자는 회사가 아니라 구조선의 자동 조난 비콘이었어요. 그런데 두 번째 서명은 당신 거군요.","branch":0,"secret":"","xp":90,"cr":140,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":21,"npc":13,"type":"서브","title":"환기구의 붉은 먼지","line":"환기구에 붙은 먼지는 광산 것이 아니야. 협곡 정찰 후 필터 보수용 철괴를 가져오게.","goals":"region1:1 deliver102:1","pre":"","ending":"필터에 얇은 비늘이 끼어 있었네. 바람이 거꾸로 불고 있어.","branch":0,"secret":"","xp":30,"cr":59,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":22,"npc":5,"type":"서브","title":"마지막 구리선","line":"북쪽 대피소에 쓸 배선이 모자랍니다. 구리를 직접 캔 뒤 배선으로 가공해 보급함에 넣어 주세요.","goals":"mine:1 deliver105:1","pre":"","ending":"문이 열렸어요. 안쪽에서 어린 대원들의 이름이 적힌 교대표가 나왔습니다.","branch":0,"secret":"","xp":42,"cr":84,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":23,"npc":11,"type":"연계","title":"운항 기록의 틈","line":"대피소의 이름을 선원 명부와 대조합니다. 정비소를 들러 제어 모듈을 전달해 주십시오.","goals":"talk7:1 deliver107:1","pre":"22","ending":"명부의 마지막 행에 승선 예정일 대신 이번 항해의 착륙 시각이 기록되어 있습니다.","branch":0,"secret":"","xp":63,"cr":130,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":24,"npc":17,"type":"히든","title":"소리 없는 우뢰","line":"분화구 번개는 소리보다 먼저 암반을 울려요. 궤도의 수신기와 비교해 주세요.","goals":"region5:1 talk0:1","pre":"","ending":"수신기의 잡음과 낙뢰 간격이 같아요. 하늘이 아니라 지하에서 시작된 방전이네요.","branch":0,"secret":"visitmine-5","xp":58,"cr":110,"ore":-1,"tool":-1,"plan":"","choices":"","after":""}],"goods":[{"shop":1,"item":"tool1","name":"강화 곡괭이","buy":120,"sell":0,"stock":1,"effect":2.4,"tier":2},{"shop":1,"item":"tool2","name":"소형 전동 채굴기","buy":240,"sell":0,"stock":1,"effect":3.2,"tier":3},{"shop":1,"item":"tool3","name":"산업용 드릴","buy":360,"sell":0,"stock":1,"effect":4,"tier":4},{"shop":1,"item":"tool4","name":"플라즈마 드릴","buy":480,"sell":0,"stock":1,"effect":5.2,"tier":5},{"shop":1,"item":"tool5","name":"위상 채굴기","buy":600,"sell":0,"stock":1,"effect":6,"tier":6},{"shop":2,"item":"attack","name":"펄스 증폭기 1","buy":160,"sell":0,"stock":1,"effect":3,"tier":1},{"shop":3,"item":"armor","name":"세라믹 장갑 1","buy":140,"sell":0,"stock":1,"effect":2,"tier":1},{"shop":2,"item":"attack","name":"펄스 증폭기 2","buy":320,"sell":0,"stock":1,"effect":6,"tier":2},{"shop":3,"item":"armor","name":"세라믹 장갑 2","buy":280,"sell":0,"stock":1,"effect":4,"tier":2},{"shop":2,"item":"attack","name":"펄스 증폭기 3","buy":480,"sell":0,"stock":1,"effect":9,"tier":3},{"shop":3,"item":"armor","name":"세라믹 장갑 3","buy":420,"sell":0,"stock":1,"effect":6,"tier":3},{"shop":7,"item":"hull","name":"선체 보강판","buy":250,"sell":0,"stock":1,"effect":5,"tier":1},{"shop":6,"item":"0","name":"철광석","buy":15,"sell":6,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"1","name":"구리광석","buy":15,"sell":6,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"2","name":"탄소질 광석","buy":15,"sell":6,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"3","name":"규석","buy":15,"sell":6,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"4","name":"수빙","buy":15,"sell":6,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"5","name":"보크사이트","buy":35,"sell":16,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"6","name":"니켈광석","buy":35,"sell":16,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"7","name":"리튬 광석","buy":35,"sell":16,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"8","name":"황철석","buy":35,"sell":16,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"9","name":"티타늄 광석","buy":55,"sell":26,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"10","name":"금광석","buy":55,"sell":26,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"11","name":"백금 광석","buy":55,"sell":26,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"12","name":"코발트 광석","buy":55,"sell":26,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"13","name":"우라늄 광석","buy":75,"sell":36,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"14","name":"이리듐 광석","buy":75,"sell":36,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"15","name":"아르곤 포집석","buy":75,"sell":36,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"16","name":"위상 결정","buy":95,"sell":46,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"17","name":"흑요 핵","buy":95,"sell":46,"stock":90,"effect":0,"tier":0},{"shop":4,"item":"100","name":"암석","buy":40,"sell":17,"stock":40,"effect":0,"tier":0},{"shop":4,"item":"101","name":"먼지","buy":41,"sell":18,"stock":40,"effect":0,"tier":0},{"shop":4,"item":"102","name":"철괴","buy":42,"sell":19,"stock":40,"effect":0,"tier":0},{"shop":4,"item":"103","name":"구리괴","buy":43,"sell":20,"stock":40,"effect":0,"tier":0},{"shop":4,"item":"104","name":"강판","buy":44,"sell":21,"stock":40,"effect":0,"tier":0},{"shop":4,"item":"105","name":"배선","buy":45,"sell":22,"stock":40,"effect":0,"tier":0},{"shop":4,"item":"106","name":"회로 부품","buy":46,"sell":23,"stock":40,"effect":0,"tier":0},{"shop":4,"item":"107","name":"제어 모듈","buy":47,"sell":24,"stock":40,"effect":0,"tier":0},{"shop":5,"item":"0","name":"철광석","buy":15,"sell":6,"stock":150,"effect":0,"tier":0},{"shop":5,"item":"1","name":"구리광석","buy":15,"sell":6,"stock":150,"effect":0,"tier":0},{"shop":5,"item":"3","name":"규석","buy":15,"sell":6,"stock":150,"effect":0,"tier":0},{"shop":6,"item":"loot키틴편","name":"키틴편","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot생체 조직","name":"생체 조직","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot규소점액","name":"규소점액","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot적색비늘","name":"적색비늘","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot인대","name":"인대","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot광물턱","name":"광물턱","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot냉각낭","name":"냉각낭","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot얼음갑각","name":"얼음갑각","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot부유막","name":"부유막","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot감각모","name":"감각모","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot포자낭","name":"포자낭","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot자기섬유","name":"자기섬유","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot현무핵","name":"현무핵","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot심연촉수","name":"심연촉수","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot중력핵","name":"중력핵","buy":0,"sell":22,"stock":0,"effect":0,"tier":0}],"jobs":[{"name":"광부","target":8,"gain":3},{"name":"탐험가","target":3,"gain":20},{"name":"사냥꾼","target":4,"gain":5},{"name":"산업 운영자","target":10,"gain":2},{"name":"상인","target":5,"gain":4}],"start":350,"threshold":150,"reach":62,"gameCost":5,"gamePrize":12,"repeatSec":180,"fee":2,"tax":3,"history":40,"gameMs":1300,"window":0.14},"subsoil":{"cell":32,"range":65,"slope":7,"body":"Aster-04","craterMargin":34,"veinMs":2300,"veinYield":1,"profiles":["풍화 퇴적층","충돌 각력암"],"loose":["암석","먼지"],"springs":[{"id":0,"max":1500,"waitSec":120,"perMinute":30,"renew":1},{"id":1,"max":1650,"waitSec":180,"perMinute":22,"renew":1},{"id":2,"max":1500,"waitSec":240,"perMinute":18,"renew":1},{"id":3,"max":1800,"waitSec":150,"perMinute":25,"renew":1},{"id":4,"max":1600,"waitSec":180,"perMinute":24,"renew":1},{"id":5,"max":1500,"waitSec":240,"perMinute":20,"renew":1}],"limits":[2,4,6,8,10,12],"layers":[{"meters":2,"ms":2600,"table":0},{"meters":4,"ms":4100,"table":0},{"meters":6,"ms":5600,"table":1},{"meters":8,"ms":7100,"table":1},{"meters":10,"ms":8600,"table":2},{"meters":12,"ms":10100,"table":2}],"strata":[{"profile":0,"capacity":12,"renew":0,"resetSec":86400},{"profile":1,"capacity":12,"renew":1,"resetSec":21600}],"drops":[{"profile":0,"table":0,"item":-3,"percent":35,"count":0,"special":0},{"profile":0,"table":0,"item":-2,"percent":25,"count":2,"special":0},{"profile":0,"table":0,"item":-1,"percent":26,"count":1,"special":0},{"profile":0,"table":0,"item":0,"percent":12,"count":1,"special":0},{"profile":0,"table":0,"item":10,"percent":2,"count":1,"special":1},{"profile":0,"table":1,"item":-3,"percent":26,"count":0,"special":0},{"profile":0,"table":1,"item":-2,"percent":19,"count":2,"special":0},{"profile":0,"table":1,"item":-1,"percent":30,"count":1,"special":0},{"profile":0,"table":1,"item":3,"percent":20,"count":1,"special":0},{"profile":0,"table":1,"item":12,"percent":5,"count":1,"special":1},{"profile":0,"table":2,"item":-3,"percent":19,"count":0,"special":0},{"profile":0,"table":2,"item":-2,"percent":11,"count":2,"special":0},{"profile":0,"table":2,"item":-1,"percent":30,"count":1,"special":0},{"profile":0,"table":2,"item":6,"percent":28,"count":1,"special":0},{"profile":0,"table":2,"item":11,"percent":12,"count":1,"special":1},{"profile":1,"table":0,"item":-3,"percent":30,"count":0,"special":0},{"profile":1,"table":0,"item":-2,"percent":18,"count":2,"special":0},{"profile":1,"table":0,"item":-1,"percent":34,"count":1,"special":0},{"profile":1,"table":0,"item":1,"percent":14,"count":1,"special":0},{"profile":1,"table":0,"item":9,"percent":4,"count":1,"special":1},{"profile":1,"table":1,"item":-3,"percent":21,"count":0,"special":0},{"profile":1,"table":1,"item":-2,"percent":13,"count":2,"special":0},{"profile":1,"table":1,"item":-1,"percent":34,"count":1,"special":0},{"profile":1,"table":1,"item":6,"percent":24,"count":1,"special":0},{"profile":1,"table":1,"item":11,"percent":8,"count":1,"special":1},{"profile":1,"table":2,"item":-3,"percent":16,"count":0,"special":0},{"profile":1,"table":2,"item":-2,"percent":9,"count":2,"special":0},{"profile":1,"table":2,"item":-1,"percent":29,"count":1,"special":0},{"profile":1,"table":2,"item":9,"percent":30,"count":1,"special":1},{"profile":1,"table":2,"item":14,"percent":16,"count":1,"special":1}]},"construction":{"refund":0.6,"relief":6,"limit":480,"storage":36,"reserves":[600,1500],"ore":[0,1,3],"nodes":[[169,107],[-486,-157],[521,-146],[-718,322],[662,349],[-94,361]],"buildings":[{"key":"pad","name":"착륙장","group":0,"w":144,"d":112,"snap":16,"cost":[[0,15],[1,6],[3,3]],"power":0,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"home","name":"거주 시설","group":0,"w":80,"d":64,"snap":8,"cost":[[0,10],[1,4],[3,2]],"power":-2,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"store","name":"창고","group":0,"w":72,"d":56,"snap":8,"cost":[[0,8],[1,3]],"power":-1,"slots":36,"ports":["in","out"],"energy":0,"recipes":[]},{"key":"lab","name":"연구 시설","group":0,"w":80,"d":64,"snap":8,"cost":[[0,9],[1,6],[3,4]],"power":-5,"slots":0,"ports":["in"],"energy":0,"recipes":[]},{"key":"bench","name":"작업대","group":0,"w":48,"d":32,"snap":8,"cost":[[0,5],[1,2]],"power":-1,"slots":4,"ports":["in","out"],"energy":0,"recipes":[]},{"key":"floor","name":"바닥재","group":1,"w":32,"d":32,"snap":8,"cost":[[0,1]],"power":0,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"wall","name":"벽체","group":1,"w":32,"d":8,"snap":4,"cost":[[0,2]],"power":0,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"door","name":"출입문","group":1,"w":32,"d":8,"snap":4,"cost":[[0,2],[1,1]],"power":-1,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"lamp","name":"조명","group":1,"w":12,"d":12,"snap":4,"cost":[[0,1],[1,1],[3,1]],"power":-1,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"fence","name":"울타리","group":1,"w":32,"d":8,"snap":4,"cost":[[0,1]],"power":0,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"drum","name":"산업용 탱크","group":1,"w":24,"d":24,"snap":4,"cost":[[0,2],[1,1]],"power":0,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"rig","name":"자동 채굴기","group":2,"w":48,"d":48,"snap":4,"cost":[[0,8],[1,4]],"power":-6,"slots":4,"ports":["out"],"energy":0,"recipes":[]},{"key":"kiln","name":"제련기","group":2,"w":48,"d":48,"snap":8,"cost":[[0,7],[1,3],[3,2]],"power":-7,"slots":6,"ports":["in","out"],"energy":0,"recipes":[]},{"key":"mill","name":"가공기","group":2,"w":64,"d":48,"snap":8,"cost":[[0,8],[1,5],[3,1]],"power":-6,"slots":6,"ports":["in","out"],"energy":0,"recipes":[]},{"key":"gen","name":"발전기","group":2,"w":48,"d":48,"snap":8,"cost":[[0,6],[1,4]],"power":20,"slots":4,"ports":["in"],"energy":0,"recipes":[]},{"key":"cell","name":"배터리","group":2,"w":32,"d":32,"snap":8,"cost":[[0,4],[1,4],[3,2]],"power":0,"slots":0,"ports":[],"energy":120,"recipes":[]},{"key":"belt","name":"컨베이어","group":3,"w":16,"d":16,"snap":4,"cost":[[0,1]],"power":-1,"slots":1,"ports":["in","out"],"energy":0,"recipes":[]},{"key":"split","name":"분배기","group":3,"w":32,"d":32,"snap":4,"cost":[[0,3],[1,2]],"power":-1,"slots":3,"ports":["in","out","leftOut","rightOut"],"energy":0,"recipes":[]},{"key":"merge","name":"합류기","group":3,"w":32,"d":32,"snap":4,"cost":[[0,3],[1,2]],"power":-1,"slots":3,"ports":["in","out","leftIn","rightIn"],"energy":0,"recipes":[]},{"key":"bore","name":"지하 굴착기","group":4,"w":48,"d":48,"snap":4,"cost":[[0,10],[1,4]],"power":-8,"slots":6,"ports":["out"],"energy":0,"recipes":[]},{"key":"assembly","name":"조립기","group":4,"w":64,"d":64,"snap":4,"cost":[[0,12],[1,6]],"power":-9,"slots":8,"ports":["in","leftIn","out"],"energy":0,"recipes":[]},{"key":"solar","name":"태양광 발전기","group":4,"w":64,"d":64,"snap":4,"cost":[[0,6],[1,4]],"power":16,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"pole","name":"전력 중계기","group":4,"w":16,"d":16,"snap":4,"cost":[[0,2],[1,2]],"power":0,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"bend","name":"곡선 벨트","group":4,"w":16,"d":16,"snap":4,"cost":[[0,1],[1,1]],"power":-1,"slots":1,"ports":["leftIn","out"],"energy":0,"recipes":[]},{"key":"reverse","name":"역곡선 벨트","group":4,"w":16,"d":16,"snap":4,"cost":[[0,1],[1,1]],"power":-1,"slots":1,"ports":["rightIn","out"],"energy":0,"recipes":[]}],"scatter":8,"requestBurst":12,"requestRate":6},"minerals":[{"id":0,"name":"철광석","grade":0,"weight":26,"units":8,"hardness":1,"regen":20,"color":"#bd836a","description":"제련 후 구조재와 기계 부품에 쓰인다."},{"id":1,"name":"구리광석","grade":0,"weight":22,"units":7,"hardness":1.1,"regen":25,"color":"#77b6a1","description":"전선과 열교환기에 쓰이는 구리의 원료."},{"id":2,"name":"탄소질 광석","grade":0,"weight":19,"units":9,"hardness":1,"regen":22,"color":"#777f91","description":"제련 환원제와 탄소 소재의 원료."},{"id":3,"name":"규석","grade":0,"weight":18,"units":7,"hardness":1.2,"regen":32,"color":"#ddd1ba","description":"유리와 반도체용 규소의 원료."},{"id":4,"name":"수빙","grade":0,"weight":15,"units":6,"hardness":1,"regen":45,"color":"#a6d5eb","description":"녹이면 물을 얻을 수 있는 얼음."},{"id":5,"name":"보크사이트","grade":1,"weight":9,"units":6,"hardness":1.55,"regen":45,"color":"#da976b","description":"가벼운 알루미늄을 추출하는 광석."},{"id":6,"name":"니켈광석","grade":1,"weight":8,"units":6,"hardness":1.7,"regen":62,"color":"#b8b986","description":"내열 합금의 원료."},{"id":7,"name":"리튬 광석","grade":1,"weight":7,"units":5,"hardness":1.6,"regen":90,"color":"#deb5ba","description":"축전지용 리튬을 함유한 광석."},{"id":8,"name":"황철석","grade":1,"weight":6,"units":6,"hardness":1.8,"regen":54,"color":"#d2b366","description":"황과 철을 함유한 황동색 결정."},{"id":9,"name":"티타늄 광석","grade":2,"weight":3,"units":5,"hardness":2.2,"regen":120,"color":"#9babc9","description":"가볍고 강한 선체 합금의 원료."},{"id":10,"name":"금광석","grade":2,"weight":2,"units":4,"hardness":2,"regen":220,"color":"#f4c867","description":"부식에 강한 전기 접점의 원료."},{"id":11,"name":"백금 광석","grade":2,"weight":1.6,"units":4,"hardness":2.4,"regen":300,"color":"#dae0e3","description":"산업용 촉매와 전극의 원료."},{"id":12,"name":"코발트 광석","grade":2,"weight":2.6,"units":4,"hardness":2.3,"regen":165,"color":"#799ed3","description":"고온 부품과 전지 소재에 쓰인다."},{"id":13,"name":"우라늄 광석","grade":3,"weight":0.8,"units":3,"hardness":3,"regen":300,"color":"#a1be75","description":"방사성 광물. 차폐 보관이 필요하다."},{"id":14,"name":"이리듐 광석","grade":3,"weight":0.5,"units":3,"hardness":3.4,"regen":900,"color":"#b7a2d0","description":"고온과 마모에 강한 금속의 원료."},{"id":15,"name":"아르곤 포집석","grade":3,"weight":0.6,"units":3,"hardness":3.2,"regen":540,"color":"#8dd4cb","description":"기공에 아르곤이 갇힌 가상 자원."},{"id":16,"name":"위상 결정","grade":4,"weight":0.16,"units":2,"hardness":4,"regen":1200,"color":"#d8a1da","description":"미확인 가상 광물. 광학 연구 대상."},{"id":17,"name":"흑요 핵","grade":4,"weight":0.1,"units":2,"hardness":4.5,"regen":3600,"color":"#907eac","description":"심부에서 발견되는 가상의 고밀도 핵."}],"shafts":[{"name":"입구 퇴적층","link":"stairs","down":[203,242],"relief":[],"rocks":[],"key":"mine","floor":1,"sites":[[-57,-40,0],[63,-34,0],[182,-30,0],[308,-29,0],[395,27,0],[-173,-31,1],[-285,-30,1],[-372,151,1],[-307,219,1],[-159,152,1],[5,154,2],[125,171,2],[334,174,2],[271,286,2],[4,310,2],[-220,305,2]],"deposits":[{"id":0,"percent":42,"units":8,"strength":1,"difficulty":1},{"id":1,"percent":27,"units":7,"strength":1.1,"difficulty":1},{"id":2,"percent":19,"units":9,"strength":1,"difficulty":1},{"id":3,"percent":12,"units":7,"strength":1.2,"difficulty":1}]},{"name":"수빙 회랑","link":"tunnel","down":[-300,241],"relief":[[-253,164,166,126,-29],[196,-64,175,112,32],[72,287,144,104,19]],"rocks":[[-401,-48],[383,14],[96,241],[-124,-66]],"key":"mine-2","floor":2,"sites":[[79,-50,0],[204,-43,0],[301,5,0],[-262,-42,1],[-333,11,1],[-320,136,1],[-165,136,1],[-55,173,2],[101,137,2],[282,135,2],[-37,299,2],[190,295,2],[-188,298,2]],"deposits":[{"id":3,"percent":31,"units":8,"strength":1.3,"difficulty":1},{"id":4,"percent":27,"units":8,"strength":1.2,"difficulty":1.08},{"id":1,"percent":22,"units":7,"strength":1.35,"difficulty":1.1},{"id":5,"percent":12,"units":6,"strength":1.6,"difficulty":1.12},{"id":8,"percent":8,"units":5,"strength":1.8,"difficulty":1.18}]},{"name":"적철 단층","link":"lift","down":[316,213],"relief":[[-196,-34,93,198,34],[180,200,105,209,-32],[-256,281,210,92,24]],"rocks":[[402,-91],[-389,36],[-65,261],[216,-106]],"key":"mine-3","floor":3,"sites":[[68,-40,0],[-79,-46,0],[-204,-39,0],[-301,9,0],[262,-38,1],[333,15,1],[165,140,1],[55,177,2],[-101,141,2],[-282,139,2],[37,303,2],[-190,299,2],[188,302,2]],"deposits":[{"id":0,"percent":28,"units":10,"strength":1.45,"difficulty":1.1},{"id":5,"percent":25,"units":7,"strength":1.7,"difficulty":1.18},{"id":6,"percent":22,"units":7,"strength":1.9,"difficulty":1.15},{"id":8,"percent":15,"units":6,"strength":2,"difficulty":1.1},{"id":7,"percent":10,"units":5,"strength":2.1,"difficulty":1.23}]},{"name":"청회암 분지","link":"stairs","down":[-226,238],"relief":[[0,175,290,204,-46],[-337,-40,142,160,29],[361,214,120,136,32]],"rocks":[[-361,0],[402,-82],[50,275],[-153,-111]],"key":"mine-4","floor":4,"sites":[[-68,-36,0],[79,-42,0],[204,-35,0],[301,13,0],[-262,-34,1],[-320,144,1],[-165,144,1],[-55,181,2],[101,145,2],[282,143,2],[-37,307,2],[190,303,2]],"deposits":[{"id":6,"percent":32,"units":8,"strength":2,"difficulty":1.18},{"id":7,"percent":25,"units":7,"strength":2.2,"difficulty":1.22},{"id":9,"percent":18,"units":5,"strength":2.7,"difficulty":1.3},{"id":12,"percent":15,"units":5,"strength":2.55,"difficulty":1.24},{"id":10,"percent":10,"units":4,"strength":2.4,"difficulty":1.36}]},{"name":"중금속 광상","link":"tunnel","down":[214,238],"relief":[[270,-56,162,136,-35],[-161,184,132,157,38],[373,254,110,106,-29]],"rocks":[[408,-113],[-401,25],[58,234],[-110,-111]],"key":"mine-5","floor":5,"sites":[[68,-32,0],[-79,-38,0],[-204,-31,0],[-301,17,0],[262,-30,1],[333,23,1],[320,148,1],[165,148,1],[55,185,2],[-101,149,2],[-282,147,2],[37,311,2],[-190,307,2]],"deposits":[{"id":9,"percent":30,"units":6,"strength":2.8,"difficulty":1.28},{"id":12,"percent":24,"units":6,"strength":2.7,"difficulty":1.3},{"id":10,"percent":19,"units":5,"strength":2.8,"difficulty":1.37},{"id":11,"percent":15,"units":5,"strength":3,"difficulty":1.42},{"id":13,"percent":7,"units":3,"strength":3.6,"difficulty":1.55},{"id":15,"percent":5,"units":3,"strength":3.8,"difficulty":1.6}]},{"name":"심부 결정동","link":"lift","down":[-270,231],"relief":[[-245,-46,135,133,-38],[0,193,145,190,43],[289,233,135,137,-39],[-327,260,112,141,25]],"rocks":[[-393,7],[400,-121],[66,251],[-138,-119]],"key":"mine-6","floor":6,"sites":[[-68,-28,0],[79,-34,0],[204,-27,0],[301,21,0],[-262,-26,1],[-320,152,1],[-165,152,1],[-55,189,2],[101,153,2],[282,151,2],[-37,315,2],[190,311,2],[-188,314,2]],"deposits":[{"id":11,"percent":42,"units":6,"strength":3.25,"difficulty":1.48},{"id":13,"percent":28,"units":4,"strength":3.9,"difficulty":1.6},{"id":15,"percent":22,"units":4,"strength":4,"difficulty":1.67},{"id":14,"percent":7,"units":3,"strength":4.4,"difficulty":1.8},{"id":16,"percent":0.9,"units":2,"strength":5,"difficulty":1.95},{"id":17,"percent":0.1,"units":2,"strength":5.6,"difficulty":2.1}]}],"mining":{"districts":["입구 광층","서부 단층","심부 광층"],"range":67,"baseMs":1650,"purityMin":70,"purityMax":100,"bonusAt":92,"normalYield":1,"bonusYield":2,"wear":1},"equipment":[{"id":0,"name":"기본 곡괭이","rating":1.8,"power":1,"tech":0.024,"labor":0.065,"period":490,"life":60,"charge":0,"cost":0,"recipe":[],"price":null},{"id":1,"name":"강화 곡괭이","rating":2.4,"power":1.28,"tech":0.03,"labor":0.07,"period":420,"life":100,"charge":0,"cost":0,"recipe":[[0,6],[1,3]],"price":null},{"id":2,"name":"소형 전동 채굴기","rating":3.2,"power":1.65,"tech":0.061,"labor":0.022,"period":155,"life":120,"charge":100,"cost":2,"recipe":[[0,8],[1,6],[6,3]],"price":null},{"id":3,"name":"산업용 드릴","rating":4,"power":2.05,"tech":0.065,"labor":0.025,"period":145,"life":160,"charge":150,"cost":3,"recipe":[[6,6],[9,4],[12,3]],"price":null},{"id":4,"name":"플라즈마 드릴","rating":5.2,"power":2.5,"tech":0.07,"labor":0.025,"period":130,"life":200,"charge":200,"cost":5,"recipe":[[9,6],[11,4],[15,2]],"price":null},{"id":5,"name":"위상 채굴기","rating":6,"power":3,"tech":0.08,"labor":0.025,"period":120,"life":240,"charge":240,"cost":8,"recipe":[[11,6],[14,3],[16,1]],"price":null}],"supplies":{"battery":{"name":"배터리 셀","recipe":[[2,1]],"restore":"charge"},"parts":{"name":"수리 부품","recipe":[[0,1]],"restore":"life"}},"character":{"speed":112,"maxSlope":1.32,"stack":99,"slots":36,"initialTool":0,"statMin":1,"statMax":8,"statBase":1,"stats":[{"code":"TEC","initial":5,"efficiency":null},{"code":"LAB","initial":5,"efficiency":null},{"code":"CAL","initial":5,"efficiency":null},{"code":"OPS","initial":5,"efficiency":null},{"code":"EXP","initial":5,"efficiency":null},{"code":"NEG","initial":5,"efficiency":null},{"code":"SUR","initial":5,"efficiency":null}],"growth":[]},"ship":{"flightSec":4.2,"skipAfter":1,"reach":101,"gateReach":98,"lockerX":-245,"lockerY":-56,"fuel":null,"fuelPerTrip":null,"payloadLimit":null},"creatures":{"width":1800,"chunk":300,"aiRadius":475,"sight":245,"refuge":118,"leash":290,"roam":84,"rest":2.6,"search":3,"retreat":20,"pace":0.38,"packGap":36,"step":0.05,"revive":3,"immunity":4,"lock":5,"hpBase":75,"hpSur":5,"armorSur":1,"speedOps":0.012,"critCal":2,"critFactor":1.8,"minDamage":1,"weapons":[{"name":"진동 칼날","attack":22,"stat":"LAB","gain":2,"reach":63,"arc":128,"delay":0.51},{"name":"펄스 방출기","attack":12,"stat":"OPS","gain":2,"reach":209,"arc":50,"delay":0.68}],"regions":[{"area":"개척지 외곽","danger":1,"population":5,"climate":"먼지 바람","span":1.14,"tempC":16,"mobility":1,"visibility":1,"gravity":1,"drain":0,"recovery":1,"output":1,"flux":0,"nativeSense":1,"nativePace":1},{"area":"붉은 협곡","danger":2,"population":9,"climate":"건열","span":0.88,"tempC":42,"mobility":1.06,"visibility":0.84,"gravity":1.03,"drain":3,"recovery":0.93,"output":1.13,"flux":0,"nativeSense":1.19,"nativePace":1.08},{"area":"현무암 고원","danger":3,"population":8,"climate":"화산재","span":1.05,"tempC":56,"mobility":0.93,"visibility":0.91,"gravity":1.17,"drain":4,"recovery":0.86,"output":0.97,"flux":0,"nativeSense":1.07,"nativePace":1.17},{"area":"결정 황무지","danger":4,"population":10,"climate":"광자 산란","span":0.83,"tempC":8,"mobility":0.97,"visibility":0.79,"gravity":0.91,"drain":1,"recovery":1.16,"output":1.21,"flux":0,"nativeSense":1.27,"nativePace":1.06},{"area":"극저온 지대","danger":5,"population":9,"climate":"빙진","span":1.18,"tempC":-68,"mobility":0.87,"visibility":0.73,"gravity":1,"drain":5,"recovery":0.79,"output":1.08,"flux":0,"nativeSense":1.3,"nativePace":1.25},{"area":"심연 분화구","danger":6,"population":11,"climate":"산성 안개","span":1.09,"tempC":31,"mobility":0.98,"visibility":0.88,"gravity":1.26,"drain":3,"recovery":0.9,"output":0.88,"flux":0,"nativeSense":1.15,"nativePace":1.22},{"area":"미확인 구역","danger":7,"population":10,"climate":"중력 이상","span":0.83,"tempC":-22,"mobility":1,"visibility":0.83,"gravity":0.94,"drain":4,"recovery":0.91,"output":1.09,"flux":0.44,"nativeSense":1.3,"nativePace":1.19}],"ranks":[{"name":"일반","percent":81,"factor":1,"scale":1},{"name":"희귀","percent":12,"factor":1.35,"scale":1.1},{"name":"변이","percent":6,"factor":1.7,"scale":1.28},{"name":"보스","percent":1,"factor":3,"scale":1.55}],"species":[{"id":0,"name":"먼지 크롤러","hp":34,"attack":8,"speed":49,"armor":0,"temper":"온순","pack":2,"reach":25,"sense":130,"delay":1.6,"wind":0.5,"xp":8,"respawn":22,"style":"물기"},{"id":1,"name":"실리카 슬러그","hp":56,"attack":11,"speed":24,"armor":2,"temper":"방어","pack":1,"reach":38,"sense":135,"delay":2.2,"wind":0.8,"xp":16,"respawn":25,"style":"타격"},{"id":2,"name":"협곡 도마뱀","hp":72,"attack":15,"speed":66,"armor":3,"temper":"방어","pack":1,"reach":39,"sense":140,"delay":1.35,"wind":0.5,"xp":24,"respawn":28,"style":"물기"},{"id":3,"name":"협곡 러너","hp":60,"attack":17,"speed":98,"armor":1,"temper":"선공","pack":2,"reach":31,"sense":145,"delay":1,"wind":0.32,"xp":32,"respawn":31,"style":"돌진"},{"id":4,"name":"광맥 천공충","hp":96,"attack":21,"speed":52,"armor":6,"temper":"선공","pack":1,"reach":44,"sense":150,"delay":1.4,"wind":0.6,"xp":40,"respawn":34,"style":"돌진"},{"id":5,"name":"서리 진드기","hp":90,"attack":37,"speed":94,"armor":4,"temper":"선공","pack":2,"reach":27,"sense":155,"delay":1,"wind":0.3,"xp":48,"respawn":37,"style":"물기"},{"id":6,"name":"빙판 등딱지","hp":203,"attack":49,"speed":33,"armor":11,"temper":"방어","pack":1,"reach":48,"sense":160,"delay":2,"wind":0.7,"xp":56,"respawn":40,"style":"충격파"},{"id":7,"name":"부유 젤리","hp":92,"attack":27,"speed":42,"armor":3,"temper":"온순","pack":1,"reach":115,"sense":165,"delay":2,"wind":0.74,"xp":64,"respawn":43,"style":"투사"},{"id":8,"name":"동굴 스토커","hp":140,"attack":40,"speed":85,"armor":7,"temper":"선공","pack":1,"reach":37,"sense":170,"delay":1.1,"wind":0.4,"xp":72,"respawn":46,"style":"돌진"},{"id":9,"name":"방사선 포자체","hp":170,"attack":71,"speed":31,"armor":6,"temper":"방어","pack":1,"reach":137,"sense":175,"delay":2.3,"wind":0.85,"xp":80,"respawn":49,"style":"투사"},{"id":10,"name":"자기장 레이","hp":152,"attack":89,"speed":105,"armor":7,"temper":"선공","pack":1,"reach":154,"sense":180,"delay":1.7,"wind":0.58,"xp":88,"respawn":52,"style":"투사"},{"id":11,"name":"현무암 거수","hp":220,"attack":39,"speed":29,"armor":10,"temper":"방어","pack":1,"reach":65,"sense":185,"delay":2.5,"wind":1,"xp":96,"respawn":55,"style":"충격파"},{"id":12,"name":"심연 촉수체","hp":285,"attack":117,"speed":44,"armor":12,"temper":"선공","pack":1,"reach":98,"sense":190,"delay":2,"wind":0.7,"xp":104,"respawn":58,"style":"타격"},{"id":13,"name":"사건지평선 유생","hp":370,"attack":174,"speed":97,"armor":14,"temper":"선공","pack":1,"reach":110,"sense":195,"delay":1.35,"wind":0.45,"xp":112,"respawn":61,"style":"충격파"}],"spawns":[{"id":0,"area":"개척지 외곽","percent":70},{"id":1,"area":"개척지 외곽","percent":30},{"id":2,"area":"붉은 협곡","percent":50},{"id":3,"area":"붉은 협곡","percent":35},{"id":4,"area":"붉은 협곡","percent":15},{"id":4,"area":"현무암 고원","percent":53},{"id":3,"area":"현무암 고원","percent":27},{"id":11,"area":"현무암 고원","percent":20},{"id":7,"area":"결정 황무지","percent":52},{"id":4,"area":"결정 황무지","percent":25},{"id":8,"area":"결정 황무지","percent":23},{"id":5,"area":"극저온 지대","percent":53},{"id":6,"area":"극저온 지대","percent":32},{"id":7,"area":"극저온 지대","percent":15},{"id":8,"area":"심연 분화구","percent":34},{"id":9,"area":"심연 분화구","percent":41},{"id":12,"area":"심연 분화구","percent":25},{"id":10,"area":"미확인 구역","percent":45},{"id":12,"area":"미확인 구역","percent":30},{"id":13,"area":"미확인 구역","percent":25}],"loot":[{"id":0,"group":"표본","item":"키틴편","count":1,"percent":80},{"id":0,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":1,"group":"표본","item":"규소점액","count":1,"percent":80},{"id":1,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":2,"group":"표본","item":"적색비늘","count":1,"percent":80},{"id":2,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":3,"group":"표본","item":"인대","count":1,"percent":80},{"id":3,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":4,"group":"표본","item":"광물턱","count":1,"percent":80},{"id":4,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":5,"group":"표본","item":"냉각낭","count":1,"percent":80},{"id":5,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":6,"group":"표본","item":"얼음갑각","count":1,"percent":80},{"id":6,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":7,"group":"표본","item":"부유막","count":1,"percent":80},{"id":7,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":8,"group":"표본","item":"감각모","count":1,"percent":80},{"id":8,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":9,"group":"표본","item":"포자낭","count":1,"percent":80},{"id":9,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":10,"group":"표본","item":"자기섬유","count":1,"percent":80},{"id":10,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":11,"group":"표본","item":"현무핵","count":1,"percent":80},{"id":11,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":12,"group":"표본","item":"심연촉수","count":1,"percent":80},{"id":12,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":13,"group":"표본","item":"중력핵","count":1,"percent":80},{"id":13,"group":"표본","item":"생체 조직","count":2,"percent":20}],"chargeSpeed":178,"evadeRadius":31,"capacity":100,"regenRate":12,"shotCost":9,"exhaustedPace":0.71,"thermalLimit":22,"thermalLoss":0.008,"pulseSec":7,"flank":0.46,"north":960,"south":1088,"stepRise":5,"stepRun":12,"walkSample":1.4},"factory":{"recipes":[],"tickMs":250,"offlineSec":14400,"saveSec":8,"wire":320,"reach":130,"fuel":2,"fuelSec":120,"solarSec":600,"minSun":0.35,"chargeKW":12,"rigSec":4,"rigUnits":1,"boreSec":6,"upgrade":[[0,4],[1,2]],"tiers":[{"speed":1,"yield":1,"watts":1,"beltSec":1,"batch":1,"layer":0},{"speed":1.5,"yield":2,"watts":1.6,"beltSec":0.5,"batch":2,"layer":2},{"speed":2,"yield":3,"watts":2.4,"beltSec":0.25,"batch":4,"layer":5}],"goods":[{"id":100,"name":"암석"},{"id":101,"name":"먼지"},{"id":102,"name":"철괴"},{"id":103,"name":"구리괴"},{"id":104,"name":"강판"},{"id":105,"name":"배선"},{"id":106,"name":"회로 부품"},{"id":107,"name":"제어 모듈"}],"plans":[{"machine":"kiln","product":102,"amount":2,"seconds":5,"kw":7,"materials":[[0,3]]},{"machine":"kiln","product":103,"amount":2,"seconds":5,"kw":7,"materials":[[1,3]]},{"machine":"mill","product":104,"amount":1,"seconds":4,"kw":6,"materials":[[102,2]]},{"machine":"mill","product":105,"amount":2,"seconds":4,"kw":6,"materials":[[103,1]]},{"machine":"assembly","product":106,"amount":1,"seconds":6,"kw":9,"materials":[[105,2],[104,1]]},{"machine":"assembly","product":107,"amount":1,"seconds":9,"kw":10,"materials":[[106,2],[104,1]]}]},"economy":{"prices":[],"feePercent":null,"taxPercent":null,"rewards":[]}}
+const balance={"frontier":{"npcs":[{"id":0,"name":"한서린","role":"신호 분석관","zone":"plaza","x":0,"y":46,"line":"밤마다 수신기가 내일 날짜를 찍어요. 시계를 세 번이나 바꿨는데도.","color":"#bc9168","pace":1,"roam":5,"service":"talk"},{"id":1,"name":"노아 린","role":"채굴 장비점","zone":"plaza","x":-178,"y":-34,"line":"손목부터 지켜. 곡괭이는 고쳐도 손목은 오래 걸려.","color":"#81aaa4","pace":1.25,"roam":9,"service":"talk"},{"id":2,"name":"이라 벡","role":"무기점","zone":"plaza","x":186,"y":-34,"line":"먼저 소리를 들어. 협곡에서는 반사음이 한 발 더 쏜다.","color":"#a498b9","pace":1.5,"roam":13,"service":"talk"},{"id":3,"name":"타오","role":"방어구점","zone":"plaza","x":-434,"y":151,"line":"이 판재의 흠집은 내가 냈지. 진공에서 깨질 놈은 미리 걸러야 해.","color":"#989e80","pace":1.75,"roam":17,"service":"talk"},{"id":4,"name":"민재","role":"산업 설비점","zone":"plaza","x":280,"y":193,"line":"회로에 내 이름 대신 딸의 별자리를 새겼어.","color":"#c28174","pace":2,"roam":5,"service":"talk"},{"id":5,"name":"엘리 코","role":"건설 자재점","zone":"plaza","x":-89,"y":196,"line":"기초는 수평으로. 오래 살 집이라면 창은 동쪽으로.","color":"#bc9168","pace":2.25,"roam":9,"service":"talk"},{"id":6,"name":"다니엘","role":"광물 거래소","zone":"plaza","x":180,"y":202,"line":"헤일로가 요 며칠 규석만 싹 쓸어 가더군.","color":"#81aaa4","pace":2.5,"roam":13,"service":"market"},{"id":7,"name":"오윤","role":"우주선 정비소","zone":"port","x":-212,"y":-43,"line":"선체가 열을 먹으면 팽창해. 그런데 이 균열은 차가워질 때 자랐어.","color":"#a498b9","pace":1,"roam":17,"service":"talk"},{"id":8,"name":"로지","role":"개척 은행","zone":"plaza","x":-303,"y":-132,"line":"잔고는 숨겨도 송금 시각은 못 숨겨요. 이상한 장부를 하나 봤죠.","color":"#989e80","pace":1.25,"roam":5,"service":"bank"},{"id":9,"name":"픽스","role":"궤도 오락실","zone":"plaza","x":309,"y":-121,"line":"회전등을 따라가. 중앙에 올 때 한 번만 눌러!","color":"#c28174","pace":1.5,"roam":9,"service":"game"},{"id":10,"name":"세라","role":"개척 조합장","zone":"base","x":-188,"y":70,"line":"이 땅의 첫 계약서에는 대기가 없다는 말만 열두 번 나와. 지하 얘기는 없었지.","color":"#bc9168","pace":1.75,"roam":13,"service":"research"},{"id":11,"name":"LY-9","role":"항법 인격","zone":"cabin","x":99,"y":-48,"line":"항해 기록에서 삭제된 11초를 복원 중입니다.","color":"#81aaa4","pace":2,"roam":17,"service":"talk"},{"id":12,"name":"리오","role":"공생 연구원","zone":"field","x":-153,"y":155,"line":"생물들이 안테나 쪽으로 귀를 접어. 우리에게 안 들리는 저주파일까?","color":"#a498b9","pace":2.25,"roam":5,"service":"talk"},{"id":13,"name":"맥","role":"발파 반장","zone":"mine","x":110,"y":29,"line":"발파를 멈췄는데도 암벽이 같은 박자로 응답해.","color":"#989e80","pace":2.5,"roam":9,"service":"talk"},{"id":14,"name":"주이","role":"지층 감정사","zone":"mine-2","x":110,"y":29,"line":"충돌층 아래쪽에 정밀 가공 흔적이라니. 연대가 맞지 않아.","color":"#c28174","pace":1,"roam":13,"service":"talk"},{"id":15,"name":"알마","role":"구조대장","zone":"mine-3","x":110,"y":29,"line":"사고 전 마지막 교신은 비명이 아니었어. 숫자를 읽고 있었지.","color":"#bc9168","pace":1.25,"roam":17,"service":"talk"},{"id":16,"name":"눈","role":"저온 기술자","zone":"mine-4","x":110,"y":29,"line":"서리가 낀 부분만 글자가 남아. 얼음이 주파수를 골라내는 것 같아.","color":"#81aaa4","pace":1.5,"roam":5,"service":"talk"},{"id":17,"name":"차오","role":"기업 감사관","zone":"mine-5","x":110,"y":29,"line":"검은 장부? 그보다 검은 건 구조선을 돌려보낸 서명이야.","color":"#a498b9","pace":1.75,"roam":9,"service":"talk"},{"id":18,"name":"아라","role":"심부 관측자","zone":"mine-6","x":110,"y":29,"line":"이 벽은 함선의 진동에만 반응해. 이쪽을 보고 있어.","color":"#989e80","pace":2,"roam":13,"service":"talk"},{"id":19,"name":"에단","role":"헤일로 교섭관","zone":"port","x":186,"y":183,"line":"헤일로의 경쟁사 오르트가 신호를 먼저 샀어요. 구조대가 아니라 채굴권을 보냈죠.","color":"#c28174","pace":2.25,"roam":17,"service":"talk"}],"quests":[{"id":0,"npc":0,"type":"메인","title":"01 / 잃어버린 박자","line":"수신기의 시각과 선내 시계가 어긋나요. LY-9의 항해 기록을 읽어 줘요.","goals":"talk11:1","pre":"","ending":"누락된 11초마다 제1갱도 차단기가 떨어졌어요. 맥을 찾아가요.","branch":0,"secret":"","xp":40,"cr":60,"ore":1,"tool":-1,"plan":"","choices":"","after":""},{"id":1,"npc":13,"type":"메인","title":"01 / 돌이 대답할 때","line":"송신기를 껐는데도 벽이 울린다. 광석을 떼어 내고 주이에게 단면을 보여 줘.","goals":"mine:2 talk14:1","pre":"0","ending":"반사면이 층마다 정확히 반 파장 차이야. 누군가 돌로 안테나를 만들었어.","branch":0,"secret":"","xp":43,"cr":64,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":2,"npc":10,"type":"메인","title":"01 / 행성의 귀","line":"개척지에 연구소를 세워. 광맥 밖 흙에서도 신호가 잡히는지 보자.","goals":"lab:1 dig:1","pre":"1","ending":"충돌구보다 오래된 규소 격자야. 소멸한 문명이 행성을 통째로 수신기로 썼다면?","branch":0,"secret":"","xp":46,"cr":68,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":3,"npc":0,"type":"메인","title":"02 / 원본의 주인","line":"헤일로가 원본을 요구했어요. 은행 기록과 기업의 말을 모두 들어 봐요.","goals":"talk8:1 talk19:1","pre":"2","ending":"서명했어요. 이제 우리 기록에도 당신의 선택이 남아요.","branch":0,"secret":"","xp":49,"cr":72,"ore":-1,"tool":-1,"plan":"","choices":"조합에 공개한다|기업 금고에 봉인한다","after":"조합의 수신기 수백 대가 같은 좌표를 가리켜요.|금고는 닫혔는데, 신호가 밖에서 들려요."},{"id":4,"npc":10,"type":"메인","title":"02 / 열린 주파수","line":"조합원들이 각자 수신기를 켰어. 붉은 협곡에서 반송파를 찾아 줘.","goals":"region1:1 research:1","pre":"3","ending":"한 곳에서 온 신호가 아니야. 우리가 밟는 지각 전체가 송신기야.","branch":1,"secret":"","xp":52,"cr":76,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":5,"npc":19,"type":"메인","title":"02 / 비공개 항로","line":"원본은 봉인했다. 제3갱도 구조대장의 진술과 선내 기록을 대조해.","goals":"talk15:1 talk11:1","pre":"3","ending":"우리가 지운 건 좌표였어. 첫 구조선이 아직 거기서 귀환 신호를 보내고 있거든.","branch":2,"secret":"","xp":55,"cr":80,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":6,"npc":11,"type":"메인","title":"02 / 먼저 도착한 메아리","line":"원본과 재생 신호의 도플러 편이를 비교하려면 우주항에 들렀다 돌아와야 합니다.","goals":"visitport:1 talk7:1","pre":"4|5","ending":"미래 시각은 예언이 아닙니다. 우리 항법기의 다음 송신 예약표입니다. 누가 암호를 알았을까요?","branch":0,"secret":"","xp":58,"cr":84,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":7,"npc":1,"type":"튜토리얼","title":"첫 교대","line":"첫 광물을 캐고 돌아와. 공구 관리법도 알려 주지.","goals":"mine:1","pre":"","ending":"잘했어. T에서 도구를 고쳐. 이 강화 곡괭이는 네 거야.","branch":0,"secret":"","xp":61,"cr":88,"ore":-1,"tool":1,"plan":"","choices":"","after":""},{"id":8,"npc":12,"type":"서브","title":"비늘 아래","line":"이곳 생물을 관찰하고 위협적인 개체를 제압해 표본을 확보해.","goals":"observe:1 kill:1","pre":"","ending":"감각모가 광물과 같은 주기로 떨려.","branch":0,"secret":"","xp":64,"cr":92,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":9,"npc":4,"type":"서브","title":"햇빛을 담는 상자","line":"태양광 발전기와 배터리를 직접 설치해 줘.","goals":"solar:1 cell:1","pre":"","ending":"밤을 견딜 첫 전력망이야.","branch":0,"secret":"","xp":67,"cr":96,"ore":-1,"tool":-1,"plan":"축전 모듈","choices":"","after":""},{"id":10,"npc":5,"type":"연계","title":"무인 교대","line":"광맥에 채굴기를 세우고 벨트로 첫 화물을 보내 줘.","goals":"rig:1 ship:1","pre":"9","ending":"이제 사람이 없어도 광석이 움직이는군.","branch":0,"secret":"","xp":70,"cr":100,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":11,"npc":6,"type":"서브","title":"순도 보증","line":"직접 만든 철괴 두 개를 보급함에 넣고 여기로 돌아와.","goals":"forge:1 deliver102:2","pre":"","ending":"기포 하나 없군. 이 로트는 조합이 살게.","branch":0,"secret":"","xp":73,"cr":104,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":12,"npc":7,"type":"반복","title":"귀환선 보수","line":"보급함에 구리광석 두 개를 맡겨 줘. 출항 전 방열판이 필요해.","goals":"deliver1:2","pre":"","ending":"다음 정비 때도 부탁해.","branch":0,"secret":"","xp":76,"cr":108,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":13,"npc":18,"type":"히든","title":"수면 아래의 별","line":"심연 분화구에서 벽의 무늬와 같은 구조를 찾아 줘.","goals":"region5:1 research:1","pre":"","ending":"좌표가 하나 더 있어. 지도의 바깥쪽에.","branch":0,"secret":"visitmine-6","xp":79,"cr":112,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":14,"npc":8,"type":"서브","title":"신탁의 조건","line":"은행에 예치하고 거래소에 광물을 팔아 첫 독립 장부를 만들어 봐요.","goals":"deposit:1 sell:1","pre":"","ending":"그 누구의 서명도 필요 없는 당신의 장부예요.","branch":0,"secret":"","xp":82,"cr":116,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":15,"npc":16,"type":"히든","title":"영하의 편지","line":"극저온 지대의 얼음 결정에 남아 있는 잔향을 기록해 줘.","goals":"region4:1","pre":"","ending":"짧은 두 번, 긴 한 번. 구조대의 옛 호출 부호야.","branch":0,"secret":"visitmine-4","xp":85,"cr":120,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":16,"npc":3,"type":"서브","title":"먼지 막이","line":"바람막이 벽과 출입문을 설치해 줘.","goals":"wall:1 door:1","pre":"","ending":"이제 기압 차를 시험할 수 있겠어.","branch":0,"secret":"","xp":88,"cr":124,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":17,"npc":2,"type":"서브","title":"협곡 순찰","line":"협곡에 도달하고 야생 개체 두 마리를 처치해 줘.","goals":"region1:1 kill:2","pre":"","ending":"다음 보급대는 안심하고 보내도 되겠군.","branch":0,"secret":"","xp":91,"cr":128,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":18,"npc":7,"type":"메인","title":"03 / 잔광 항법","line":"선체를 긁어낸 자리에 헤일로 화물선의 식별판이 겹쳐 있었어요. 세라와 LY-9에게 각각 대조를 맡겨 줘요.","goals":"talk10:1 talk11:1","pre":"6","ending":"번호는 같지만 두 번의 도착 사이에 이 항성은 공전 궤도를 세 바퀴 돌았어요.","branch":0,"secret":"","xp":63,"cr":90,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":19,"npc":10,"type":"메인","title":"03 / 유리 속의 시계","line":"결정 황무지에서 받은 방사선과 지하 암석의 결함을 비교하자. 갇힌 전하가 누적된 시간을 읽을 수 있어.","goals":"region3:1 dig:1 research:1","pre":"18","ending":"최초 피폭은 개척선 도착 이전이야. 신호는 우리 항로의 복사본을 이미 가지고 있었어.","branch":0,"secret":"","xp":75,"cr":112,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":20,"npc":19,"type":"메인","title":"03 / 유령 회사","line":"헤일로가 판 건 땅이 아닙니다. 송신 예약권이죠. 은행과 6갱도의 수신 기록을 대조해 봐요.","goals":"talk8:1 talk18:1","pre":"19","ending":"첫 예약자는 회사가 아니라 구조선의 자동 조난 비콘이었어요. 그런데 두 번째 서명은 당신 거군요.","branch":0,"secret":"","xp":90,"cr":140,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":21,"npc":13,"type":"서브","title":"환기구의 붉은 먼지","line":"환기구에 붙은 먼지는 광산 것이 아니야. 협곡 정찰 후 필터 보수용 철괴를 가져오게.","goals":"region1:1 deliver102:1","pre":"","ending":"필터에 얇은 비늘이 끼어 있었네. 바람이 거꾸로 불고 있어.","branch":0,"secret":"","xp":30,"cr":59,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":22,"npc":5,"type":"서브","title":"마지막 구리선","line":"북쪽 대피소에 쓸 배선이 모자랍니다. 구리를 직접 캔 뒤 배선으로 가공해 보급함에 넣어 주세요.","goals":"mine:1 deliver105:1","pre":"","ending":"문이 열렸어요. 안쪽에서 어린 대원들의 이름이 적힌 교대표가 나왔습니다.","branch":0,"secret":"","xp":42,"cr":84,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":23,"npc":11,"type":"연계","title":"운항 기록의 틈","line":"대피소의 이름을 선원 명부와 대조합니다. 정비소를 들러 제어 모듈을 전달해 주십시오.","goals":"talk7:1 deliver107:1","pre":"22","ending":"명부의 마지막 행에 승선 예정일 대신 이번 항해의 착륙 시각이 기록되어 있습니다.","branch":0,"secret":"","xp":63,"cr":130,"ore":-1,"tool":-1,"plan":"","choices":"","after":""},{"id":24,"npc":17,"type":"히든","title":"소리 없는 우뢰","line":"분화구 번개는 소리보다 먼저 암반을 울려요. 궤도의 수신기와 비교해 주세요.","goals":"region5:1 talk0:1","pre":"","ending":"수신기의 잡음과 낙뢰 간격이 같아요. 하늘이 아니라 지하에서 시작된 방전이네요.","branch":0,"secret":"visitmine-5","xp":58,"cr":110,"ore":-1,"tool":-1,"plan":"","choices":"","after":""}],"goods":[{"shop":1,"item":"tool1","name":"강화 곡괭이","buy":120,"sell":0,"stock":1,"effect":2.4,"tier":2},{"shop":1,"item":"tool2","name":"소형 전동 채굴기","buy":240,"sell":0,"stock":1,"effect":3.2,"tier":3},{"shop":1,"item":"tool3","name":"산업용 드릴","buy":360,"sell":0,"stock":1,"effect":4,"tier":4},{"shop":1,"item":"tool4","name":"플라즈마 드릴","buy":480,"sell":0,"stock":1,"effect":5.2,"tier":5},{"shop":1,"item":"tool5","name":"위상 채굴기","buy":600,"sell":0,"stock":1,"effect":6,"tier":6},{"shop":2,"item":"attack","name":"펄스 증폭기 1","buy":160,"sell":0,"stock":1,"effect":3,"tier":1},{"shop":3,"item":"armor","name":"세라믹 장갑 1","buy":140,"sell":0,"stock":1,"effect":2,"tier":1},{"shop":2,"item":"attack","name":"펄스 증폭기 2","buy":320,"sell":0,"stock":1,"effect":6,"tier":2},{"shop":3,"item":"armor","name":"세라믹 장갑 2","buy":280,"sell":0,"stock":1,"effect":4,"tier":2},{"shop":2,"item":"attack","name":"펄스 증폭기 3","buy":480,"sell":0,"stock":1,"effect":9,"tier":3},{"shop":3,"item":"armor","name":"세라믹 장갑 3","buy":420,"sell":0,"stock":1,"effect":6,"tier":3},{"shop":7,"item":"hull","name":"선체 보강판","buy":250,"sell":0,"stock":1,"effect":5,"tier":1},{"shop":6,"item":"0","name":"철광석","buy":15,"sell":6,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"1","name":"구리광석","buy":15,"sell":6,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"2","name":"탄소질 광석","buy":15,"sell":6,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"3","name":"규석","buy":15,"sell":6,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"4","name":"수빙","buy":15,"sell":6,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"5","name":"보크사이트","buy":35,"sell":16,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"6","name":"니켈광석","buy":35,"sell":16,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"7","name":"리튬 광석","buy":35,"sell":16,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"8","name":"황철석","buy":35,"sell":16,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"9","name":"티타늄 광석","buy":55,"sell":26,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"10","name":"금광석","buy":55,"sell":26,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"11","name":"백금 광석","buy":55,"sell":26,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"12","name":"코발트 광석","buy":55,"sell":26,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"13","name":"우라늄 광석","buy":75,"sell":36,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"14","name":"이리듐 광석","buy":75,"sell":36,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"15","name":"아르곤 포집석","buy":75,"sell":36,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"16","name":"위상 결정","buy":95,"sell":46,"stock":90,"effect":0,"tier":0},{"shop":6,"item":"17","name":"흑요 핵","buy":95,"sell":46,"stock":90,"effect":0,"tier":0},{"shop":4,"item":"100","name":"암석","buy":40,"sell":17,"stock":40,"effect":0,"tier":0},{"shop":4,"item":"101","name":"먼지","buy":41,"sell":18,"stock":40,"effect":0,"tier":0},{"shop":4,"item":"102","name":"철괴","buy":42,"sell":19,"stock":40,"effect":0,"tier":0},{"shop":4,"item":"103","name":"구리괴","buy":43,"sell":20,"stock":40,"effect":0,"tier":0},{"shop":4,"item":"104","name":"강판","buy":44,"sell":21,"stock":40,"effect":0,"tier":0},{"shop":4,"item":"105","name":"배선","buy":45,"sell":22,"stock":40,"effect":0,"tier":0},{"shop":4,"item":"106","name":"회로 부품","buy":46,"sell":23,"stock":40,"effect":0,"tier":0},{"shop":4,"item":"107","name":"제어 모듈","buy":47,"sell":24,"stock":40,"effect":0,"tier":0},{"shop":5,"item":"0","name":"철광석","buy":15,"sell":6,"stock":150,"effect":0,"tier":0},{"shop":5,"item":"1","name":"구리광석","buy":15,"sell":6,"stock":150,"effect":0,"tier":0},{"shop":5,"item":"3","name":"규석","buy":15,"sell":6,"stock":150,"effect":0,"tier":0},{"shop":6,"item":"loot키틴편","name":"키틴편","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot생체 조직","name":"생체 조직","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot규소점액","name":"규소점액","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot적색비늘","name":"적색비늘","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot인대","name":"인대","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot광물턱","name":"광물턱","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot냉각낭","name":"냉각낭","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot얼음갑각","name":"얼음갑각","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot부유막","name":"부유막","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot감각모","name":"감각모","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot포자낭","name":"포자낭","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot자기섬유","name":"자기섬유","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot현무핵","name":"현무핵","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot심연촉수","name":"심연촉수","buy":0,"sell":22,"stock":0,"effect":0,"tier":0},{"shop":6,"item":"loot중력핵","name":"중력핵","buy":0,"sell":22,"stock":0,"effect":0,"tier":0}],"jobs":[{"name":"광부","target":8,"gain":3},{"name":"탐험가","target":3,"gain":20},{"name":"사냥꾼","target":4,"gain":5},{"name":"산업 운영자","target":10,"gain":2},{"name":"상인","target":5,"gain":4}],"start":350,"threshold":150,"reach":62,"gameCost":5,"gamePrize":12,"repeatSec":180,"fee":2,"tax":3,"history":40,"gameMs":1300,"window":0.14},"subsoil":{"cell":32,"range":65,"slope":7,"body":"Aster-04","craterMargin":34,"veinMs":2300,"veinYield":1,"profiles":["풍화 퇴적층","충돌 각력암"],"loose":["암석","먼지"],"springs":[{"id":0,"max":1500,"waitSec":120,"perMinute":30,"renew":1},{"id":1,"max":1650,"waitSec":180,"perMinute":22,"renew":1},{"id":2,"max":1500,"waitSec":240,"perMinute":18,"renew":1},{"id":3,"max":1800,"waitSec":150,"perMinute":25,"renew":1},{"id":4,"max":1600,"waitSec":180,"perMinute":24,"renew":1},{"id":5,"max":1500,"waitSec":240,"perMinute":20,"renew":1}],"limits":[2,4,6,8,10,12],"layers":[{"meters":2,"ms":2600,"table":0},{"meters":4,"ms":4100,"table":0},{"meters":6,"ms":5600,"table":1},{"meters":8,"ms":7100,"table":1},{"meters":10,"ms":8600,"table":2},{"meters":12,"ms":10100,"table":2}],"strata":[{"profile":0,"capacity":12,"renew":0,"resetSec":86400},{"profile":1,"capacity":12,"renew":1,"resetSec":21600}],"drops":[{"profile":0,"table":0,"item":-3,"percent":35,"count":0,"special":0},{"profile":0,"table":0,"item":-2,"percent":25,"count":2,"special":0},{"profile":0,"table":0,"item":-1,"percent":26,"count":1,"special":0},{"profile":0,"table":0,"item":0,"percent":12,"count":1,"special":0},{"profile":0,"table":0,"item":10,"percent":2,"count":1,"special":1},{"profile":0,"table":1,"item":-3,"percent":26,"count":0,"special":0},{"profile":0,"table":1,"item":-2,"percent":19,"count":2,"special":0},{"profile":0,"table":1,"item":-1,"percent":30,"count":1,"special":0},{"profile":0,"table":1,"item":3,"percent":20,"count":1,"special":0},{"profile":0,"table":1,"item":12,"percent":5,"count":1,"special":1},{"profile":0,"table":2,"item":-3,"percent":19,"count":0,"special":0},{"profile":0,"table":2,"item":-2,"percent":11,"count":2,"special":0},{"profile":0,"table":2,"item":-1,"percent":30,"count":1,"special":0},{"profile":0,"table":2,"item":6,"percent":28,"count":1,"special":0},{"profile":0,"table":2,"item":11,"percent":12,"count":1,"special":1},{"profile":1,"table":0,"item":-3,"percent":30,"count":0,"special":0},{"profile":1,"table":0,"item":-2,"percent":18,"count":2,"special":0},{"profile":1,"table":0,"item":-1,"percent":34,"count":1,"special":0},{"profile":1,"table":0,"item":1,"percent":14,"count":1,"special":0},{"profile":1,"table":0,"item":9,"percent":4,"count":1,"special":1},{"profile":1,"table":1,"item":-3,"percent":21,"count":0,"special":0},{"profile":1,"table":1,"item":-2,"percent":13,"count":2,"special":0},{"profile":1,"table":1,"item":-1,"percent":34,"count":1,"special":0},{"profile":1,"table":1,"item":6,"percent":24,"count":1,"special":0},{"profile":1,"table":1,"item":11,"percent":8,"count":1,"special":1},{"profile":1,"table":2,"item":-3,"percent":16,"count":0,"special":0},{"profile":1,"table":2,"item":-2,"percent":9,"count":2,"special":0},{"profile":1,"table":2,"item":-1,"percent":29,"count":1,"special":0},{"profile":1,"table":2,"item":9,"percent":30,"count":1,"special":1},{"profile":1,"table":2,"item":14,"percent":16,"count":1,"special":1}]},"construction":{"refund":0.6,"relief":6,"limit":480,"storage":36,"reserves":[600,1500],"ore":[0,1,3],"nodes":[[169,107],[-486,-157],[521,-146],[-718,322],[662,349],[-94,361]],"buildings":[{"key":"pad","name":"착륙장","group":0,"w":144,"d":112,"snap":16,"cost":[[0,15],[1,6],[3,3]],"power":0,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"home","name":"거주 시설","group":0,"w":80,"d":64,"snap":8,"cost":[[0,10],[1,4],[3,2]],"power":-2,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"store","name":"창고","group":0,"w":72,"d":56,"snap":8,"cost":[[0,8],[1,3]],"power":-1,"slots":36,"ports":["in","out"],"energy":0,"recipes":[]},{"key":"lab","name":"연구 시설","group":0,"w":80,"d":64,"snap":8,"cost":[[0,9],[1,6],[3,4]],"power":-5,"slots":0,"ports":["in"],"energy":0,"recipes":[]},{"key":"bench","name":"작업대","group":0,"w":48,"d":32,"snap":8,"cost":[[0,5],[1,2]],"power":-1,"slots":4,"ports":["in","out"],"energy":0,"recipes":[]},{"key":"floor","name":"바닥재","group":1,"w":32,"d":32,"snap":8,"cost":[[0,1]],"power":0,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"wall","name":"벽체","group":1,"w":32,"d":8,"snap":4,"cost":[[0,2]],"power":0,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"door","name":"출입문","group":1,"w":32,"d":8,"snap":4,"cost":[[0,2],[1,1]],"power":-1,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"lamp","name":"조명","group":1,"w":12,"d":12,"snap":4,"cost":[[0,1],[1,1],[3,1]],"power":-1,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"fence","name":"울타리","group":1,"w":32,"d":8,"snap":4,"cost":[[0,1]],"power":0,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"drum","name":"산업용 탱크","group":1,"w":24,"d":24,"snap":4,"cost":[[0,2],[1,1]],"power":0,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"rig","name":"자동 채굴기","group":2,"w":48,"d":48,"snap":4,"cost":[[0,8],[1,4]],"power":-6,"slots":4,"ports":["out"],"energy":0,"recipes":[]},{"key":"kiln","name":"제련기","group":2,"w":48,"d":48,"snap":8,"cost":[[0,7],[1,3],[3,2]],"power":-7,"slots":6,"ports":["in","out"],"energy":0,"recipes":[]},{"key":"mill","name":"가공기","group":2,"w":64,"d":48,"snap":8,"cost":[[0,8],[1,5],[3,1]],"power":-6,"slots":6,"ports":["in","out"],"energy":0,"recipes":[]},{"key":"gen","name":"발전기","group":2,"w":48,"d":48,"snap":8,"cost":[[0,6],[1,4]],"power":20,"slots":4,"ports":["in"],"energy":0,"recipes":[]},{"key":"cell","name":"배터리","group":2,"w":32,"d":32,"snap":8,"cost":[[0,4],[1,4],[3,2]],"power":0,"slots":0,"ports":[],"energy":120,"recipes":[]},{"key":"belt","name":"컨베이어","group":3,"w":16,"d":16,"snap":4,"cost":[[0,1]],"power":-1,"slots":1,"ports":["in","out"],"energy":0,"recipes":[]},{"key":"split","name":"분배기","group":3,"w":32,"d":32,"snap":4,"cost":[[0,3],[1,2]],"power":-1,"slots":3,"ports":["in","out","leftOut","rightOut"],"energy":0,"recipes":[]},{"key":"merge","name":"합류기","group":3,"w":32,"d":32,"snap":4,"cost":[[0,3],[1,2]],"power":-1,"slots":3,"ports":["in","out","leftIn","rightIn"],"energy":0,"recipes":[]},{"key":"bore","name":"지하 굴착기","group":4,"w":48,"d":48,"snap":4,"cost":[[0,10],[1,4]],"power":-8,"slots":6,"ports":["out"],"energy":0,"recipes":[]},{"key":"assembly","name":"조립기","group":4,"w":64,"d":64,"snap":4,"cost":[[0,12],[1,6]],"power":-9,"slots":8,"ports":["in","leftIn","out"],"energy":0,"recipes":[]},{"key":"solar","name":"태양광 발전기","group":4,"w":64,"d":64,"snap":4,"cost":[[0,6],[1,4]],"power":16,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"pole","name":"전력 중계기","group":4,"w":16,"d":16,"snap":4,"cost":[[0,2],[1,2]],"power":0,"slots":0,"ports":[],"energy":0,"recipes":[]},{"key":"bend","name":"곡선 벨트","group":4,"w":16,"d":16,"snap":4,"cost":[[0,1],[1,1]],"power":-1,"slots":1,"ports":["leftIn","out"],"energy":0,"recipes":[]},{"key":"reverse","name":"역곡선 벨트","group":4,"w":16,"d":16,"snap":4,"cost":[[0,1],[1,1]],"power":-1,"slots":1,"ports":["rightIn","out"],"energy":0,"recipes":[]}],"scatter":8,"requestBurst":12,"requestRate":6},"minerals":[{"id":0,"name":"철광석","grade":0,"weight":26,"units":8,"hardness":1,"regen":20,"color":"#bd836a","description":"제련 후 구조재와 기계 부품에 쓰인다."},{"id":1,"name":"구리광석","grade":0,"weight":22,"units":7,"hardness":1.1,"regen":25,"color":"#77b6a1","description":"전선과 열교환기에 쓰이는 구리의 원료."},{"id":2,"name":"탄소질 광석","grade":0,"weight":19,"units":9,"hardness":1,"regen":22,"color":"#777f91","description":"제련 환원제와 탄소 소재의 원료."},{"id":3,"name":"규석","grade":0,"weight":18,"units":7,"hardness":1.2,"regen":32,"color":"#ddd1ba","description":"유리와 반도체용 규소의 원료."},{"id":4,"name":"수빙","grade":0,"weight":15,"units":6,"hardness":1,"regen":45,"color":"#a6d5eb","description":"녹이면 물을 얻을 수 있는 얼음."},{"id":5,"name":"보크사이트","grade":1,"weight":9,"units":6,"hardness":1.55,"regen":45,"color":"#da976b","description":"가벼운 알루미늄을 추출하는 광석."},{"id":6,"name":"니켈광석","grade":1,"weight":8,"units":6,"hardness":1.7,"regen":62,"color":"#b8b986","description":"내열 합금의 원료."},{"id":7,"name":"리튬 광석","grade":1,"weight":7,"units":5,"hardness":1.6,"regen":90,"color":"#deb5ba","description":"축전지용 리튬을 함유한 광석."},{"id":8,"name":"황철석","grade":1,"weight":6,"units":6,"hardness":1.8,"regen":54,"color":"#d2b366","description":"황과 철을 함유한 황동색 결정."},{"id":9,"name":"티타늄 광석","grade":2,"weight":3,"units":5,"hardness":2.2,"regen":120,"color":"#9babc9","description":"가볍고 강한 선체 합금의 원료."},{"id":10,"name":"금광석","grade":2,"weight":2,"units":4,"hardness":2,"regen":220,"color":"#f4c867","description":"부식에 강한 전기 접점의 원료."},{"id":11,"name":"백금 광석","grade":2,"weight":1.6,"units":4,"hardness":2.4,"regen":300,"color":"#dae0e3","description":"산업용 촉매와 전극의 원료."},{"id":12,"name":"코발트 광석","grade":2,"weight":2.6,"units":4,"hardness":2.3,"regen":165,"color":"#799ed3","description":"고온 부품과 전지 소재에 쓰인다."},{"id":13,"name":"우라늄 광석","grade":3,"weight":0.8,"units":3,"hardness":3,"regen":300,"color":"#a1be75","description":"방사성 광물. 차폐 보관이 필요하다."},{"id":14,"name":"이리듐 광석","grade":3,"weight":0.5,"units":3,"hardness":3.4,"regen":900,"color":"#b7a2d0","description":"고온과 마모에 강한 금속의 원료."},{"id":15,"name":"아르곤 포집석","grade":3,"weight":0.6,"units":3,"hardness":3.2,"regen":540,"color":"#8dd4cb","description":"기공에 아르곤이 갇힌 가상 자원."},{"id":16,"name":"위상 결정","grade":4,"weight":0.16,"units":2,"hardness":4,"regen":1200,"color":"#d8a1da","description":"미확인 가상 광물. 광학 연구 대상."},{"id":17,"name":"흑요 핵","grade":4,"weight":0.1,"units":2,"hardness":4.5,"regen":3600,"color":"#907eac","description":"심부에서 발견되는 가상의 고밀도 핵."}],"shafts":[{"name":"입구 퇴적층","link":"stairs","down":[203,242],"relief":[],"rocks":[],"key":"mine","floor":1,"sites":[[-57,-40,0],[63,-34,0],[182,-30,0],[308,-29,0],[395,27,0],[-173,-31,1],[-285,-30,1],[-372,151,1],[-307,219,1],[-159,152,1],[5,154,2],[125,171,2],[334,174,2],[271,286,2],[4,310,2],[-220,305,2]],"deposits":[{"id":0,"percent":42,"units":8,"strength":1,"difficulty":1},{"id":1,"percent":27,"units":7,"strength":1.1,"difficulty":1},{"id":2,"percent":19,"units":9,"strength":1,"difficulty":1},{"id":3,"percent":12,"units":7,"strength":1.2,"difficulty":1}]},{"name":"수빙 회랑","link":"tunnel","down":[-300,241],"relief":[[-253,164,166,126,-29],[196,-64,175,112,32],[72,287,144,104,19]],"rocks":[[-401,-48],[383,14],[96,241],[-124,-66]],"key":"mine-2","floor":2,"sites":[[79,-50,0],[204,-43,0],[301,5,0],[-262,-42,1],[-333,11,1],[-320,136,1],[-165,136,1],[-55,173,2],[101,137,2],[282,135,2],[-37,299,2],[190,295,2],[-188,298,2]],"deposits":[{"id":3,"percent":31,"units":8,"strength":1.3,"difficulty":1},{"id":4,"percent":27,"units":8,"strength":1.2,"difficulty":1.08},{"id":1,"percent":22,"units":7,"strength":1.35,"difficulty":1.1},{"id":5,"percent":12,"units":6,"strength":1.6,"difficulty":1.12},{"id":8,"percent":8,"units":5,"strength":1.8,"difficulty":1.18}]},{"name":"적철 단층","link":"lift","down":[316,213],"relief":[[-196,-34,93,198,34],[180,200,105,209,-32],[-256,281,210,92,24]],"rocks":[[402,-91],[-389,36],[-65,261],[216,-106]],"key":"mine-3","floor":3,"sites":[[68,-40,0],[-79,-46,0],[-204,-39,0],[-301,9,0],[262,-38,1],[333,15,1],[165,140,1],[55,177,2],[-101,141,2],[-282,139,2],[37,303,2],[-190,299,2],[188,302,2]],"deposits":[{"id":0,"percent":28,"units":10,"strength":1.45,"difficulty":1.1},{"id":5,"percent":25,"units":7,"strength":1.7,"difficulty":1.18},{"id":6,"percent":22,"units":7,"strength":1.9,"difficulty":1.15},{"id":8,"percent":15,"units":6,"strength":2,"difficulty":1.1},{"id":7,"percent":10,"units":5,"strength":2.1,"difficulty":1.23}]},{"name":"청회암 분지","link":"stairs","down":[-226,238],"relief":[[0,175,290,204,-46],[-337,-40,142,160,29],[361,214,120,136,32]],"rocks":[[-361,0],[402,-82],[50,275],[-153,-111]],"key":"mine-4","floor":4,"sites":[[-68,-36,0],[79,-42,0],[204,-35,0],[301,13,0],[-262,-34,1],[-320,144,1],[-165,144,1],[-55,181,2],[101,145,2],[282,143,2],[-37,307,2],[190,303,2]],"deposits":[{"id":6,"percent":32,"units":8,"strength":2,"difficulty":1.18},{"id":7,"percent":25,"units":7,"strength":2.2,"difficulty":1.22},{"id":9,"percent":18,"units":5,"strength":2.7,"difficulty":1.3},{"id":12,"percent":15,"units":5,"strength":2.55,"difficulty":1.24},{"id":10,"percent":10,"units":4,"strength":2.4,"difficulty":1.36}]},{"name":"중금속 광상","link":"tunnel","down":[214,238],"relief":[[270,-56,162,136,-35],[-161,184,132,157,38],[373,254,110,106,-29]],"rocks":[[408,-113],[-401,25],[58,234],[-110,-111]],"key":"mine-5","floor":5,"sites":[[68,-32,0],[-79,-38,0],[-204,-31,0],[-301,17,0],[262,-30,1],[333,23,1],[320,148,1],[165,148,1],[55,185,2],[-101,149,2],[-282,147,2],[37,311,2],[-190,307,2]],"deposits":[{"id":9,"percent":30,"units":6,"strength":2.8,"difficulty":1.28},{"id":12,"percent":24,"units":6,"strength":2.7,"difficulty":1.3},{"id":10,"percent":19,"units":5,"strength":2.8,"difficulty":1.37},{"id":11,"percent":15,"units":5,"strength":3,"difficulty":1.42},{"id":13,"percent":7,"units":3,"strength":3.6,"difficulty":1.55},{"id":15,"percent":5,"units":3,"strength":3.8,"difficulty":1.6}]},{"name":"심부 결정동","link":"lift","down":[-270,231],"relief":[[-245,-46,135,133,-38],[0,193,145,190,43],[289,233,135,137,-39],[-327,260,112,141,25]],"rocks":[[-393,7],[400,-121],[66,251],[-138,-119]],"key":"mine-6","floor":6,"sites":[[-68,-28,0],[79,-34,0],[204,-27,0],[301,21,0],[-262,-26,1],[-320,152,1],[-165,152,1],[-55,189,2],[101,153,2],[282,151,2],[-37,315,2],[190,311,2],[-188,314,2]],"deposits":[{"id":11,"percent":42,"units":6,"strength":3.25,"difficulty":1.48},{"id":13,"percent":28,"units":4,"strength":3.9,"difficulty":1.6},{"id":15,"percent":22,"units":4,"strength":4,"difficulty":1.67},{"id":14,"percent":7,"units":3,"strength":4.4,"difficulty":1.8},{"id":16,"percent":0.9,"units":2,"strength":5,"difficulty":1.95},{"id":17,"percent":0.1,"units":2,"strength":5.6,"difficulty":2.1}]}],"mining":{"districts":["입구 광층","서부 단층","심부 광층"],"range":67,"baseMs":1650,"purityMin":70,"purityMax":100,"bonusAt":92,"normalYield":1,"bonusYield":2,"wear":1},"equipment":[{"id":0,"name":"기본 곡괭이","rating":1.8,"power":1,"tech":0.024,"labor":0.065,"period":490,"life":60,"charge":0,"cost":0,"recipe":[],"price":null},{"id":1,"name":"강화 곡괭이","rating":2.4,"power":1.28,"tech":0.03,"labor":0.07,"period":420,"life":100,"charge":0,"cost":0,"recipe":[[0,6],[1,3]],"price":null},{"id":2,"name":"소형 전동 채굴기","rating":3.2,"power":1.65,"tech":0.061,"labor":0.022,"period":155,"life":120,"charge":100,"cost":2,"recipe":[[0,8],[1,6],[6,3]],"price":null},{"id":3,"name":"산업용 드릴","rating":4,"power":2.05,"tech":0.065,"labor":0.025,"period":145,"life":160,"charge":150,"cost":3,"recipe":[[6,6],[9,4],[12,3]],"price":null},{"id":4,"name":"플라즈마 드릴","rating":5.2,"power":2.5,"tech":0.07,"labor":0.025,"period":130,"life":200,"charge":200,"cost":5,"recipe":[[9,6],[11,4],[15,2]],"price":null},{"id":5,"name":"위상 채굴기","rating":6,"power":3,"tech":0.08,"labor":0.025,"period":120,"life":240,"charge":240,"cost":8,"recipe":[[11,6],[14,3],[16,1]],"price":null}],"supplies":{"battery":{"name":"배터리 셀","recipe":[[2,1]],"restore":"charge"},"parts":{"name":"수리 부품","recipe":[[0,1]],"restore":"life"}},"character":{"speed":112,"maxSlope":1.32,"stack":99,"slots":36,"initialTool":0,"statMin":1,"statMax":8,"statBase":1,"stats":[{"code":"TEC","initial":5,"efficiency":null,"name":"기술","description":"채굴·굴착 효율"},{"code":"LAB","initial":5,"efficiency":null,"name":"노동","description":"채굴·굴착 효율, 근접 피해"},{"code":"CAL","initial":5,"efficiency":null,"name":"연산","description":"치명타 확률"},{"code":"OPS","initial":5,"efficiency":null,"name":"조작","description":"야외 이동속도, 원거리 피해"},{"code":"EXP","initial":5,"efficiency":null,"name":"탐험","description":"현재 독립적인 능력치 효과 미연동"},{"code":"NEG","initial":5,"efficiency":null,"name":"협상","description":"현재 독립적인 능력치 효과 미연동"},{"code":"SUR","initial":5,"efficiency":null,"name":"생존","description":"최대 체력, 피해 감소"}],"growth":[]},"ship":{"flightSec":4.2,"skipAfter":1,"reach":101,"gateReach":98,"lockerX":-245,"lockerY":-56,"fuel":null,"fuelPerTrip":null,"payloadLimit":null},"creatures":{"width":1800,"chunk":300,"aiRadius":475,"sight":245,"refuge":118,"leash":290,"roam":84,"rest":2.6,"search":3,"retreat":20,"pace":0.38,"packGap":36,"step":0.05,"revive":3,"immunity":4,"lock":5,"hpBase":75,"hpSur":5,"armorSur":1,"speedOps":0.012,"critCal":2,"critFactor":1.8,"minDamage":1,"weapons":[{"name":"진동 칼날","attack":22,"stat":"LAB","gain":2,"reach":63,"arc":128,"delay":0.51},{"name":"펄스 방출기","attack":12,"stat":"OPS","gain":2,"reach":209,"arc":50,"delay":0.68}],"regions":[{"area":"개척지 외곽","danger":1,"population":5,"climate":"먼지 바람","span":1.14,"tempC":16,"mobility":1,"visibility":1,"gravity":1,"drain":0,"recovery":1,"output":1,"flux":0,"nativeSense":1,"nativePace":1},{"area":"붉은 협곡","danger":2,"population":9,"climate":"건열","span":0.88,"tempC":42,"mobility":1.06,"visibility":0.84,"gravity":1.03,"drain":3,"recovery":0.93,"output":1.13,"flux":0,"nativeSense":1.19,"nativePace":1.08},{"area":"현무암 고원","danger":3,"population":8,"climate":"화산재","span":1.05,"tempC":56,"mobility":0.93,"visibility":0.91,"gravity":1.17,"drain":4,"recovery":0.86,"output":0.97,"flux":0,"nativeSense":1.07,"nativePace":1.17},{"area":"결정 황무지","danger":4,"population":10,"climate":"광자 산란","span":0.83,"tempC":8,"mobility":0.97,"visibility":0.79,"gravity":0.91,"drain":1,"recovery":1.16,"output":1.21,"flux":0,"nativeSense":1.27,"nativePace":1.06},{"area":"극저온 지대","danger":5,"population":9,"climate":"빙진","span":1.18,"tempC":-68,"mobility":0.87,"visibility":0.73,"gravity":1,"drain":5,"recovery":0.79,"output":1.08,"flux":0,"nativeSense":1.3,"nativePace":1.25},{"area":"심연 분화구","danger":6,"population":11,"climate":"산성 안개","span":1.09,"tempC":31,"mobility":0.98,"visibility":0.88,"gravity":1.26,"drain":3,"recovery":0.9,"output":0.88,"flux":0,"nativeSense":1.15,"nativePace":1.22},{"area":"미확인 구역","danger":7,"population":10,"climate":"중력 이상","span":0.83,"tempC":-22,"mobility":1,"visibility":0.83,"gravity":0.94,"drain":4,"recovery":0.91,"output":1.09,"flux":0.44,"nativeSense":1.3,"nativePace":1.19}],"ranks":[{"name":"일반","percent":81,"factor":1,"scale":1},{"name":"희귀","percent":12,"factor":1.35,"scale":1.1},{"name":"변이","percent":6,"factor":1.7,"scale":1.28},{"name":"보스","percent":1,"factor":3,"scale":1.55}],"species":[{"id":0,"name":"먼지 크롤러","hp":34,"attack":8,"speed":49,"armor":0,"temper":"온순","pack":2,"reach":25,"sense":130,"delay":1.6,"wind":0.5,"xp":8,"respawn":22,"style":"물기"},{"id":1,"name":"실리카 슬러그","hp":56,"attack":11,"speed":24,"armor":2,"temper":"방어","pack":1,"reach":38,"sense":135,"delay":2.2,"wind":0.8,"xp":16,"respawn":25,"style":"타격"},{"id":2,"name":"협곡 도마뱀","hp":72,"attack":15,"speed":66,"armor":3,"temper":"방어","pack":1,"reach":39,"sense":140,"delay":1.35,"wind":0.5,"xp":24,"respawn":28,"style":"물기"},{"id":3,"name":"협곡 러너","hp":60,"attack":17,"speed":98,"armor":1,"temper":"선공","pack":2,"reach":31,"sense":145,"delay":1,"wind":0.32,"xp":32,"respawn":31,"style":"돌진"},{"id":4,"name":"광맥 천공충","hp":96,"attack":21,"speed":52,"armor":6,"temper":"선공","pack":1,"reach":44,"sense":150,"delay":1.4,"wind":0.6,"xp":40,"respawn":34,"style":"돌진"},{"id":5,"name":"서리 진드기","hp":90,"attack":37,"speed":94,"armor":4,"temper":"선공","pack":2,"reach":27,"sense":155,"delay":1,"wind":0.3,"xp":48,"respawn":37,"style":"물기"},{"id":6,"name":"빙판 등딱지","hp":203,"attack":49,"speed":33,"armor":11,"temper":"방어","pack":1,"reach":48,"sense":160,"delay":2,"wind":0.7,"xp":56,"respawn":40,"style":"충격파"},{"id":7,"name":"부유 젤리","hp":92,"attack":27,"speed":42,"armor":3,"temper":"온순","pack":1,"reach":115,"sense":165,"delay":2,"wind":0.74,"xp":64,"respawn":43,"style":"투사"},{"id":8,"name":"동굴 스토커","hp":140,"attack":40,"speed":85,"armor":7,"temper":"선공","pack":1,"reach":37,"sense":170,"delay":1.1,"wind":0.4,"xp":72,"respawn":46,"style":"돌진"},{"id":9,"name":"방사선 포자체","hp":170,"attack":71,"speed":31,"armor":6,"temper":"방어","pack":1,"reach":137,"sense":175,"delay":2.3,"wind":0.85,"xp":80,"respawn":49,"style":"투사"},{"id":10,"name":"자기장 레이","hp":152,"attack":89,"speed":105,"armor":7,"temper":"선공","pack":1,"reach":154,"sense":180,"delay":1.7,"wind":0.58,"xp":88,"respawn":52,"style":"투사"},{"id":11,"name":"현무암 거수","hp":220,"attack":39,"speed":29,"armor":10,"temper":"방어","pack":1,"reach":65,"sense":185,"delay":2.5,"wind":1,"xp":96,"respawn":55,"style":"충격파"},{"id":12,"name":"심연 촉수체","hp":285,"attack":117,"speed":44,"armor":12,"temper":"선공","pack":1,"reach":98,"sense":190,"delay":2,"wind":0.7,"xp":104,"respawn":58,"style":"타격"},{"id":13,"name":"사건지평선 유생","hp":370,"attack":174,"speed":97,"armor":14,"temper":"선공","pack":1,"reach":110,"sense":195,"delay":1.35,"wind":0.45,"xp":112,"respawn":61,"style":"충격파"}],"spawns":[{"id":0,"area":"개척지 외곽","percent":70},{"id":1,"area":"개척지 외곽","percent":30},{"id":2,"area":"붉은 협곡","percent":50},{"id":3,"area":"붉은 협곡","percent":35},{"id":4,"area":"붉은 협곡","percent":15},{"id":4,"area":"현무암 고원","percent":53},{"id":3,"area":"현무암 고원","percent":27},{"id":11,"area":"현무암 고원","percent":20},{"id":7,"area":"결정 황무지","percent":52},{"id":4,"area":"결정 황무지","percent":25},{"id":8,"area":"결정 황무지","percent":23},{"id":5,"area":"극저온 지대","percent":53},{"id":6,"area":"극저온 지대","percent":32},{"id":7,"area":"극저온 지대","percent":15},{"id":8,"area":"심연 분화구","percent":34},{"id":9,"area":"심연 분화구","percent":41},{"id":12,"area":"심연 분화구","percent":25},{"id":10,"area":"미확인 구역","percent":45},{"id":12,"area":"미확인 구역","percent":30},{"id":13,"area":"미확인 구역","percent":25}],"loot":[{"id":0,"group":"표본","item":"키틴편","count":1,"percent":80},{"id":0,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":1,"group":"표본","item":"규소점액","count":1,"percent":80},{"id":1,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":2,"group":"표본","item":"적색비늘","count":1,"percent":80},{"id":2,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":3,"group":"표본","item":"인대","count":1,"percent":80},{"id":3,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":4,"group":"표본","item":"광물턱","count":1,"percent":80},{"id":4,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":5,"group":"표본","item":"냉각낭","count":1,"percent":80},{"id":5,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":6,"group":"표본","item":"얼음갑각","count":1,"percent":80},{"id":6,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":7,"group":"표본","item":"부유막","count":1,"percent":80},{"id":7,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":8,"group":"표본","item":"감각모","count":1,"percent":80},{"id":8,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":9,"group":"표본","item":"포자낭","count":1,"percent":80},{"id":9,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":10,"group":"표본","item":"자기섬유","count":1,"percent":80},{"id":10,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":11,"group":"표본","item":"현무핵","count":1,"percent":80},{"id":11,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":12,"group":"표본","item":"심연촉수","count":1,"percent":80},{"id":12,"group":"표본","item":"생체 조직","count":2,"percent":20},{"id":13,"group":"표본","item":"중력핵","count":1,"percent":80},{"id":13,"group":"표본","item":"생체 조직","count":2,"percent":20}],"chargeSpeed":178,"evadeRadius":31,"capacity":100,"regenRate":12,"shotCost":9,"exhaustedPace":0.71,"thermalLimit":22,"thermalLoss":0.008,"pulseSec":7,"flank":0.46,"north":960,"south":1088,"stepRise":5,"stepRun":12,"walkSample":1.4},"factory":{"recipes":[],"tickMs":250,"offlineSec":14400,"saveSec":8,"wire":320,"reach":130,"fuel":2,"fuelSec":120,"solarSec":600,"minSun":0.35,"chargeKW":12,"rigSec":4,"rigUnits":1,"boreSec":6,"upgrade":[[0,4],[1,2]],"tiers":[{"speed":1,"yield":1,"watts":1,"beltSec":1,"batch":1,"layer":0},{"speed":1.5,"yield":2,"watts":1.6,"beltSec":0.5,"batch":2,"layer":2},{"speed":2,"yield":3,"watts":2.4,"beltSec":0.25,"batch":4,"layer":5}],"goods":[{"id":100,"name":"암석"},{"id":101,"name":"먼지"},{"id":102,"name":"철괴"},{"id":103,"name":"구리괴"},{"id":104,"name":"강판"},{"id":105,"name":"배선"},{"id":106,"name":"회로 부품"},{"id":107,"name":"제어 모듈"}],"plans":[{"machine":"kiln","product":102,"amount":2,"seconds":5,"kw":7,"materials":[[0,3]]},{"machine":"kiln","product":103,"amount":2,"seconds":5,"kw":7,"materials":[[1,3]]},{"machine":"mill","product":104,"amount":1,"seconds":4,"kw":6,"materials":[[102,2]]},{"machine":"mill","product":105,"amount":2,"seconds":4,"kw":6,"materials":[[103,1]]},{"machine":"assembly","product":106,"amount":1,"seconds":6,"kw":9,"materials":[[105,2],[104,1]]},{"machine":"assembly","product":107,"amount":1,"seconds":9,"kw":10,"materials":[[106,2],[104,1]]}]},"economy":{"prices":[],"feePercent":null,"taxPercent":null,"rewards":[]}}
 ;
 const minerals=balance.minerals
 const supplies=balance.supplies
@@ -2540,6 +2540,68 @@ function interiorFixture(kind){
  return c.canvas
 }
 
+;const flightStars=Array.from({length:176},(_,i)=>[hash(11,i),hash(i,63),hash(i,8)])
+
+;function drawFlight(run,origin){
+ const t=run.time/balance.ship.flightSec*4.2
+ const start=t<1.2,finish=t>=3
+ const port=start?origin:run.dest
+ const u=clamp(start?t/1.2:(4.2-t)/1.2)
+ const orbit=clamp((t-1.03)/.55)*clamp((3.17-t)/.55)
+ const x=Math.round(W/2),y=Math.round(H*.55+H*.09*(1-u))
+ ctx.fillStyle='#0b1223';ctx.fillRect(0,0,W,H)
+ const offset=Math.round(H*u*u)
+ for(const [a,b,z] of flightStars){
+  const sy=((b*H+z*(t*62+clamp((t-1)/2)*H*4))%H)|0
+  ctx.fillStyle=z>.72?'#c4d4df':'#718599'
+  ctx.fillRect(Math.floor(a*W),sy,1,1+Math.round(orbit*z*21))
+ }
+ const course=clamp((t-1.05)/2.07)
+ ctx.drawImage(moon,Math.round(W*(run.dest==='base'?1.05-.65*course:.4+.65*course))-250,Math.round(-160+60*course))
+ if(start||finish){
+  const groundY=Math.round(H*.64)+offset
+  if(port==='base'){
+   ctx.drawImage(mountains[1],x-1050,groundY-130)
+   ctx.drawImage(mountains[2],x-1030,groundY-82)
+  }
+  ctx.fillStyle=port==='base'?'#686966':'#384756';ctx.fillRect(0,groundY-15,W,H)
+  for(let i=-10;i<=10;i++){
+   ctx.fillStyle='#53626b';ctx.fillRect(x-165+Math.abs(i)*6,groundY+2*i,330-12*Math.abs(i),2)
+   ctx.fillStyle='#d6ac72';ctx.fillRect(x-159+Math.abs(i)*6,groundY+2*i,3,2)
+   ctx.fillRect(x+156-Math.abs(i)*6,groundY+2*i,3,2)
+  }
+  for(const side of [-1,1]){
+   ctx.fillStyle='#283542';ctx.fillRect(x+side*178,groundY-71,10,84)
+   ctx.fillStyle='#dfb57e';ctx.fillRect(x+side*178,groundY-69,10,12)
+  }
+ }
+ const yaw=Math.round(Math.sin(t*3)*5*orbit)
+ for(const side of [-1,1]){
+  const fuel=Math.round((12+38*orbit+6*Math.sin(t*41))*clamp(u*5))
+  for(let i=0;i<fuel;i++){
+   const w=Math.ceil(8*(1-i/fuel))
+   ctx.fillStyle=i<fuel*.5?'#bce4ee':'#5b93b5'
+   ctx.fillRect(x+yaw+54*side-w,y-21+i,2*w,1)
+  }
+ }
+ if(!sharedProps.has('ship'))sharedProps.set('ship',facility('ship'))
+ ctx.drawImage(sharedProps.get('ship'),x-100+yaw,y-180)
+ caption(start?'이륙':finish?'착륙 · '+settlements[port].name:'항행 중   ›   '+settlements[run.dest].name,x,H-68)
+ if(run.skip)caption('SPACE   항행 연출 건너뛰기',x,H-31,'#a6bdc8',12)
+ ctx.fillStyle='#0c131d'
+ ctx.globalAlpha=Math.max(0,1-t*5,1-(4.2-t)*5)
+ ctx.fillRect(0,0,W,H);ctx.globalAlpha=1
+}
+
+
+;function caption(str,x,y,color=white,size=14){
+ ctx.font='bold '+size+'px Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif'
+ ctx.textAlign='center'
+ const w=Math.ceil(ctx.measureText(str).width/2)+10
+ ctx.fillStyle='#172330ec';ctx.fillRect(Math.round(x)-w,Math.round(y)-17,w*2,25)
+ ctx.fillStyle=color;ctx.fillText(str,Math.round(x),Math.round(y))
+}
+
 ;function baseScene(){
  const structures=estate.buildings.map(b=>{
   const {w,d}=footprint(b),img=buildingImage(b)
@@ -3078,6 +3140,12 @@ function veinImage(id){
  return c.canvas
 }
 
+;function springText(v){
+ const r=soil.springs[v.id]
+ const wait=v.emptyAt==null||!r.renew?'':' · '+(v.left?'재생 중':Math.max(0,Math.ceil((v.emptyAt-offlineTime())/1000+r.waitSec+60/r.perMinute))+'초')
+ return minerals[v.ore].name+' '+v.left+'/'+r.max+wait
+}
+
 ;const holes=new Map()
 function pitSprite(layer){
  if(holes.has(layer))return holes.get(layer)
@@ -3148,6 +3216,28 @@ function draftRoute(){
   if(!b.invalid)b.invalid=!!siteError(estate,selfPlayer,b)
  }
  return routeMemo={key,tiles,req,cost:beltCost(tiles)}
+}
+
+;function socketWarning(b){
+ for(const other of estate.buildings){
+  if(other.id===b.id||Math.abs(other.x-b.x)>110||Math.abs(other.y-b.y)>110)continue
+  for(const a of portsOf(b))for(const z of portsOf(other)){
+   if(a.x!==z.x||a.y!==z.y||(a.face+2)%4!==z.face)continue
+   if(a.input===z.input)return a.input?'입력끼리 연결됨 · 방향 변경':'출력끼리 연결됨 · 방향 변경'
+   if(!conveyor(b.key)&&!conveyor(other.key)&&!(recipesFor(a.input?other:b).length&&(a.input?b:other).key==='store'))return '사이에 벨트가 필요합니다'
+  }
+ }
+ return ''
+}
+
+;function drawRoute(r){
+ for(const b of r.tiles){
+  const y=Math.round(project(b.x,b.y))
+  if(b.x+plan.X< -20||b.x+plan.X>W+20||y+plan.Y< -20||y+plan.Y>H+20)continue
+  ctx.drawImage(buildingImage({...b,key:b.key??'belt'}),b.x-100,y-180)
+  ctx.fillStyle=b.invalid?'#ff3429bb':'#79eac537'
+  ctx.fillRect(b.x-beltPitch/2,y-beltPitch*.354,beltPitch,beltPitch*.707)
+ }
 }
 
 ;const parcelArt=new Map(),trackPaths=new Map()
@@ -3244,16 +3334,17 @@ function linkedFaces(s,b){
 
 ;const goalLabels={mine:'광산 채굴',kill:'토벌',observe:'생물 발견',lab:'연구소 설치',dig:'지면 굴착',research:'개척지 세라와 분석',solar:'태양광 설치',cell:'배터리 설치',rig:'자동 채굴기 설치',ship:'벨트 운송',forge:'제련',deposit:'입금',sell:'상점 판매',wall:'벽체 설치',door:'출입문 설치',visitport:'우주항 방문'}
 
-;const initialBalance=structuredClone(balance)
+;let transit=/** @type {any} */(false),dialogOpen=false,moveActive=false,moveLast={dx:0,dy:0},statState={values:{},budget:0,min:1,max:8}
+const initialBalance=structuredClone(balance)
 let appliedPaths=[]
 const $=s=>document.querySelector(s),authBox=$('#auth'),createBox=$('#create'),panel=$('aside'),chat=$('#chat'),log=$('#log')
 const tones=[white,'#9fbdd2','#d59d79','#90bdab'],skins=[poses],keys=new Set(),others=new Map(),faces=new Map()
-let selfPlayer,estate,area={},ws,sessionKey,seq=0,offset=0,stop=false,mode,screen='',npc,book={orders:[],history:[]},search='',selected=0,placing='',dir=0,aim,link,weapon=0,transit=false
+let selfPlayer,estate,area={},ws,sessionKey,seq=0,offset=0,stop=false,mode,screen='',npc,book={orders:[],history:[]},search='',selected=0,placing='',dir=0,aim,link,weapon=0
 let stallList=[],movingId=0,digLayer=0,anchors=[],routeMemo
 const plan={x:0,y:0,X:0,Y:0,shift:false,dir:0}
 let cx=0,cy=0,X=0,Y=0,refreshAt=0,lastMove=0,lock=false,track=null,fade=0,timeout
 const now=()=>Date.now()+offset
-function notify(s){$('output').textContent=s;clearTimeout(timeout);timeout=setTimeout(()=>$('output').textContent='',5000)}
+function notify(s){if(screen==='build'&&s)buildMessage(s);$('output').textContent=s;clearTimeout(timeout);timeout=setTimeout(()=>$('output').textContent='',5000)}
 function append(el,label,action){
  const n=document.createElement(action?'button':'div');n.textContent=label
  if(action)n.onclick=action
@@ -3294,8 +3385,36 @@ authBox.onsubmit=async ev=>{
 }
 createBox.onsubmit=async ev=>{
  ev.preventDefault()
- const stats=Object.fromEntries([...$('#stats input')].map(n=>[n.name,+n.value]))
- try{await api('create',{stats,nick:createBox.elements.nick.value,look:createBox.elements.look.selectedIndex});start()}catch(e){notify(e.message)}
+ try{await api('create',{stats:statState.values,nick:createBox.elements.nick.value,look:createBox.elements.look.selectedIndex});await start()}catch(e){notify(e.message)}
+}
+function renderStats(list){
+ const box=$('#stats'),{min,max}=statState
+ statState.budget=list.reduce((n,s)=>n+s.initial,0)
+ statState.values=Object.fromEntries(list.map(s=>[s.code,s.initial]))
+ const used=()=>Object.values(statState.values).reduce((n,v)=>n+v,0)
+ const draw=()=>{
+  const left=statState.budget-used()
+  box.replaceChildren()
+  const head=append(box,'');head.className='statHead'
+  const text=document.createElement('span');text.textContent='남은 포인트 '+left+' / '+statState.budget;head.append(text)
+  const reset=document.createElement('button');reset.type='button';reset.textContent='초기화';reset.onclick=()=>{for(const s of list)statState.values[s.code]=s.initial;draw()};head.append(reset)
+  for(const s of list){
+   const row=append(box,'');row.className='statRow'
+   const name=document.createElement('b');name.textContent=s.name
+   const note=document.createElement('small');note.textContent=s.description
+   const value=statState.values[s.code]
+   const control=document.createElement('span');control.className='statControl'
+   const minus=document.createElement('button'),plus=document.createElement('button'),number=document.createElement('output')
+   minus.type=plus.type='button';minus.textContent='−';plus.textContent='+';number.textContent=String(value)
+   minus.disabled=value<=min;plus.disabled=value>=max||left<=0
+   minus.onclick=()=>{statState.values[s.code]--;draw()};plus.onclick=()=>{statState.values[s.code]++;draw()}
+   const bar=document.createElement('i');bar.style.setProperty('--fill',((value-min)/(max-min)*100)+'%')
+   control.append(minus,number,plus)
+   row.append(name,control,note,bar)
+  }
+  createBox.querySelector('button[type=submit],button:not([type])').disabled=left!==0
+ }
+ draw()
 }
 async function start(){
  let me
@@ -3303,11 +3422,8 @@ async function start(){
  authBox.hidden=$('#nav').hidden=true
  $('header').hidden=false;$('header a').hidden=!me.admin
  if(!me.nick){
-  createBox.hidden=false;$('#stats').replaceChildren()
-  for(const s of me.stats){
-   const input=document.createElement('input');input.name=s.code;input.type='number';input.value=s.initial;input.min=String(balance.character.statMin);input.max=String(balance.character.statMax)
-   append($('#stats'),s.code).append(input)
-  }
+  createBox.hidden=false;statState.min=balance.character.statMin;statState.max=balance.character.statMax
+  renderStats(me.stats)
   return
  }
  connect()
@@ -3342,36 +3458,60 @@ function connect(){
   }
   if(m.key){sessionKey=m.key;others.clear()}
   if(m.now)offset=m.now-Date.now()
-  if(m.notice||m.error)notify(m.notice||m.error)
+  if(m.notice||m.error){notify(m.notice||m.error);if(m.error){transit=false;moveActive=false;keys.clear()}}
   if(m.chat){append(log,m.chat);if(log.childElementCount>4)log.firstChild.remove()}
   if(m.left)others.delete(m.left)
   if(m.area)area=m.area
   if(m.stalls)stallList=m.stalls
   if(m.book){book=m.book;if(screen==='market')menu(screen)}
   if(m.peer&&selfPlayer){
-   if(m.peer.nick===selfPlayer.nick){Object.assign(selfPlayer,m.peer);if(!m.peer.working)selfPlayer.job=null}
+   if(m.peer.nick===selfPlayer.nick){const {dir:facing,walk,...place}=m.peer;Object.assign(selfPlayer,place);if(!(canControl()&&(heading().dx||heading().dy))){selfPlayer.dir=facing;selfPlayer.walk=walk}if(!m.peer.working)selfPlayer.job=null}
    else others.set(m.peer.nick,{...m.peer,px:others.get(m.peer.nick)?.px??m.peer.x,py:others.get(m.peer.nick)?.py??m.peer.y,stamp:Date.now()})
   }
   if(m.self){
    const a=m.self,change=!selfPlayer||a.zone!==zone
+   if(!change){a.px=selfPlayer.px??selfPlayer.x;a.py=selfPlayer.py??selfPlayer.y}
    const rebuild=change||a.zone==='base'&&(estate.revision!==a.estate.revision||estate.groundVersion!==a.estate.groundVersion)
+   const entering=change&&transit&&transit.out,docked=a.ship.dock!==vessel.dock
    selfPlayer=a;estate=a.estate;vessel.dock=a.ship.dock
    $('#title').hidden=true;$('footer').hidden=false
-   if(change){zone=a.zone;cx=a.x;cy=project(a.x,a.y);others.clear();menu('');fade=performance.now()}
+   if(change){transit=false;moveActive=false;keys.clear();a.px=a.x;a.py=a.y;zone=a.zone;cx=a.x;cy=project(a.x,a.y);others.clear();menu('');fade=performance.now()}
+   else if(transit?.sent)transit=false
    if(rebuild){props=fixtures(zone);indexRocks();objects=makeObjects();strips.clear();depths.clear();borderQueue=[]}
+   else if(docked){strips.clear();depths.clear()}
+   if(entering){
+    const g=settlements[zone].exits.find(([,x,y])=>Math.hypot(x-a.x,y-a.y)<balance.ship.gateReach)
+    if(g){transit={at:performance.now(),door:g,out:false,from:{x:a.x,y:a.y},to:{x:a.x,y:doorSpot(g).y}};fade=0}
+   }
    $('header span').textContent=a.nick+'　Lv.'+rankOf(a.life)+'　'+settlements[zone].name+'　HP '+a.hp+' / '+a.max+'　'+a.life.cr+' CR　'
    if(screen&&screen!=='market')menu(screen)
   }
  }
 }
-const dist=o=>Math.hypot(o.x-selfPlayer.x,o.y-selfPlayer.y)
+const dist=o=>Math.hypot(o.x-(selfPlayer.px??selfPlayer.x),o.y-(selfPlayer.py??selfPlayer.y))
 const closest=list=>list.reduce((v,o)=>!v||dist(o)<dist(v)?o:v,null)
 function resident(){return frontier.npcs.find(n=>n.zone===zone&&dist(npcPos(n,now()))<=frontier.reach)}
-function gate(){return settlements[zone].exits.find(([,x,y])=>dist({x,y})<balance.ship.gateReach)}
-function num(msg){return Number(prompt(msg,'1'))}
+function gate(){return settlements[zone].exits.find(([,x,y,kind])=>dist({x,y})<balance.ship.gateReach&&(kind!=='adit'||selfPlayer.y>y&&Math.abs((selfPlayer.px??selfPlayer.x)-x)<61))}
+function ask(text,{value='',confirmOnly=false}={}){
+ return new Promise(done=>{
+  if(dialogOpen)return done(null)
+  dialogOpen=true;keys.clear()
+  const box=document.createElement('form'),msg=document.createElement('div'),input=document.createElement('input'),ok=document.createElement('button'),no=document.createElement('button')
+  box.id='dialog';msg.textContent=text;input.value=value;input.hidden=confirmOnly;input.autocomplete='off'
+  ok.textContent='확인';ok.type='submit';no.textContent='취소';no.type='button'
+  const close=v=>{dialogOpen=false;box.remove();done(v)}
+  box.onsubmit=e=>{e.preventDefault();close(confirmOnly?true:input.value)}
+  no.onclick=()=>close(null)
+  box.onkeydown=e=>{e.stopPropagation();if(e.code==='Escape'){e.preventDefault();close(null)}}
+  box.append(msg,input,ok,no);document.body.append(box)
+  if(confirmOnly)ok.focus();else{input.focus();input.select()}
+ })
+}
+async function num(msg){const v=await ask(msg,{value:'1'});return v===null?0:Number(v)}
 function menu(name){
  const scroll=name===screen?panel.scrollTop:0
  screen=name;panel.hidden=!name;panel.replaceChildren()
+ $('header').style.visibility=name==='build'?'hidden':''
  if(!name){placing='';anchors=[];movingId=0;keys.clear();return}
  const a=selfPlayer,h=a.life,add=(s,fn)=>append(panel,s,fn),cmd=(s,op,data={})=>add(s,()=>send(op,data))
  add('× 닫기',()=>menu(''))
@@ -3382,7 +3522,7 @@ function menu(name){
   if(n.service==='market')add('거래소 · 노점',()=>{menu('market');send('orders')})
   if(n.service==='bank'){
    add('예금 '+h.bank+' CR')
-   for(const deposit of [true,false])add(deposit?'입금':'출금',()=>send('bank',{npc:n.id,count:num('CR'),deposit}))
+   for(const deposit of [true,false])add(deposit?'입금':'출금',async()=>{const count=await num('CR');if(count>0)send('bank',{npc:n.id,count,deposit})})
    h.log.forEach(s=>add(s))
   }
   if(n.service==='research')cmd('지층 표본 분석','research',{npc:n.id})
@@ -3401,21 +3541,21 @@ function menu(name){
    add(g.name+'　재고 '+h.stocks[index]+(g.effect?'　'+g.tier+'등급 / '+(g.item.startsWith('tool')?equipment[a.tool].rating:h[g.item])+' → '+g.effect:''))
    for(const sell of [false,true]){
     const price=sell?g.sell:g.buy
-    if(price)add((sell?'판매 ':'구매 ')+price,()=>{const count=g.effect?1:num('수량');if(count>0&&confirm(g.name+' × '+count+'　'+count*price+' CR'))send('trade',{index,sell,npc:n.id,count})})
+    if(price)add((sell?'판매 ':'구매 ')+price,async()=>{const count=g.effect?1:await num('수량');if(count>0&&await ask(g.name+' × '+count+'　'+count*price+' CR',{confirmOnly:true}))send('trade',{index,sell,npc:n.id,count})})
    }
   })
  }else if(name==='market'){
   add('보급함 거래 · 수수료 '+frontier.fee+'% · 세금 '+frontier.tax+'%')
-  add('검색 '+search,()=>{search=prompt('품목명',search)||'';menu(name)})
+  add('검색 '+search,async()=>{search=(await ask('품목명',{value:search}))||'';menu(name)})
   for(const o of book.orders.filter(o=>productName(o.item)?.includes(search)).sort((x,y)=>x.price-y.price)){
    const mine=o.owner===a.owner
    cmd((mine?'취소 ':o.op==='buy'?'납품 ':'구매 ')+productName(o.item)+' ×'+o.count+' 단가 '+o.price,mine?'cancel':'fill',{id:o.id})
   }
   for(const item of products.filter(o=>o.name.includes(search))){
    add(item.name+'　최근 '+book.history.filter(o=>o.item===item.id).slice(0,3).map(o=>o.price).join(' / '))
-   for(const [op,label] of Object.entries({buy:'구매',sell:'판매',stall:'노점',direct:'직거래'}))add(label,()=>{
-    const count=num('수량'),price=num('단가 CR')
-    if(count>0&&price>0)send(op,{item:item.id,count,price,peer:op==='direct'?prompt('상대 닉네임'):null})
+   for(const [op,label] of Object.entries({buy:'구매',sell:'판매',stall:'노점',direct:'직거래'}))add(label,async()=>{
+    const count=await num('수량'),price=await num('단가 CR')
+    if(count>0&&price>0)send(op,{item:item.id,count,price,peer:op==='direct'?await ask('상대 닉네임'):null})
    })
   }
  }else if(name==='journal'){
@@ -3442,10 +3582,7 @@ function menu(name){
   }
   for(const [k,n] of a.samples)add(k+' ×'+n)
  }else if(name==='build'){
-  add('R 회전 · 좌클릭 배치 · 벨트 경유점 후 Enter')
-  for(const d of designs.values())add(d.name+' · '+d.cost.map(([id,n])=>productName(id)+' '+n).join(' '),()=>{placing=d.key;anchors=[];movingId=0})
-  add('이동 · 회전',()=>{placing='pick';movingId=0});add('철거',()=>placing='remove')
-  soil.layers.forEach((l,i)=>add('굴착 '+(i+1)+'단계',()=>{digLayer=i;menu('')}))
+  buildOpen()
  }else if(name==='plant'){
   const b=estate.buildings.find(o=>o.id===selected)
   if(!b)return menu('')
@@ -3477,10 +3614,21 @@ function mouse(e){
  const step=placing==='belt'?beltPitch:designs.get(placing)?.snap||1
  aim={x:Math.round(x/step)*step,y:Math.round(y/step)*step}
  if(placing==='rig'){const v=estate.veins.find(v=>Math.hypot(v.x-x,v.y-y)<34);if(v)aim={x:v.x,y:v.y}}
+ else if(zone==='base'&&screen==='build'&&designs.has(placing)&&placing!=='belt'){const c=buildCandidate(x,y,dir,e.shiftKey);aim={x:c.x,y:c.y}}
 }
+const held=(x,y)=>Number(keys.has(x)||keys.has(y))
+const heading=()=>({dx:held('KeyD','ArrowRight')-held('KeyA','ArrowLeft'),dy:held('KeyS','ArrowDown')-held('KeyW','ArrowUp')})
+const doorSpot=g=>({x:g[1],y:g[2]+(g[3]==='ship'?25:2)})
+function settleMove(){
+ if(!moveActive)return
+ const {dx,dy}=heading()
+ if(dx||dy)return
+ moveActive=false;send('move',moveLast)
+}
+function canControl(){return !!selfPlayer&&!transit&&!dialogOpen&&(!screen||screen==='build')&&chat.hidden&&createBox.hidden&&selfPlayer.hp>0&&selfPlayer.ship.arrive<=now()}
 screenCanvas.onmousemove=e=>{if(selfPlayer)mouse(e)}
 screenCanvas.onclick=e=>{
- if(!selfPlayer)return
+ if(!selfPlayer||transit||dialogOpen)return
  mouse(e)
  if(zone==='base'){
   if(placing==='belt'&&!movingId){
@@ -3488,10 +3636,10 @@ screenCanvas.onclick=e=>{
    if(e.detail===2){send('route',draftRoute().req);anchors=[]}
    else anchors.push(cell)
   }else if(placing==='pick'){
-   const b=estate.buildings.find(b=>covers(b,aim.x,aim.y,0))
+   const b=pickBuilding()
    if(b){movingId=b.id;placing=b.key;dir=b.dir}
   }
-  else if(placing==='remove')send('remove',{id:estate.buildings.find(b=>covers(b,aim.x,aim.y,0))?.id})
+  else if(placing==='remove')send('remove',{id:pickBuilding()?.id})
   else if(placing){send(movingId?'relocate':'build',{key:placing,id:movingId||undefined,dir,...aim});if(movingId){movingId=0;placing='pick'}}
   else if(!screen)send('digStart',{...aim,layer:digLayer})
  }else if(inMine()){
@@ -3501,20 +3649,24 @@ screenCanvas.onclick=e=>{
 }
 function interact(){
  if(zone==='plaza'&&stallList.length&&dist({x:44,y:220})<frontier.reach){menu('market');send('orders');return}
- if(gate())return send('gate')
+ if(gate()){if(transit)return;const g=gate();transit={at:performance.now(),gate:g,door:g,out:true,from:{x:selfPlayer.px??selfPlayer.x,y:selfPlayer.py??selfPlayer.y},to:doorSpot(g)};keys.clear();return}
  if(zone==='cabin'){
-  if(dist({x:0,y:-114})<balance.ship.reach){if(confirm(vessel.dock==='plaza'?'개척지로 출항합니까?':'광장으로 귀항합니까?'))send('fly');return}
+  if(dist({x:0,y:-114})<balance.ship.reach){ask(vessel.dock==='plaza'?'개척지로 출항합니까?':'광장으로 귀항합니까?',{confirmOnly:true}).then(ok=>{if(ok)send('fly')});return}
   if(dist({x:balance.ship.lockerX,y:balance.ship.lockerY})<balance.ship.reach)return menu('bag')
  }
  npc=resident()
  if(npc){send('talk',{npc:npc.id});menu('npc')}
  else if(inMine())send('mine',{index:closest(area.veins||[])?.index})
 }
-addEventListener('blur',()=>keys.clear())
-addEventListener('keyup',e=>keys.delete(e.code))
+addEventListener('blur',()=>{keys.clear();settleMove()})
+addEventListener('keyup',e=>{keys.delete(e.code);settleMove()})
 addEventListener('keydown',e=>{
- if(!selfPlayer||e.repeat)return
+ if(!selfPlayer||e.repeat||transit||dialogOpen)return
  const k=e.code
+ if(selfPlayer.ship.arrive>now()){
+  if(k==='Space'&&selfPlayer.ship.trips>balance.ship.skipAfter){send('skip');e.preventDefault()}
+  return
+ }
  if(!chat.hidden){
   if(k==='Enter'||k==='Escape'){
    const line=chat.value.trim(),whisper=line.match(/^\/w (\S+) (.*)$/)
@@ -3533,7 +3685,15 @@ addEventListener('keydown',e=>{
  if(k==='KeyJ'||k==='KeyI'){const id=k==='KeyJ'?'journal':'bag';menu(screen===id?'':id);return}
  if(zone==='base'&&k==='KeyB'){menu(screen==='build'?'':'build');return}
  if(placing&&k==='KeyR'){dir=(dir+1)%4;plan.dir=dir;return}
- if(placing&&e.ctrlKey&&k==='KeyZ'){anchors.pop();return}
+ if(placing&&(e.ctrlKey||e.metaKey)&&k==='KeyZ'){e.preventDefault();anchors.pop();return}
+ if(screen==='build'){
+  if(/^Digit[1-5]$/.test(k))buildCategory(Number(k.slice(-1))-1)
+  else if(k==='KeyV')buildMove()
+  else if(k==='KeyX')buildRemove()
+  else if(k==='KeyY'){const b=pickBuilding();if(b&&beltTile(b)&&!anchors.length)send('reverseLine',{id:b.id})}
+  else if(/^Key[WASD]$|^Arrow/.test(k))keys.add(k)
+  return
+ }
  if(screen)return
  if(k==='KeyE')interact()
  if(k==='KeyF'&&zone==='base'){
@@ -3541,55 +3701,84 @@ addEventListener('keydown',e=>{
   if(b&&dist(b)<=plant.reach){selected=b.id;menu('plant')}else notify('설비로 접근하세요')
  }
  if(k==='Space'&&zone==='field'){send('attack',{weapon});e.preventDefault()}
- if(k==='KeyQ'){weapon=1-weapon;notify(wild.weapons[weapon].name)}
+ if(k==='KeyQ'){
+  if(zone==='base'){const next=digLayer+1;digLayer=soil.layers[next]?.meters<=soil.limits[selfPlayer.tool]?next:0;notify('굴착 깊이 '+soil.layers[digLayer].meters+' m')}
+  else{weapon=1-weapon;notify(wild.weapons[weapon].name)}
+ }
  keys.add(k)
 })
 setInterval(()=>{
  const a=selfPlayer
- if(!a||!sessionKey)return
- const held=(x,y)=>Number(keys.has(x)||keys.has(y))
- const dx=held('KeyD','ArrowRight')-held('KeyA','ArrowLeft'),dy=held('KeyS','ArrowDown')-held('KeyW','ArrowUp')
- if(dx||dy){send('move',{dx,dy});lastMove=now()}
+ if(!a||!sessionKey||transit||dialogOpen||screen&&screen!=='build'||!chat.hidden||!createBox.hidden)return
+ const {dx,dy}=heading()
+ if(dx||dy){send('move',{dx,dy});moveActive=true;moveLast={dx,dy};lastMove=now()}
  const job=a.job||estate.dig
  if(job&&now()>=job.start+job.ms&&now()>refreshAt){send(a.job?'mine':'digFinish');refreshAt=now()+900}
  else if(now()>refreshAt&&zone==='base'&&estate.buildings.length){send('settle');refreshAt=now()+4000}
 },100)
 setInterval(()=>{if(selfPlayer)send('ping')},9000)
 function label(s,x,y,col=white){
- ctx.font='bold 13px Malgun Gothic';ctx.textAlign='center';ctx.fillStyle='#101c29de'
+ ctx.font='bold 13px Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif';ctx.textAlign='center';ctx.fillStyle='#101c29de'
  const w=ctx.measureText(s).width+12
  ctx.fillRect(x-w/2,y-16,w,21);ctx.fillStyle=col;ctx.fillText(s,x,y)
 }
+function transitFrame(t){
+ const tr=transit,out=tr.out,progress=out?clamp((t-tr.at)/420):1-clamp((t-tr.at)/420),f=1-(1-progress)**1.55
+ const dx=tr.to.x-tr.from.x,dy=tr.to.y-tr.from.y
+ const sx=Math.abs(dx)>Math.abs(dy)*.4?Math.sign(dx):0,sy=Math.abs(dy)>Math.abs(dx)*.4?Math.sign(dy):0
+ return {x:tr.from.x+dx*f,y:tr.from.y+dy*f,dir:out?4+sx+3*sy:7,index:Math.floor((out?f:1-f)*Math.hypot(dx,dy)/4)%8,progress,fade:progress*progress*(3-2*progress)}
+}
 function actor(a,t){
- const x=Math.round(a.px??a.x),y=Math.round(project(x,a.py??a.y))
+ let x=Math.round(a.px??a.x),groundY=a.py??a.y,alpha=1,door=null
+ if(a===selfPlayer&&transit){door=transitFrame(t);x=Math.round(door.x);groundY=door.y;alpha=1-clamp((door.progress-.61)/.34)}
+ const y=Math.round(project(x,groundY))
  if(x+X< -90||x+X>W+90||y+Y<0||y+Y>H+110)return
  const skin=skins[a.look]??=pilotFrames(fallbackPilot,tones[a.look])
- const pose=skin[a.dir]||skin[7],active=now()-a.walk<220
- const img=active?pose.walk[Math.floor(t/75)%8]:pose.idle[Math.floor(t/850)%2]
+ const pose=skin[door?door.dir:a.dir]||skin[7],active=door||now()-a.walk<220
+ const img=door?pose.walk[door.index]:active?pose.walk[Math.floor(t/75)%8]:pose.idle[Math.floor(t/850)%2]
+ if(door){ctx.save();ctx.globalAlpha=alpha}
  shadow(ctx,x,y,12,img)
  ctx.drawImage(img,x-100,y-180)
- if(a.job||a.working||now()-a.action<250){
+ if(door)ctx.restore()
+ if(!door&&(a.job||a.working||now()-a.action<250)){
   ctx.fillStyle=gold;ctx.fillRect(x+8,y-20+Math.round(Math.sin(t/60)*5),18,3)
  }
- foreground(x,y,a.y,height(x,a.y))
- label((a.life?.title||a.title||'')+' '+a.nick,x,y-57)
+ foreground(x,y,groundY,height(x,groundY))
+ if(!door)label((a.life?.title||a.title||'')+' '+a.nick,x,y-57)
 }
+let previousFrame=0
 function draw(t){
+ const dt=Math.min(.05,(t-previousFrame)/1000||.016);previousFrame=t
  requestAnimationFrame(draw)
  const a=selfPlayer
  ctx.drawImage(sky,0,0,W,H)
- if(!a||a.ship.arrive>now()){
-  const flying=!!a
+ if(!a){
   ctx.drawImage(moon,Math.floor(W*.7-190+35*Math.sin(t/13000)),Math.floor(H*.4-160+12*Math.cos(t/18000)))
   ctx.fillStyle='#a0bdce'
-  for(let i=0;i<120;i++)ctx.fillRect(W-Math.round((hash(i,1)*W+t*(flying?.38:.002)*(1+i%3))%W),Math.floor(hash(i,2)*H),flying?21:2,1)
-  if(flying){ctx.drawImage(facility('ship'),W/2-100,H/2-100);label('LYRA 01   ·   항행 중',W/2,H*.75)}
+  for(let i=0;i<120;i++)ctx.fillRect(W-Math.round((hash(i,1)*W+t*.002*(1+i%3))%W),Math.floor(hash(i,2)*H),2,1)
   return
  }
- cx+=(a.x-cx)*.25;cy+=(project(a.x,a.y)-cy)*.25
+ if(a.ship.arrive>now()){
+  const total=balance.ship.flightSec,time=Math.min(total-.001,Math.max(0,(now()-(a.ship.arrive-total*1000))/1000))
+  drawFlight({dest:a.ship.dock,time,skip:a.ship.trips>balance.ship.skipAfter},a.ship.dock==='plaza'?'base':'plaza')
+  return
+ }
+ // Local prediction with the shared movement rules. Server positions only correct drift.
+ const {dx:mx,dy:my}=canControl()?heading():{dx:0,dy:0},pos={x:a.px??a.x,y:a.py??a.y}
+ if(mx||my){
+  const pace=zone==='field'?(1+a.stats.OPS*wild.speedOps)*atmosphere(pos.x,pos.y,now()/1000).pace:1
+  advance(pos,mx,my,dt,pace);a.dir=4+mx+3*my;a.walk=now()
+ }
+ const drift=Math.hypot(pos.x-a.x,pos.y-a.y)
+ if(drift>160){pos.x=a.x;pos.y=a.y}
+ else if(!(mx||my)||drift>36){const k=1-Math.exp(-((mx||my)?3:12)*dt);pos.x+=(a.x-pos.x)*k;pos.y+=(a.y-pos.y)*k}
+ a.px=pos.x;a.py=pos.y
+ const follow=1-Math.exp(-10*dt)
+ cx+=((a.px??a.x)-cx)*follow;cy+=(project(a.px??a.x,a.py??a.y)-cy)*follow
  X=Math.round(W/2-clamp(cx,-Math.max(0,1023-W/2),Math.max(0,rightLimit()-1-W/2)))
  Y=Math.round(zone==='field'?H*.56-cy:Math.max(H-501,H*.7-cy))
  if(outdoors())mountains.forEach((img,i)=>ctx.drawImage(img,Math.round(W/2-1050-Math.sin(cx/850)*300*(.23+i*.2)),Math.round(H*.7-340+i*31-cy*(.3+i*.22))))
+ plan.X=X;plan.Y=Y
  ctx.save();ctx.translate(X,Y)
  ground(X,Y)
  if(zone==='base'){
@@ -3606,18 +3795,7 @@ function draw(t){
     }
    }
   }
-  if(screen==='build')for(const b of estate.buildings)for(const q of portsOf(b)){
-   ctx.fillStyle=q.input?'#66acdb':'#e49957';ctx.fillRect(q.x-3,Math.round(project(q.x,q.y))-6,7,7)
-  }
-  if(placing&&aim&&designs.has(placing)){
-   ctx.globalAlpha=.65
-   for(const v of placing==='belt'&&!movingId?draftRoute().tiles:[{...aim,id:movingId||undefined,key:placing,dir}]){
-    const y=Math.round(project(v.x,v.y))
-    if(v.invalid||siteError(estate,a,v)){ctx.fillStyle='#e55244';ctx.fillRect(v.x-10,y-9,20,14)}
-    else ctx.drawImage(buildingImage(v),v.x-100,y-180)
-   }
-   ctx.globalAlpha=1
-  }
+  if(screen==='build')buildWorld()
  }
  if(zone==='plaza'&&stallList.length){
   const v=stallList[Math.floor(t/3000)%stallList.length],y=project(44,220)
@@ -3645,21 +3823,272 @@ function draw(t){
  }
  for(const [id,v] of others){
   if(Date.now()-v.stamp>12500||v.zone!==zone){others.delete(id);continue}
-  v.px+=(v.x-v.px)*.2;v.py+=(v.y-v.py)*.2
+  const k=1-Math.exp(-14*dt);v.px+=(v.x-v.px)*k;v.py+=(v.y-v.py)*k
  }
+ const door=transit?transitFrame(t):null
+ if(door)animateEntrance(door.progress)
  for(const v of [a,...others.values()].sort((x,y)=>x.y-y.y))actor(v,t)
  ctx.restore()
+ if(transit){
+  if(transit.out&&t-transit.at>=420&&!transit.sent){transit.sent=true;send('gate')}
+  if(transit.out&&t-transit.at>12000){transit=false;notify('지역 이동 응답이 지연되고 있습니다. 다시 시도하세요.')}
+  else if(!transit.out&&t-transit.at>=440)transit=false
+  else{ctx.fillStyle='rgba(12,20,33,'+door.fade+')';ctx.fillRect(0,0,W,H)}
+  return
+ }
  const n=resident(),g=gate(),job=a.job||estate.dig
- const hint=!a.hp?'구조 대기':job?'채굴 '+Math.min(100,Math.floor((now()-job.start)*100/job.ms))+'%':g?'E  '+g[4]:n?'E  '+n.name:zone==='cabin'?'E 조종실 · 화물칸':zone==='field'?'Space 공격 · Q 무기':zone==='base'?'B 건설 · F 설비 · 클릭 굴착':inMine()?'E 채굴':'WASD 이동'
- label(hint+'　 I 가방　J 의뢰　Enter 대화',W/2,H-38)
+ const hint=!a.hp?'구조 대기':job?'채굴 '+Math.min(100,Math.floor((now()-job.start)*100/job.ms))+'%':g?'E  '+g[4]:n?'E  '+n.name:zone==='cabin'?'E 조종실 · 화물칸':zone==='field'?'Space 공격 · Q 무기':zone==='base'?'B 건설 · F 설비 · Q 굴착 깊이 · 클릭 굴착':inMine()?'E 채굴':'WASD 이동'
+ if(screen!=='build')label(hint+'　 I 가방　J 의뢰　Enter 대화',W/2,H-38)
  const q=frontier.quests[track??a.life.track]
  if(q&&a.life.active[q.id])label(q.title+'  '+goals(q),W/2,74,gold)
  if(a.life.startGame){
   ctx.fillStyle=ice;ctx.fillRect(W/2-frontier.window*150,H/2,300*frontier.window,5)
   ctx.fillStyle=gold;ctx.fillRect(W/2+150*Math.cos((now()-a.life.startGame)*2*Math.PI/frontier.gameMs),H/2-9,5,22)
  }
+ if(screen==='build')buildPanel();else drawOnlinePanels(t)
  if(t-fade<400){ctx.fillStyle='rgba(12,20,33,'+(1-(t-fade)/400)+')';ctx.fillRect(0,0,W,H)}
 }
 start();requestAnimationFrame(draw)
+
+;// ASTER build panel and ground overlay, restored from the offline builder. Actions are server requests.
+const categories=['기지','구조','설비','물류','공장']
+let buildGroup=0,buildKey='home',buildNote='',buildUntil=0,gridCache=null
+const buildScale=()=>Math.min(1,H/506,W/815)
+const menuItems=()=>blueprint.buildings.filter(v=>v.group===buildGroup&&!['bend','reverse'].includes(v.key))
+const buildMode=()=>placing==='remove'?'remove':placing==='pick'||movingId?'select':'build'
+const haveOf=id=>[...selfPlayer.bag,...estate.stock].reduce((n,it)=>n+(it?.id===id?it.count:0),0)
+function buildMessage(s){buildNote=s;buildUntil=performance.now()+2500}
+function buildOpen(){
+ if(!designs.has(placing)&&placing!=='pick'&&placing!=='remove')placing=buildKey
+}
+function buildChoose(key){buildKey=key;placing=key;anchors=[];movingId=0}
+function buildCategory(i){buildGroup=clamp(i,0,4);buildChoose(menuItems()[0].key)}
+function buildMove(){placing='pick';anchors=[];movingId=0}
+function buildRemove(){placing='remove';anchors=[];movingId=0}
+function buildCandidate(x,y,dir,shift){
+ const spec=designs.get(placing),unit=shift?1:spec.snap
+ const c={key:placing,x:Math.round(x/unit)*unit,y:Math.round(y/unit)*unit,dir}
+ if(!shift&&placing!=='rig'&&spec.ports.length){
+  let best=beltPitch
+  for(const v of estate.buildings)if((conveyor(v.key)||conveyor(placing)||v.key==='store'||placing==='store')&&v.id!==movingId&&Math.abs(v.x-c.x)<96&&Math.abs(v.y-c.y)<96)
+   for(const a of portsOf(c))for(const b of portsOf(v)){
+    const d=Math.hypot(a.x-b.x,a.y-b.y)
+    if(a.input!==b.input&&(a.face+2)%4===b.face&&d<best){best=d;c.x+=b.x-a.x;c.y+=b.y-a.y}
+   }
+ }
+ return c
+}
+function pickBuilding(){
+ const x=plan.x-plan.X,y=plan.y-plan.Y
+ const hits=estate.buildings.filter(b=>Math.abs(b.x-x)<footprint(b).w/2&&Math.abs(y-project(b.x,b.y))<=footprint(b).d*.355+2)
+ return hits.find(b=>b.key!=='floor')??hits[0]
+}
+function gridSheet(step){
+ if(gridCache?.step===step)return gridCache.canvas
+ const c=surface(2*claim.extent,700)
+ c.fillStyle='#b1d6d455'
+ for(let x=Math.ceil(-claim.extent/step)*step;x<claim.extent;x+=step)
+  for(let y=Math.ceil((rim(x)+10)/step)*step;y<claim.south;y+=step)
+   c.fillRect(x+claim.extent,Math.round(project(x,y))+310,1,1)
+ gridCache={step,canvas:c.canvas}
+ return c.canvas
+}
+function routeIssue(r){
+ if(r.req.cells.some((p,i)=>i&&((p.x-r.req.cells[0].x)%beltPitch||(p.y-r.req.cells[0].y)%beltPitch)))return '포트 간격 불일치 · 설비 위치 조정'
+ if(!r.tiles.length||r.tiles.length+estate.buildings.length>blueprint.limit)return '건설 한도 초과'
+ if(r.tiles.some(b=>b.invalid))return '경로 충돌 · 간격 또는 방향 확인'
+ if(r.cost.some(([id,n])=>haveOf(id)<n))return '재료 부족'
+ for(const b of [r.tiles[0],r.tiles.at(-1)]){const hint=socketWarning(b);if(hint)return hint}
+ return ''
+}
+function buildCaption(str,x,y,color=white,size=14){
+ ctx.font='bold '+size+'px Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif';ctx.textAlign='center'
+ const w=Math.ceil(ctx.measureText(str).width/2)+10
+ ctx.fillStyle='#172330ec';ctx.fillRect(Math.round(x)-w,Math.round(y)-17,w*2,25)
+ ctx.fillStyle=color;ctx.fillText(str,Math.round(x),Math.round(y))
+}
+// World layer, drawn inside the camera translate.
+function buildWorld(){
+ const scale=buildScale(),spec=designs.get(placing),mode=buildMode()
+ const step=(spec&&mode!=='remove'?spec.snap:designs.get('floor')?.snap)||4
+ ctx.drawImage(gridSheet(step),-claim.extent,-310)
+ for(const v of estate.buildings){
+  if(v.x+X<-90||v.x+X>W+90)continue
+  for(const port of portsOf(v)){ctx.fillStyle=port.input?'#53acff':'#ff973f';ctx.fillRect(Math.round(port.x)-3,Math.round(project(port.x,port.y))-3,6,6)}
+ }
+ for(const node of estate.veins){
+  if(Math.abs(node.x+X-W/2)>W/2+60)continue
+  buildCaption(springText(node),node.x,project(node.x,node.y)-46,ice,12)
+ }
+ const outside=plan.x>242*scale||plan.y>480*scale
+ const route=placing==='belt'&&!movingId?draftRoute():null
+ if(route){drawRoute(route);return}
+ if(mode!=='remove'&&spec&&aim&&outside){
+  const b={id:movingId||undefined,key:placing,dir,x:aim.x,y:aim.y},{w,d}=footprint(b),v=Math.round(project(b.x,b.y))
+  let error=siteError(estate,selfPlayer,b)
+  if(!error&&!movingId&&spec.cost.some(([id,n])=>haveOf(id)<n))error='재료 부족'
+  ctx.globalAlpha=.75;ctx.drawImage(buildingImage(b),b.x-100,v-180);ctx.globalAlpha=1
+  ctx.fillStyle=error?'#ff7f685e':'#80e7c458';ctx.strokeStyle=error?'#ff9c80':'#aeefd5'
+  ctx.fillRect(b.x-w/2,v-d*.354,w,d*.707);ctx.strokeRect(b.x-w/2,v-d*.354,w,d*.707)
+  for(const port of portsOf(b)){ctx.fillStyle=port.input?'#53acff':'#ff973f';ctx.fillRect(port.x-3,project(port.x,port.y)-3,6,6)}
+  const tip=error||socketWarning(b)
+  buildCaption(tip||'설치 가능',b.x,v+Math.ceil(d*.36)+25,tip?'#ffad92':ice,12)
+ }else if(mode!=='build'&&outside){
+  const target=pickBuilding()
+  if(target){
+   buildCaption(designs.get(target.key).name+(mode==='remove'?'  반환 '+(target.paid||[]).map(([id,n])=>minerals[id].name+' '+Math.floor(n*blueprint.refund)).join(' '):''),target.x,project(target.x,target.y)-65,gold)
+  }
+ }
+}
+// Screen layer: the 231 x 465 ASTER panel and bottom hints.
+function buildPanel(){
+ const scale=buildScale(),mode=buildMode(),spec=designs.get(buildKey)
+ const route=placing==='belt'&&!movingId?draftRoute():null
+ ctx.save();ctx.scale(scale,scale)
+ const label=(s,x,y,color=white,size=13)=>{ctx.fillStyle=color;ctx.font='bold '+size+'px Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif';ctx.textAlign='left';ctx.fillText(s,x,y)}
+ ctx.fillStyle='#112130f5';ctx.fillRect(10,10,231,465)
+ label('ASTER  /  건설',22,37,ice,16);label(estate.buildings.length+' 동',177,36)
+ categories.forEach((name,i)=>label(i+1+' '+name,14+i*45,72,buildGroup===i?gold:white,11))
+ menuItems().forEach((v,i)=>{
+  const row=86+i*45
+  ctx.fillStyle=v.key===buildKey&&mode!=='remove'?'#455d67':'#233542';ctx.fillRect(16,row,218,43)
+  const icon=buildingImage({key:v.key,dir:0}),size=Math.min(156,Math.max(54,v.w,v.d+35))
+  ctx.drawImage(icon,100-size/2,Math.min(224-size,165-size/2),size,size,21,row+2,48,40)
+  label(v.name,79,row+19);label(v.w+' × '+v.d,79,row+35,ice,11)
+ })
+ const active=designs.get(placing)||spec
+ label(mode==='select'&&movingId?'재배치 · 비용 없음':mode==='remove'?'철거':active.name+'  '+['남','동','북','서'][dir]+'  '+footprint({key:active.key,dir}).w+'×'+footprint({key:active.key,dir}).d,22,369,gold)
+ if(mode!=='remove')(route?.cost??active.cost).forEach(([id,n],i)=>{
+  const x=20+i*72,have=haveOf(id)
+  ctx.drawImage(oreImage(id),x,380,22,22);label(minerals[id].name,x+22,395,white,11)
+  label(have+' / '+n,x+5,417,have<n?'#ff9882':ice)
+ })
+ ;['설치','V 이동','X 철거'].forEach((name,i)=>{
+  ctx.fillStyle=(i===0?mode==='build':i===2?mode==='remove':mode==='select')?'#526b71':'#2c4051'
+  ctx.fillRect(16+i*74,433,70,34);label(name,28+i*74,454)
+ })
+ ctx.restore()
+ const cx=(W+240*scale)/2
+ if(route){
+  buildCaption('클릭 연장 · R 꺾임 · Enter/더블클릭 설치 · Ctrl+Z 취소 · Esc 초기화',cx,H-28)
+  buildCaption(performance.now()<buildUntil?buildNote:routeIssue(route)||route.tiles.length+'칸 · Y 기존 라인 반전',cx,H-59,gold)
+  return
+ }
+ buildCaption('R 회전   Shift 자유 배치   WASD 이동   B 종료',cx,H-28)
+ buildCaption(performance.now()<buildUntil?buildNote:mode==='build'?'클릭 배치  ·  파랑 입력 / 주황 출력':'시설 바닥 클릭  ·  Esc 취소',cx,H-59,gold)
+}
+function buildPanelClick(e){
+ const scale=buildScale(),u=e.clientX*W/innerWidth/scale,v=e.clientY*H/innerHeight/scale
+ if(!(u<242&&v<480))return false
+ if(v>=52&&v<84)buildCategory(Math.floor((u-12)/45))
+ else if(v>=86&&v<356){const next=menuItems()[Math.floor((v-86)/45)];if(next)buildChoose(next.key)}
+ else if(v>=432&&v<474){if(u<83)buildChoose(buildKey);else if(u<159)buildMove();else buildRemove()}
+ return true
+}
+screenCanvas.addEventListener('click',e=>{
+ if(screen!=='build'||dialogOpen)return
+ if(buildPanelClick(e)){e.stopImmediatePropagation();e.preventDefault()}
+},true)
+
+;// Reuse server-backed menu actions with the original canvas panel dimensions and palette.
+let onlineRows=[],onlineChoice=0,onlinePage=0,onlineHits=[],panelToken=''
+function panelRows(){
+ return [...panel.children].filter(n=>n.tagName!=='CANVAS'&&n.textContent!=='× 닫기').map(node=>({node,text:node.textContent||node.getAttribute('placeholder')||'',action:node.tagName==='BUTTON'||node.tagName==='INPUT'}))
+}
+function activateOnlineRow(row){
+ if(!row?.action)return
+ if(row.node.tagName==='INPUT'){ask(row.text,{value:row.node.value}).then(value=>{if(value!==null){row.node.value=value;row.node.dispatchEvent(new Event('input'))}})}
+ else row.node.click()
+}
+function drawOnlinePanels(t){
+ if(!screen||screen==='build')return
+ const rows=onlineRows=panelRows(),build=false
+ const token=screen+':'+rows.length
+ if(token!==panelToken){panelToken=token;onlineChoice=Math.min(onlineChoice,Math.max(0,rows.length-1))}
+ const s=build?Math.min(1,W/960,H/510):Math.min(1,W/850,H/490)
+ const w=build?246:800,h=build?482:452,x=build?10:(W-w*s)/2,y=build?10:(H-h*s)/2
+ const count=build?8:6,start=Math.floor(onlineChoice/count)*count
+ onlinePage=start;onlineHits=[]
+ ctx.save();ctx.translate(x,y);ctx.scale(s,s)
+ const rect=(x,y,w,h,c)=>{ctx.fillStyle=c;ctx.fillRect(x,y,w,h)}
+ const text=(str,x,y,col=white,size=14,width=w-50)=>{ctx.fillStyle=col;ctx.font='bold '+size+'px Malgun Gothic, Apple SD Gothic Neo, Noto Sans KR, sans-serif';ctx.textAlign='left';ctx.fillText(str,x,y,width)}
+ rect(-4,-4,w+8,h+8,'#121b26');rect(0,0,w,h,'#718691');rect(2,2,w-4,h-4,'#1b2935');rect(6,6,w-12,92,'#253947');rect(6,6,5,92,npc?.color??ice)
+ const titles={npc:npc?.name+' · '+npc?.role,journal:'의뢰 · 도감',bag:'장비 · 가방 · 화물',build:'ASTER / 건설',plant:'설비 관리',market:'거래소 · 개인 노점'}
+ let titleX=24
+ if(screen==='npc'&&npc){ctx.drawImage(face(npc,0,t%480<160),20,8,58,84);titleX=92}
+ text(titles[screen]||'개척 기록',titleX,37,gold,build?16:19)
+ text(build?'R 회전 · 클릭 배치':selfPlayer.nick+'   레벨 '+rankOf(selfPlayer.life)+'   '+selfPlayer.life.cr+' 크레딧',titleX,66,ice,12)
+ if(!build)text(screen==='npc'?npc?.line||'':'↑ ↓ 선택 · Enter 확인 · 마우스 클릭 · Esc 닫기',titleX,86,white,12)
+ rows.slice(start,start+count).forEach((row,i)=>{
+  const ry=108+i*(build?40:35),chosen=start+i===onlineChoice
+  rect(build?12:19,ry,w-(build?24:38),build?37:32,chosen?'#405767':'#21323f')
+  if(chosen)rect(build?12:19,ry,4,build?37:32,gold)
+  const item=build?[...designs.values()].find(d=>row.text.startsWith(d.name+' · ')):null
+  if(item){ctx.drawImage(buildingImage({key:item.key,dir}),12,ry-7,48,54);text(row.text,60,ry+21,chosen?gold:white,12,w-75)}
+  else text(row.text,build?21:32,ry+22,chosen?gold:row.action?white:ice,build?12:14)
+  onlineHits.push({x:x+(build?12:19)*s,y:y+ry*s,w:(w-(build?24:38))*s,h:(build?37:32)*s,index:start+i})
+ })
+ if(!build){text(rows[onlineChoice]?.text||'목록이 비어 있습니다.',26,352,ice,13);text('↑ ↓ 선택   Enter 확인   Esc 닫기',24,429,ice,14)}
+ else text(placing?designs.get(placing)?.name||'대상 선택':'건축물을 선택하세요',17,h-18,gold,12)
+ text(rows.length?(onlineChoice+1)+'/'+rows.length:'',w-65,h-23,gold,12,60)
+ onlineHits.push({x:x+(w-35)*s,y:y+9*s,w:28*s,h:28*s,index:-1});text('×',w-30,31,ice,18,24)
+ ctx.restore()
+}
+addEventListener('keydown',e=>{
+ if(!screen||screen==='build'||dialogOpen||!selfPlayer||!['ArrowUp','ArrowDown','PageUp','PageDown','Enter','Escape'].includes(e.code))return
+ e.preventDefault();e.stopImmediatePropagation();keys.clear()
+ if(e.code==='Escape'){menu('');return}
+ if(e.code==='Enter'){activateOnlineRow(onlineRows[onlineChoice]);return}
+ onlineChoice=clamp(onlineChoice+(e.code==='ArrowUp'?-1:e.code==='ArrowDown'?1:e.code==='PageUp'?-6:6),0,Math.max(0,onlineRows.length-1))
+},true)
+screenCanvas.addEventListener('click',e=>{
+ if(!screen||screen==='build'||dialogOpen)return
+ const x=e.clientX*W/innerWidth,y=e.clientY*H/innerHeight,hit=onlineHits.find(r=>x>=r.x&&x<=r.x+r.w&&y>=r.y&&y<=r.y+r.h)
+ if(!hit){if(screen!=='build'){e.stopImmediatePropagation();e.preventDefault()}return}
+ e.stopImmediatePropagation();e.preventDefault()
+ if(hit.index===-1){menu('');return}
+ onlineChoice=hit.index;activateOnlineRow(onlineRows[onlineChoice])
+},true)
+screenCanvas.addEventListener('wheel',e=>{
+ if(!screen||screen==='build')return
+ e.preventDefault();e.stopImmediatePropagation();onlineChoice=clamp(onlineChoice+Math.sign(e.deltaY),0,Math.max(0,onlineRows.length-1))
+},{capture:true,passive:false})
+
+;function animateEntrance(progress){
+ const door=transit.door
+ if(!door)return
+ const [,x,y,kind]=door
+ const base=Math.round(project(x,y))
+ const open=clamp(progress*2.4)
+ if(kind==='portal'){
+  ctx.save()
+  ctx.globalAlpha=open*.65
+  ctx.fillStyle='#b6dcd9'
+  ctx.beginPath();ctx.ellipse(x,base-53,30,35,0,0,Math.PI*2);ctx.fill()
+  ctx.restore()
+  return
+ }
+ if(['ship','stairs','tunnel'].includes(kind))return
+ const item=objects.find(a=>a.x===x&&a.y===y&&a.type===kind)
+ if(!item)return
+ const half=kind==='adit'?38:35
+ const h=kind==='adit'?54:74
+ const slide=Math.round(half*open)
+ const remain=half-slide
+ const top=base-h
+ ctx.fillStyle='#101921'
+ ctx.fillRect(x-half,top,half*2,h+2)
+ ctx.fillStyle='#27343e'
+ ctx.fillRect(x-half+6,top+5,half*2-12,h-6)
+ ctx.fillStyle='#151f2a'
+ ctx.fillRect(x-half+10,top+9,half*2-20,h-10)
+ ctx.fillStyle=kind==='hatch'?'#8baeb8':'#c49663'
+ for(const side of [-1,1])ctx.fillRect(x+side*(half-9),top+12,2,h-24)
+ for(let i=0;i<3;i++)ctx.fillRect(x-14-i*4,base-8+i*4,28+i*8,1)
+ if(remain){
+  ctx.drawImage(item.img,100-remain,180-h,remain,h+2,x-half,top,remain,h+2)
+  ctx.drawImage(item.img,100,180-h,remain,h+2,x+slide,top,remain,h+2)
+ }
+}
 
 })()
