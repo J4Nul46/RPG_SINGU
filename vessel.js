@@ -158,8 +158,12 @@ function fly(dt){
   arrival=performance.now()
   return
  }
+ drawFlight(run,vessel.dock)
+}
+function drawFlight(run,origin){
+ const t=run.time/balance.ship.flightSec*4.2
  const start=t<1.2,finish=t>=3
- const port=start?vessel.dock:run.dest
+ const port=start?origin:run.dest
  const u=clamp(start?t/1.2:(4.2-t)/1.2)
  const orbit=clamp((t-1.03)/.55)*clamp((3.17-t)/.55)
  const x=Math.round(W/2),y=Math.round(H*.55+H*.09*(1-u))

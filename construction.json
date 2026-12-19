@@ -1,0 +1,690 @@
+{
+  "refund": 0.6,
+  "relief": 6,
+  "limit": 480,
+  "storage": 36,
+  "reserves": [
+    600,
+    1500
+  ],
+  "ore": [
+    0,
+    1,
+    3
+  ],
+  "nodes": [
+    [
+      169,
+      107
+    ],
+    [
+      -486,
+      -157
+    ],
+    [
+      521,
+      -146
+    ],
+    [
+      -718,
+      322
+    ],
+    [
+      662,
+      349
+    ],
+    [
+      -94,
+      361
+    ]
+  ],
+  "offlineKit": [
+    [
+      0,
+      98
+    ],
+    [
+      1,
+      54
+    ],
+    [
+      3,
+      24
+    ]
+  ],
+  "buildings": [
+    {
+      "key": "pad",
+      "name": "착륙장",
+      "group": 0,
+      "w": 144,
+      "d": 112,
+      "snap": 16,
+      "cost": [
+        [
+          0,
+          15
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "power": 0,
+      "slots": 0,
+      "ports": [],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "home",
+      "name": "거주 시설",
+      "group": 0,
+      "w": 80,
+      "d": 64,
+      "snap": 8,
+      "cost": [
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "power": -2,
+      "slots": 0,
+      "ports": [],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "store",
+      "name": "창고",
+      "group": 0,
+      "w": 72,
+      "d": 56,
+      "snap": 8,
+      "cost": [
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "power": -1,
+      "slots": 36,
+      "ports": [
+        "in",
+        "out"
+      ],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "lab",
+      "name": "연구 시설",
+      "group": 0,
+      "w": 80,
+      "d": 64,
+      "snap": 8,
+      "cost": [
+        [
+          0,
+          9
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "power": -5,
+      "slots": 0,
+      "ports": [
+        "in"
+      ],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "bench",
+      "name": "작업대",
+      "group": 0,
+      "w": 48,
+      "d": 32,
+      "snap": 8,
+      "cost": [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "power": -1,
+      "slots": 4,
+      "ports": [
+        "in",
+        "out"
+      ],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "floor",
+      "name": "바닥재",
+      "group": 1,
+      "w": 32,
+      "d": 32,
+      "snap": 8,
+      "cost": [
+        [
+          0,
+          1
+        ]
+      ],
+      "power": 0,
+      "slots": 0,
+      "ports": [],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "wall",
+      "name": "벽체",
+      "group": 1,
+      "w": 32,
+      "d": 8,
+      "snap": 4,
+      "cost": [
+        [
+          0,
+          2
+        ]
+      ],
+      "power": 0,
+      "slots": 0,
+      "ports": [],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "door",
+      "name": "출입문",
+      "group": 1,
+      "w": 32,
+      "d": 8,
+      "snap": 4,
+      "cost": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "power": -1,
+      "slots": 0,
+      "ports": [],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "lamp",
+      "name": "조명",
+      "group": 1,
+      "w": 12,
+      "d": 12,
+      "snap": 4,
+      "cost": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "power": -1,
+      "slots": 0,
+      "ports": [],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "fence",
+      "name": "울타리",
+      "group": 1,
+      "w": 32,
+      "d": 8,
+      "snap": 4,
+      "cost": [
+        [
+          0,
+          1
+        ]
+      ],
+      "power": 0,
+      "slots": 0,
+      "ports": [],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "drum",
+      "name": "산업용 탱크",
+      "group": 1,
+      "w": 24,
+      "d": 24,
+      "snap": 4,
+      "cost": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "power": 0,
+      "slots": 0,
+      "ports": [],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "rig",
+      "name": "자동 채굴기",
+      "group": 2,
+      "w": 48,
+      "d": 48,
+      "snap": 4,
+      "cost": [
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "power": -6,
+      "slots": 4,
+      "ports": [
+        "out"
+      ],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "kiln",
+      "name": "제련기",
+      "group": 2,
+      "w": 48,
+      "d": 48,
+      "snap": 8,
+      "cost": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "power": -7,
+      "slots": 6,
+      "ports": [
+        "in",
+        "out"
+      ],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "mill",
+      "name": "가공기",
+      "group": 2,
+      "w": 64,
+      "d": 48,
+      "snap": 8,
+      "cost": [
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "power": -6,
+      "slots": 6,
+      "ports": [
+        "in",
+        "out"
+      ],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "gen",
+      "name": "발전기",
+      "group": 2,
+      "w": 48,
+      "d": 48,
+      "snap": 8,
+      "cost": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "power": 20,
+      "slots": 4,
+      "ports": [
+        "in"
+      ],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "cell",
+      "name": "배터리",
+      "group": 2,
+      "w": 32,
+      "d": 32,
+      "snap": 8,
+      "cost": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "power": 0,
+      "slots": 0,
+      "ports": [],
+      "energy": 120,
+      "recipes": []
+    },
+    {
+      "key": "belt",
+      "name": "컨베이어",
+      "group": 3,
+      "w": 16,
+      "d": 16,
+      "snap": 4,
+      "cost": [
+        [
+          0,
+          1
+        ]
+      ],
+      "power": -1,
+      "slots": 1,
+      "ports": [
+        "in",
+        "out"
+      ],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "split",
+      "name": "분배기",
+      "group": 3,
+      "w": 32,
+      "d": 32,
+      "snap": 4,
+      "cost": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "power": -1,
+      "slots": 3,
+      "ports": [
+        "in",
+        "out",
+        "leftOut",
+        "rightOut"
+      ],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "merge",
+      "name": "합류기",
+      "group": 3,
+      "w": 32,
+      "d": 32,
+      "snap": 4,
+      "cost": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "power": -1,
+      "slots": 3,
+      "ports": [
+        "in",
+        "out",
+        "leftIn",
+        "rightIn"
+      ],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "bore",
+      "name": "지하 굴착기",
+      "group": 4,
+      "w": 48,
+      "d": 48,
+      "snap": 4,
+      "cost": [
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "power": -8,
+      "slots": 6,
+      "ports": [
+        "out"
+      ],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "assembly",
+      "name": "조립기",
+      "group": 4,
+      "w": 64,
+      "d": 64,
+      "snap": 4,
+      "cost": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "power": -9,
+      "slots": 8,
+      "ports": [
+        "in",
+        "leftIn",
+        "out"
+      ],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "solar",
+      "name": "태양광 발전기",
+      "group": 4,
+      "w": 64,
+      "d": 64,
+      "snap": 4,
+      "cost": [
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "power": 16,
+      "slots": 0,
+      "ports": [],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "pole",
+      "name": "전력 중계기",
+      "group": 4,
+      "w": 16,
+      "d": 16,
+      "snap": 4,
+      "cost": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "power": 0,
+      "slots": 0,
+      "ports": [],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "bend",
+      "name": "곡선 벨트",
+      "group": 4,
+      "w": 16,
+      "d": 16,
+      "snap": 4,
+      "cost": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "power": -1,
+      "slots": 1,
+      "ports": [
+        "leftIn",
+        "out"
+      ],
+      "energy": 0,
+      "recipes": []
+    },
+    {
+      "key": "reverse",
+      "name": "역곡선 벨트",
+      "group": 4,
+      "w": 16,
+      "d": 16,
+      "snap": 4,
+      "cost": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "power": -1,
+      "slots": 1,
+      "ports": [
+        "rightIn",
+        "out"
+      ],
+      "energy": 0,
+      "recipes": []
+    }
+  ],
+  "scatter": 8,
+  "requestBurst": 12,
+  "requestRate": 6
+}

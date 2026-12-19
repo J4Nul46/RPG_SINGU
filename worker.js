@@ -184,7 +184,7 @@ export class World extends DurableObject{
    if(q.op==='ping'){if(a.zone.startsWith('mine')){await this.sync(ws,a);return}if(p.dirty){await this.commit([p]);p.dirty=false;p.saved=now}for(const [s,v] of this.peers)if(room(v.a)===room(a)&&near(v.a,a)<balance.creatures.sight*2)send(s,{peer:pos(a)});return}
    if(q.op==='move'){
     if(![q.dx,q.dy].every(n=>[-1,0,1].includes(n))||!q.dx&&!q.dy)deny()
-    move(a,q,(now-p.at)/1000,now);p.at=now;p.dirty=true
+    move(a,q,now-p.at>250?.1:(now-p.at)/1000,now);p.at=now;p.dirty=true
     if(now-p.saved>5000){await this.commit([p]);p.saved=now;p.dirty=false}
     for(const [s,v] of this.peers)if(room(v.a)===room(a)&&near(v.a,a)<balance.creatures.sight*2)send(s,{peer:pos(a)})
     return

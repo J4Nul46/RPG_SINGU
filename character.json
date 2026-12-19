@@ -1,0 +1,62 @@
+{
+  "speed": 112,
+  "maxSlope": 1.32,
+  "stack": 99,
+  "slots": 36,
+  "initialTool": 0,
+  "statMin": 1,
+  "statMax": 8,
+  "statBase": 1,
+  "stats": [
+    {
+      "code": "TEC",
+      "initial": 5,
+      "efficiency": null,
+      "name": "기술",
+      "description": "채굴·굴착 효율"
+    },
+    {
+      "code": "LAB",
+      "initial": 5,
+      "efficiency": null,
+      "name": "노동",
+      "description": "채굴·굴착 효율, 근접 피해"
+    },
+    {
+      "code": "CAL",
+      "initial": 5,
+      "efficiency": null,
+      "name": "연산",
+      "description": "치명타 확률"
+    },
+    {
+      "code": "OPS",
+      "initial": 5,
+      "efficiency": null,
+      "name": "조작",
+      "description": "야외 이동속도, 원거리 피해"
+    },
+    {
+      "code": "EXP",
+      "initial": 5,
+      "efficiency": null,
+      "name": "탐험",
+      "description": "현재 독립적인 능력치 효과 미연동"
+    },
+    {
+      "code": "NEG",
+      "initial": 5,
+      "efficiency": null,
+      "name": "협상",
+      "description": "현재 독립적인 능력치 효과 미연동"
+    },
+    {
+      "code": "SUR",
+      "initial": 5,
+      "efficiency": null,
+      "name": "생존",
+      "description": "최대 체력, 피해 감소"
+    }
+  ],
+  "growth": []
+}

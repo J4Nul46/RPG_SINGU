@@ -1,0 +1,747 @@
+{
+  "width": 1800,
+  "chunk": 300,
+  "aiRadius": 475,
+  "sight": 245,
+  "refuge": 118,
+  "leash": 290,
+  "roam": 84,
+  "rest": 2.6,
+  "search": 3,
+  "retreat": 20,
+  "pace": 0.38,
+  "packGap": 36,
+  "step": 0.05,
+  "revive": 3,
+  "immunity": 4,
+  "lock": 5,
+  "hpBase": 75,
+  "hpSur": 5,
+  "armorSur": 1,
+  "speedOps": 0.012,
+  "critCal": 2,
+  "critFactor": 1.8,
+  "minDamage": 1,
+  "weapons": [
+    {
+      "name": "진동 칼날",
+      "attack": 22,
+      "stat": "LAB",
+      "gain": 2,
+      "reach": 63,
+      "arc": 128,
+      "delay": 0.51
+    },
+    {
+      "name": "펄스 방출기",
+      "attack": 12,
+      "stat": "OPS",
+      "gain": 2,
+      "reach": 209,
+      "arc": 50,
+      "delay": 0.68
+    }
+  ],
+  "regions": [
+    {
+      "area": "개척지 외곽",
+      "danger": 1,
+      "population": 5,
+      "climate": "먼지 바람",
+      "span": 1.14,
+      "tempC": 16,
+      "mobility": 1,
+      "visibility": 1,
+      "gravity": 1,
+      "drain": 0,
+      "recovery": 1,
+      "output": 1,
+      "flux": 0,
+      "nativeSense": 1,
+      "nativePace": 1
+    },
+    {
+      "area": "붉은 협곡",
+      "danger": 2,
+      "population": 9,
+      "climate": "건열",
+      "span": 0.88,
+      "tempC": 42,
+      "mobility": 1.06,
+      "visibility": 0.84,
+      "gravity": 1.03,
+      "drain": 3,
+      "recovery": 0.93,
+      "output": 1.13,
+      "flux": 0,
+      "nativeSense": 1.19,
+      "nativePace": 1.08
+    },
+    {
+      "area": "현무암 고원",
+      "danger": 3,
+      "population": 8,
+      "climate": "화산재",
+      "span": 1.05,
+      "tempC": 56,
+      "mobility": 0.93,
+      "visibility": 0.91,
+      "gravity": 1.17,
+      "drain": 4,
+      "recovery": 0.86,
+      "output": 0.97,
+      "flux": 0,
+      "nativeSense": 1.07,
+      "nativePace": 1.17
+    },
+    {
+      "area": "결정 황무지",
+      "danger": 4,
+      "population": 10,
+      "climate": "광자 산란",
+      "span": 0.83,
+      "tempC": 8,
+      "mobility": 0.97,
+      "visibility": 0.79,
+      "gravity": 0.91,
+      "drain": 1,
+      "recovery": 1.16,
+      "output": 1.21,
+      "flux": 0,
+      "nativeSense": 1.27,
+      "nativePace": 1.06
+    },
+    {
+      "area": "극저온 지대",
+      "danger": 5,
+      "population": 9,
+      "climate": "빙진",
+      "span": 1.18,
+      "tempC": -68,
+      "mobility": 0.87,
+      "visibility": 0.73,
+      "gravity": 1,
+      "drain": 5,
+      "recovery": 0.79,
+      "output": 1.08,
+      "flux": 0,
+      "nativeSense": 1.3,
+      "nativePace": 1.25
+    },
+    {
+      "area": "심연 분화구",
+      "danger": 6,
+      "population": 11,
+      "climate": "산성 안개",
+      "span": 1.09,
+      "tempC": 31,
+      "mobility": 0.98,
+      "visibility": 0.88,
+      "gravity": 1.26,
+      "drain": 3,
+      "recovery": 0.9,
+      "output": 0.88,
+      "flux": 0,
+      "nativeSense": 1.15,
+      "nativePace": 1.22
+    },
+    {
+      "area": "미확인 구역",
+      "danger": 7,
+      "population": 10,
+      "climate": "중력 이상",
+      "span": 0.83,
+      "tempC": -22,
+      "mobility": 1,
+      "visibility": 0.83,
+      "gravity": 0.94,
+      "drain": 4,
+      "recovery": 0.91,
+      "output": 1.09,
+      "flux": 0.44,
+      "nativeSense": 1.3,
+      "nativePace": 1.19
+    }
+  ],
+  "ranks": [
+    {
+      "name": "일반",
+      "percent": 81,
+      "factor": 1,
+      "scale": 1
+    },
+    {
+      "name": "희귀",
+      "percent": 12,
+      "factor": 1.35,
+      "scale": 1.1
+    },
+    {
+      "name": "변이",
+      "percent": 6,
+      "factor": 1.7,
+      "scale": 1.28
+    },
+    {
+      "name": "보스",
+      "percent": 1,
+      "factor": 3,
+      "scale": 1.55
+    }
+  ],
+  "species": [
+    {
+      "id": 0,
+      "name": "먼지 크롤러",
+      "hp": 34,
+      "attack": 8,
+      "speed": 49,
+      "armor": 0,
+      "temper": "온순",
+      "pack": 2,
+      "reach": 25,
+      "sense": 130,
+      "delay": 1.6,
+      "wind": 0.5,
+      "xp": 8,
+      "respawn": 22,
+      "style": "물기"
+    },
+    {
+      "id": 1,
+      "name": "실리카 슬러그",
+      "hp": 56,
+      "attack": 11,
+      "speed": 24,
+      "armor": 2,
+      "temper": "방어",
+      "pack": 1,
+      "reach": 38,
+      "sense": 135,
+      "delay": 2.2,
+      "wind": 0.8,
+      "xp": 16,
+      "respawn": 25,
+      "style": "타격"
+    },
+    {
+      "id": 2,
+      "name": "협곡 도마뱀",
+      "hp": 72,
+      "attack": 15,
+      "speed": 66,
+      "armor": 3,
+      "temper": "방어",
+      "pack": 1,
+      "reach": 39,
+      "sense": 140,
+      "delay": 1.35,
+      "wind": 0.5,
+      "xp": 24,
+      "respawn": 28,
+      "style": "물기"
+    },
+    {
+      "id": 3,
+      "name": "협곡 러너",
+      "hp": 60,
+      "attack": 17,
+      "speed": 98,
+      "armor": 1,
+      "temper": "선공",
+      "pack": 2,
+      "reach": 31,
+      "sense": 145,
+      "delay": 1,
+      "wind": 0.32,
+      "xp": 32,
+      "respawn": 31,
+      "style": "돌진"
+    },
+    {
+      "id": 4,
+      "name": "광맥 천공충",
+      "hp": 96,
+      "attack": 21,
+      "speed": 52,
+      "armor": 6,
+      "temper": "선공",
+      "pack": 1,
+      "reach": 44,
+      "sense": 150,
+      "delay": 1.4,
+      "wind": 0.6,
+      "xp": 40,
+      "respawn": 34,
+      "style": "돌진"
+    },
+    {
+      "id": 5,
+      "name": "서리 진드기",
+      "hp": 90,
+      "attack": 37,
+      "speed": 94,
+      "armor": 4,
+      "temper": "선공",
+      "pack": 2,
+      "reach": 27,
+      "sense": 155,
+      "delay": 1,
+      "wind": 0.3,
+      "xp": 48,
+      "respawn": 37,
+      "style": "물기"
+    },
+    {
+      "id": 6,
+      "name": "빙판 등딱지",
+      "hp": 203,
+      "attack": 49,
+      "speed": 33,
+      "armor": 11,
+      "temper": "방어",
+      "pack": 1,
+      "reach": 48,
+      "sense": 160,
+      "delay": 2,
+      "wind": 0.7,
+      "xp": 56,
+      "respawn": 40,
+      "style": "충격파"
+    },
+    {
+      "id": 7,
+      "name": "부유 젤리",
+      "hp": 92,
+      "attack": 27,
+      "speed": 42,
+      "armor": 3,
+      "temper": "온순",
+      "pack": 1,
+      "reach": 115,
+      "sense": 165,
+      "delay": 2,
+      "wind": 0.74,
+      "xp": 64,
+      "respawn": 43,
+      "style": "투사"
+    },
+    {
+      "id": 8,
+      "name": "동굴 스토커",
+      "hp": 140,
+      "attack": 40,
+      "speed": 85,
+      "armor": 7,
+      "temper": "선공",
+      "pack": 1,
+      "reach": 37,
+      "sense": 170,
+      "delay": 1.1,
+      "wind": 0.4,
+      "xp": 72,
+      "respawn": 46,
+      "style": "돌진"
+    },
+    {
+      "id": 9,
+      "name": "방사선 포자체",
+      "hp": 170,
+      "attack": 71,
+      "speed": 31,
+      "armor": 6,
+      "temper": "방어",
+      "pack": 1,
+      "reach": 137,
+      "sense": 175,
+      "delay": 2.3,
+      "wind": 0.85,
+      "xp": 80,
+      "respawn": 49,
+      "style": "투사"
+    },
+    {
+      "id": 10,
+      "name": "자기장 레이",
+      "hp": 152,
+      "attack": 89,
+      "speed": 105,
+      "armor": 7,
+      "temper": "선공",
+      "pack": 1,
+      "reach": 154,
+      "sense": 180,
+      "delay": 1.7,
+      "wind": 0.58,
+      "xp": 88,
+      "respawn": 52,
+      "style": "투사"
+    },
+    {
+      "id": 11,
+      "name": "현무암 거수",
+      "hp": 220,
+      "attack": 39,
+      "speed": 29,
+      "armor": 10,
+      "temper": "방어",
+      "pack": 1,
+      "reach": 65,
+      "sense": 185,
+      "delay": 2.5,
+      "wind": 1,
+      "xp": 96,
+      "respawn": 55,
+      "style": "충격파"
+    },
+    {
+      "id": 12,
+      "name": "심연 촉수체",
+      "hp": 285,
+      "attack": 117,
+      "speed": 44,
+      "armor": 12,
+      "temper": "선공",
+      "pack": 1,
+      "reach": 98,
+      "sense": 190,
+      "delay": 2,
+      "wind": 0.7,
+      "xp": 104,
+      "respawn": 58,
+      "style": "타격"
+    },
+    {
+      "id": 13,
+      "name": "사건지평선 유생",
+      "hp": 370,
+      "attack": 174,
+      "speed": 97,
+      "armor": 14,
+      "temper": "선공",
+      "pack": 1,
+      "reach": 110,
+      "sense": 195,
+      "delay": 1.35,
+      "wind": 0.45,
+      "xp": 112,
+      "respawn": 61,
+      "style": "충격파"
+    }
+  ],
+  "spawns": [
+    {
+      "id": 0,
+      "area": "개척지 외곽",
+      "percent": 70
+    },
+    {
+      "id": 1,
+      "area": "개척지 외곽",
+      "percent": 30
+    },
+    {
+      "id": 2,
+      "area": "붉은 협곡",
+      "percent": 50
+    },
+    {
+      "id": 3,
+      "area": "붉은 협곡",
+      "percent": 35
+    },
+    {
+      "id": 4,
+      "area": "붉은 협곡",
+      "percent": 15
+    },
+    {
+      "id": 4,
+      "area": "현무암 고원",
+      "percent": 53
+    },
+    {
+      "id": 3,
+      "area": "현무암 고원",
+      "percent": 27
+    },
+    {
+      "id": 11,
+      "area": "현무암 고원",
+      "percent": 20
+    },
+    {
+      "id": 7,
+      "area": "결정 황무지",
+      "percent": 52
+    },
+    {
+      "id": 4,
+      "area": "결정 황무지",
+      "percent": 25
+    },
+    {
+      "id": 8,
+      "area": "결정 황무지",
+      "percent": 23
+    },
+    {
+      "id": 5,
+      "area": "극저온 지대",
+      "percent": 53
+    },
+    {
+      "id": 6,
+      "area": "극저온 지대",
+      "percent": 32
+    },
+    {
+      "id": 7,
+      "area": "극저온 지대",
+      "percent": 15
+    },
+    {
+      "id": 8,
+      "area": "심연 분화구",
+      "percent": 34
+    },
+    {
+      "id": 9,
+      "area": "심연 분화구",
+      "percent": 41
+    },
+    {
+      "id": 12,
+      "area": "심연 분화구",
+      "percent": 25
+    },
+    {
+      "id": 10,
+      "area": "미확인 구역",
+      "percent": 45
+    },
+    {
+      "id": 12,
+      "area": "미확인 구역",
+      "percent": 30
+    },
+    {
+      "id": 13,
+      "area": "미확인 구역",
+      "percent": 25
+    }
+  ],
+  "loot": [
+    {
+      "id": 0,
+      "group": "표본",
+      "item": "키틴편",
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "id": 0,
+      "group": "표본",
+      "item": "생체 조직",
+      "count": 2,
+      "percent": 20
+    },
+    {
+      "id": 1,
+      "group": "표본",
+      "item": "규소점액",
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "id": 1,
+      "group": "표본",
+      "item": "생체 조직",
+      "count": 2,
+      "percent": 20
+    },
+    {
+      "id": 2,
+      "group": "표본",
+      "item": "적색비늘",
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "id": 2,
+      "group": "표본",
+      "item": "생체 조직",
+      "count": 2,
+      "percent": 20
+    },
+    {
+      "id": 3,
+      "group": "표본",
+      "item": "인대",
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "id": 3,
+      "group": "표본",
+      "item": "생체 조직",
+      "count": 2,
+      "percent": 20
+    },
+    {
+      "id": 4,
+      "group": "표본",
+      "item": "광물턱",
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "id": 4,
+      "group": "표본",
+      "item": "생체 조직",
+      "count": 2,
+      "percent": 20
+    },
+    {
+      "id": 5,
+      "group": "표본",
+      "item": "냉각낭",
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "id": 5,
+      "group": "표본",
+      "item": "생체 조직",
+      "count": 2,
+      "percent": 20
+    },
+    {
+      "id": 6,
+      "group": "표본",
+      "item": "얼음갑각",
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "id": 6,
+      "group": "표본",
+      "item": "생체 조직",
+      "count": 2,
+      "percent": 20
+    },
+    {
+      "id": 7,
+      "group": "표본",
+      "item": "부유막",
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "id": 7,
+      "group": "표본",
+      "item": "생체 조직",
+      "count": 2,
+      "percent": 20
+    },
+    {
+      "id": 8,
+      "group": "표본",
+      "item": "감각모",
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "id": 8,
+      "group": "표본",
+      "item": "생체 조직",
+      "count": 2,
+      "percent": 20
+    },
+    {
+      "id": 9,
+      "group": "표본",
+      "item": "포자낭",
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "id": 9,
+      "group": "표본",
+      "item": "생체 조직",
+      "count": 2,
+      "percent": 20
+    },
+    {
+      "id": 10,
+      "group": "표본",
+      "item": "자기섬유",
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "id": 10,
+      "group": "표본",
+      "item": "생체 조직",
+      "count": 2,
+      "percent": 20
+    },
+    {
+      "id": 11,
+      "group": "표본",
+      "item": "현무핵",
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "id": 11,
+      "group": "표본",
+      "item": "생체 조직",
+      "count": 2,
+      "percent": 20
+    },
+    {
+      "id": 12,
+      "group": "표본",
+      "item": "심연촉수",
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "id": 12,
+      "group": "표본",
+      "item": "생체 조직",
+      "count": 2,
+      "percent": 20
+    },
+    {
+      "id": 13,
+      "group": "표본",
+      "item": "중력핵",
+      "count": 1,
+      "percent": 80
+    },
+    {
+      "id": 13,
+      "group": "표본",
+      "item": "생체 조직",
+      "count": 2,
+      "percent": 20
+    }
+  ],
+  "chargeSpeed": 178,
+  "evadeRadius": 31,
+  "capacity": 100,
+  "regenRate": 12,
+  "shotCost": 9,
+  "exhaustedPace": 0.71,
+  "thermalLimit": 22,
+  "thermalLoss": 0.008,
+  "pulseSec": 7,
+  "flank": 0.46,
+  "north": 960,
+  "south": 1088,
+  "stepRise": 5,
+  "stepRun": 12,
+  "walkSample": 1.4
+}

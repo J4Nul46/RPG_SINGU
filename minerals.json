@@ -1,0 +1,200 @@
+[
+  {
+    "id": 0,
+    "name": "철광석",
+    "grade": 0,
+    "weight": 26,
+    "units": 8,
+    "hardness": 1,
+    "regen": 20,
+    "color": "#bd836a",
+    "description": "제련 후 구조재와 기계 부품에 쓰인다."
+  },
+  {
+    "id": 1,
+    "name": "구리광석",
+    "grade": 0,
+    "weight": 22,
+    "units": 7,
+    "hardness": 1.1,
+    "regen": 25,
+    "color": "#77b6a1",
+    "description": "전선과 열교환기에 쓰이는 구리의 원료."
+  },
+  {
+    "id": 2,
+    "name": "탄소질 광석",
+    "grade": 0,
+    "weight": 19,
+    "units": 9,
+    "hardness": 1,
+    "regen": 22,
+    "color": "#777f91",
+    "description": "제련 환원제와 탄소 소재의 원료."
+  },
+  {
+    "id": 3,
+    "name": "규석",
+    "grade": 0,
+    "weight": 18,
+    "units": 7,
+    "hardness": 1.2,
+    "regen": 32,
+    "color": "#ddd1ba",
+    "description": "유리와 반도체용 규소의 원료."
+  },
+  {
+    "id": 4,
+    "name": "수빙",
+    "grade": 0,
+    "weight": 15,
+    "units": 6,
+    "hardness": 1,
+    "regen": 45,
+    "color": "#a6d5eb",
+    "description": "녹이면 물을 얻을 수 있는 얼음."
+  },
+  {
+    "id": 5,
+    "name": "보크사이트",
+    "grade": 1,
+    "weight": 9,
+    "units": 6,
+    "hardness": 1.55,
+    "regen": 45,
+    "color": "#da976b",
+    "description": "가벼운 알루미늄을 추출하는 광석."
+  },
+  {
+    "id": 6,
+    "name": "니켈광석",
+    "grade": 1,
+    "weight": 8,
+    "units": 6,
+    "hardness": 1.7,
+    "regen": 62,
+    "color": "#b8b986",
+    "description": "내열 합금의 원료."
+  },
+  {
+    "id": 7,
+    "name": "리튬 광석",
+    "grade": 1,
+    "weight": 7,
+    "units": 5,
+    "hardness": 1.6,
+    "regen": 90,
+    "color": "#deb5ba",
+    "description": "축전지용 리튬을 함유한 광석."
+  },
+  {
+    "id": 8,
+    "name": "황철석",
+    "grade": 1,
+    "weight": 6,
+    "units": 6,
+    "hardness": 1.8,
+    "regen": 54,
+    "color": "#d2b366",
+    "description": "황과 철을 함유한 황동색 결정."
+  },
+  {
+    "id": 9,
+    "name": "티타늄 광석",
+    "grade": 2,
+    "weight": 3,
+    "units": 5,
+    "hardness": 2.2,
+    "regen": 120,
+    "color": "#9babc9",
+    "description": "가볍고 강한 선체 합금의 원료."
+  },
+  {
+    "id": 10,
+    "name": "금광석",
+    "grade": 2,
+    "weight": 2,
+    "units": 4,
+    "hardness": 2,
+    "regen": 220,
+    "color": "#f4c867",
+    "description": "부식에 강한 전기 접점의 원료."
+  },
+  {
+    "id": 11,
+    "name": "백금 광석",
+    "grade": 2,
+    "weight": 1.6,
+    "units": 4,
+    "hardness": 2.4,
+    "regen": 300,
+    "color": "#dae0e3",
+    "description": "산업용 촉매와 전극의 원료."
+  },
+  {
+    "id": 12,
+    "name": "코발트 광석",
+    "grade": 2,
+    "weight": 2.6,
+    "units": 4,
+    "hardness": 2.3,
+    "regen": 165,
+    "color": "#799ed3",
+    "description": "고온 부품과 전지 소재에 쓰인다."
+  },
+  {
+    "id": 13,
+    "name": "우라늄 광석",
+    "grade": 3,
+    "weight": 0.8,
+    "units": 3,
+    "hardness": 3,
+    "regen": 300,
+    "color": "#a1be75",
+    "description": "방사성 광물. 차폐 보관이 필요하다."
+  },
+  {
+    "id": 14,
+    "name": "이리듐 광석",
+    "grade": 3,
+    "weight": 0.5,
+    "units": 3,
+    "hardness": 3.4,
+    "regen": 900,
+    "color": "#b7a2d0",
+    "description": "고온과 마모에 강한 금속의 원료."
+  },
+  {
+    "id": 15,
+    "name": "아르곤 포집석",
+    "grade": 3,
+    "weight": 0.6,
+    "units": 3,
+    "hardness": 3.2,
+    "regen": 540,
+    "color": "#8dd4cb",
+    "description": "기공에 아르곤이 갇힌 가상 자원."
+  },
+  {
+    "id": 16,
+    "name": "위상 결정",
+    "grade": 4,
+    "weight": 0.16,
+    "units": 2,
+    "hardness": 4,
+    "regen": 1200,
+    "color": "#d8a1da",
+    "description": "미확인 가상 광물. 광학 연구 대상."
+  },
+  {
+    "id": 17,
+    "name": "흑요 핵",
+    "grade": 4,
+    "weight": 0.1,
+    "units": 2,
+    "hardness": 4.5,
+    "regen": 3600,
+    "color": "#907eac",
+    "description": "심부에서 발견되는 가상의 고밀도 핵."
+  }
+]
